@@ -7,13 +7,13 @@
   <title>LCD Pano 5.5 — Bulut Senkronizasyonlu Dijital Okul Panosu</title>
 
   <!-- SheetJS (Excel .xlsx Okuma ve Oluşturma) -->
-  <script src="https://cdn.sheetjs.com/xlsx-0.20.2/package/dist/xlsx.full.min.js"></script>
+  <script data-pano-core="1" src="https://cdn.sheetjs.com/xlsx-0.20.2/package/dist/xlsx.full.min.js"></script>
   <!-- QRCode.js (Mobil Yönetim Linki için QR Kod Üreteci) -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script data-pano-core="1" src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
   <!-- GitHub Pages Gömülü Başlangıç Yapılandırması -->
-  <script id="embedded-pano-config" type="application/json">{}</script>
+  <script data-pano-core="1" id="embedded-pano-config" type="application/json">{}</script>
 
-  <style>
+  <style data-pano-core="1">
     /* ==========================================================================
        GENEL SIFIRLAMA & TEMEL STİLLER
        ========================================================================== */
@@ -587,39 +587,6 @@
       line-height: 1.38;
       flex: 1;
     }
-
-    /* OTOMATİK TAM EKRAN BİLDİRİM ÇUBUĞU */
-    #auto-fs-banner {
-      display: none;
-      position: fixed;
-      top: 14px;
-      left: 50%;
-      transform: translateX(-50%);
-      z-index: 220;
-      background: rgba(15, 23, 42, 0.94);
-      color: #ffffff;
-      border: 2px solid #38bdf8;
-      border-radius: 999px;
-      padding: 8px 16px;
-      align-items: center;
-      gap: 10px;
-      font-size: 0.86rem;
-      font-weight: 700;
-      box-shadow: 0 8px 28px rgba(0, 0, 0, 0.45);
-      backdrop-filter: blur(6px);
-      max-width: 94vw;
-    }
-    #auto-fs-banner.show { display: flex; }
-    #auto-fs-banner button {
-      border: none;
-      border-radius: 999px;
-      padding: 4px 11px;
-      font-size: 0.78rem;
-      font-weight: 800;
-      cursor: pointer;
-    }
-    .afs-go { background: #22c55e; color: #fff; }
-    .afs-cancel { background: #ef4444; color: #fff; }
 
     /* AYET / HADİS MODÜLÜ */
     .ah-wrap {
@@ -1716,13 +1683,6 @@
       <div id="p-marquee" class="marquee-track">LCD Pano 5.5 — Başarılı ve verimli bir eğitim günü dileriz.</div>
     </footer>
 
-    <!-- OTOMATİK TAM EKRAN SAYAÇ / AKTİVASYON ÇUBUĞU -->
-    <div id="auto-fs-banner" role="status" aria-live="polite">
-      <span id="auto-fs-text">⛶ 5 sn sonra tam ekrana geçilecek</span>
-      <button class="afs-go" onclick="triggerAutoFullscreenNow()">Şimdi Tam Ekran</button>
-      <button class="afs-cancel" onclick="cancelAutoFullscreen()">İptal</button>
-    </div>
-
     <!-- MOBİL YÜZEN AYARLAR BUTONU -->
     <button id="mobile-fab" onclick="requestOpenSettings('general')">⚙️ Ayarlar</button>
 
@@ -2644,7 +2604,7 @@
   <!-- ========================================================================
        UYGULAMA MANTIĞI (DİJİTAL OKUL PANOSU + BULUT + SHEETJS + INDEXEDDB)
        ======================================================================== -->
-  <script>
+  <script data-pano-core="1">
     // Temiz başlangıç HTML anlık görüntüsü (GitHub Pages index.html dışa aktarımı için)
     const INITIAL_HTML_SNAPSHOT = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
 
@@ -3240,7 +3200,6 @@
     let liveHistoryDateKey = '';
     let liveHistorySource = 'Yerel Liste';
     let autoFsTimer = null;
-    let autoFsRemaining = 0;
     let autoFsPendingGesture = false;
     let prayerScheduleCache = {};
     let prayerState = {
@@ -3547,18 +3506,22 @@
       const payload = JSON.parse(JSON.stringify(draft || config));
       payload._updatedAt = Date.now();
       const safeJson = JSON.stringify(payload).replace(/<\/script/gi, '<\\/script');
-      const openTag = '<scr' + 'ipt id="embedded-pano-config" type="application/json">';
-      const closeTag = '</scr' + 'ipt>';
-      const html = INITIAL_HTML_SNAPSHOT.replace(
-        /<script id="embedded-pano-config" type="application\/json">[\s\S]*?<\/script>/,
-        () => `${openTag}${safeJson}${closeTag}`
-      );
+      const doc = new DOMParser().parseFromString(INITIAL_HTML_SNAPSHOT, 'text/html');
+      // Önizleme ortamı veya tarayıcı eklentilerinin eklediği harici etiketleri temizle
+      doc.querySelectorAll('script:not([data-pano-core]), style:not([data-pano-core]), link:not([data-pano-core])').forEach(el => el.remove());
+      const allowedIds = new Set(['toast-wrap', 'pano-view', 'settings-view', 'pin-modal', 'excel-modal']);
+      Array.from(doc.body.children).forEach(el => {
+        if (!el.hasAttribute('data-pano-core') && !allowedIds.has(el.id)) el.remove();
+      });
+      const cfgEl = doc.getElementById('embedded-pano-config');
+      if (cfgEl) cfgEl.textContent = safeJson;
+      const html = '<!DOCTYPE html>\n' + doc.documentElement.outerHTML;
       const blob = new Blob([html], { type: 'text/html;charset=utf-8' });
       const a = document.createElement('a');
       a.href = URL.createObjectURL(blob);
       a.download = 'index.html';
       a.click();
-      showToast('GitHub Pages için hazır index.html indirildi!', 'success');
+      showToast('Temiz ve hazır GitHub Pages index.html indirildi!', 'success');
     }
 
     function downloadPanoConfigJson() {
@@ -5267,6 +5230,7 @@
       document.getElementById('settings-view').classList.remove('active');
       document.getElementById('pano-view').style.display = 'flex';
       renderEntirePano();
+      startAutoFullscreenCountdown();
       await pushConfigToCloud(config);
       fetchLiveWeather().then(() => renderRightColumn());
       fetchTrtNews().then(() => renderRightColumn());
@@ -6195,68 +6159,51 @@
       }
     }
 
-    function onAutoFsGesture() {
+    function onAutoFsGesture(e) {
       if (!autoFsPendingGesture) return;
-      autoFsPendingGesture = false;
-      document.removeEventListener('click', onAutoFsGesture, true);
-      document.removeEventListener('touchstart', onAutoFsGesture, true);
-      const banner = document.getElementById('auto-fs-banner');
-      if (banner) banner.classList.remove('show');
+      // Ayarlar ekranı açıksa veya sağ tık/ayar butonuna basıldıysa tetikleme
+      if (document.getElementById('settings-view').classList.contains('active')) return;
+      if (e && e.target && (e.target.closest('#pano-context-menu') || e.target.closest('#mobile-fab') || e.target.closest('#hdr-logo-box'))) return;
+      if (e && e.type === 'pointerdown' && e.button === 2) return;
+
+      cancelAutoFullscreen();
       if (!document.fullscreenElement) {
         document.documentElement.requestFullscreen().catch(() => {});
       }
     }
 
     function cancelAutoFullscreen() {
-      if (autoFsTimer) { clearInterval(autoFsTimer); autoFsTimer = null; }
+      if (autoFsTimer) { clearTimeout(autoFsTimer); autoFsTimer = null; }
       autoFsPendingGesture = false;
-      document.removeEventListener('click', onAutoFsGesture, true);
-      document.removeEventListener('touchstart', onAutoFsGesture, true);
-      const banner = document.getElementById('auto-fs-banner');
-      if (banner) banner.classList.remove('show');
+      document.removeEventListener('pointerdown', onAutoFsGesture, true);
+      document.removeEventListener('keydown', onAutoFsGesture, true);
     }
 
     function triggerAutoFullscreenNow() {
       cancelAutoFullscreen();
       if (!document.fullscreenElement) {
-        document.documentElement.requestFullscreen().catch(() => {
-          showToast('Tam ekran tarayıcı tarafından engellendi.', 'info');
-        });
+        document.documentElement.requestFullscreen().catch(() => {});
       }
     }
 
     function startAutoFullscreenCountdown() {
       cancelAutoFullscreen();
       if (!config.general.autoFullscreen || document.fullscreenElement) return;
-      autoFsRemaining = Math.max(1, Number(config.general.autoFullscreenDelay) || 5);
-      const banner = document.getElementById('auto-fs-banner');
-      const txt = document.getElementById('auto-fs-text');
-      if (!banner || !txt) return;
+      const delayMs = Math.max(1, Number(config.general.autoFullscreenDelay) || 5) * 1000;
 
-      txt.textContent = `⛶ ${autoFsRemaining} sn sonra tam ekrana geçilecek`;
-      banner.classList.add('show');
-
-      autoFsTimer = setInterval(() => {
+      // Ekranda sayaç göstermeden belirlenen süre sonunda sessizce tam ekrana geç
+      autoFsTimer = setTimeout(() => {
+        autoFsTimer = null;
         if (document.getElementById('settings-view').classList.contains('active') || document.fullscreenElement) {
-          cancelAutoFullscreen();
           return;
         }
-        autoFsRemaining--;
-        if (autoFsRemaining > 0) {
-          txt.textContent = `⛶ ${autoFsRemaining} sn sonra tam ekrana geçilecek`;
-        } else {
-          clearInterval(autoFsTimer);
-          autoFsTimer = null;
-          document.documentElement.requestFullscreen().then(() => {
-            banner.classList.remove('show');
-          }).catch(() => {
-            txt.textContent = '⛶ Tam ekran için ekrana dokunun veya butona tıklayın';
-            autoFsPendingGesture = true;
-            document.addEventListener('click', onAutoFsGesture, true);
-            document.addEventListener('touchstart', onAutoFsGesture, true);
-          });
-        }
-      }, 1000);
+        document.documentElement.requestFullscreen().catch(() => {
+          // Tarayıcı güvenlik gereği kullanıcı dokunuşu isterse, çubuk göstermeden ilk dokunuşta otomatik tam ekrana geç
+          autoFsPendingGesture = true;
+          document.addEventListener('pointerdown', onAutoFsGesture, true);
+          document.addEventListener('keydown', onAutoFsGesture, true);
+        });
+      }, delayMs);
     }
 
     function hideContextMenu() {
