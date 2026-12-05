@@ -2642,13 +2642,9 @@
   </div>
 
   <!-- ========================================================================
-       UYGULAMA MANTIĞI (ES MODULE + FIREBASE FIRESTORE + SHEETJS + INDEXEDDB)
+       UYGULAMA MANTIĞI (DİJİTAL OKUL PANOSU + BULUT + SHEETJS + INDEXEDDB)
        ======================================================================== -->
-  <script type="module">
-    import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
-    import { getAuth, signInAnonymously, signInWithCustomToken } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
-    import { getFirestore, doc, setDoc, getDoc, onSnapshot } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
-
+  <script>
     // Temiz başlangıç HTML anlık görüntüsü (GitHub Pages index.html dışa aktarımı için)
     const INITIAL_HTML_SNAPSHOT = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
 
@@ -3263,6 +3259,7 @@
     let currentPanoCode = (urlParams.get('pano') || localStorage.getItem('lcdPanoCode') || 'ISPARTA-AIHL')
       .toUpperCase().replace(/[^A-Z0-9_-]/g, '') || 'ISPARTA-AIHL';
     let fbDb = null;
+    let fbFuncs = null;
     let fbUnsubscribe = null;
     let cloudConnected = false;
 
@@ -3391,9 +3388,9 @@
     }
 
     function getFirestoreDocRef(code) {
-      if (!fbDb) return null;
+      if (!fbDb || !fbFuncs) return null;
       const appId = typeof __app_id !== 'undefined' ? __app_id : 'lcd-pano-default';
-      return doc(fbDb, 'artifacts', appId, 'public', 'data', 'panos', code);
+      return fbFuncs.doc(fbDb, 'artifacts', appId, 'public', 'data', 'panos', code);
     }
 
     async function pushConfigToGitHub(cfg, showFeedback = false) {
@@ -3478,8 +3475,8 @@
       // 1. Firestore (aktifse)
       try {
         const ref = getFirestoreDocRef(currentPanoCode);
-        if (ref) {
-          await setDoc(ref, { payload: JSON.stringify(cfg), updatedAt: cfg._updatedAt }, { merge: true });
+        if (ref && fbFuncs) {
+          await fbFuncs.setDoc(ref, { payload: JSON.stringify(cfg), updatedAt: cfg._updatedAt }, { merge: true });
           updateCloudIndicator(true);
         }
       } catch (e) {}
@@ -3503,8 +3500,8 @@
       let pulled = null;
       try {
         const ref = getFirestoreDocRef(currentPanoCode);
-        if (ref) {
-          const snap = await getDoc(ref);
+        if (ref && fbFuncs) {
+          const snap = await fbFuncs.getDoc(ref);
           if (snap.exists() && snap.data().payload) {
             pulled = mergeWithDefaults(JSON.parse(snap.data().payload));
             updateCloudIndicator(true);
@@ -3550,9 +3547,11 @@
       const payload = JSON.parse(JSON.stringify(draft || config));
       payload._updatedAt = Date.now();
       const safeJson = JSON.stringify(payload).replace(/<\/script/gi, '<\\/script');
+      const openTag = '<scr' + 'ipt id="embedded-pano-config" type="application/json">';
+      const closeTag = '</scr' + 'ipt>';
       const html = INITIAL_HTML_SNAPSHOT.replace(
         /<script id="embedded-pano-config" type="application\/json">[\s\S]*?<\/script>/,
-        () => `<script id="embedded-pano-config" type="application/json">${safeJson}</script>`
+        () => `${openTag}${safeJson}${closeTag}`
       );
       const blob = new Blob([html], { type: 'text/html;charset=utf-8' });
       const a = document.createElement('a');
@@ -3600,11 +3599,11 @@
       const localCfg = loadConfigLocally();
       if (localCfg) config = localCfg;
       const ref = getFirestoreDocRef(code);
-      if (!ref) {
+      if (!ref || !fbFuncs) {
         updateCloudIndicator(false);
         return;
       }
-      fbUnsubscribe = onSnapshot(ref, (snap) => {
+      fbUnsubscribe = fbFuncs.onSnapshot(ref, (snap) => {
         updateCloudIndicator(true);
         if (snap.exists() && snap.data().payload) {
           try {
@@ -3626,15 +3625,21 @@
       if (localCfg) config = localCfg;
       try {
         if (typeof __firebase_config !== 'undefined' && __firebase_config) {
+          const [fbAppMod, fbAuthMod, fbFsMod] = await Promise.all([
+            import("https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js"),
+            import("https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js"),
+            import("https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js")
+          ]);
           const fbCfg = typeof __firebase_config === 'string' ? JSON.parse(__firebase_config) : __firebase_config;
-          const app = initializeApp(fbCfg);
-          const auth = getAuth(app);
+          const app = fbAppMod.initializeApp(fbCfg);
+          const auth = fbAuthMod.getAuth(app);
           if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
-            await signInWithCustomToken(auth, __initial_auth_token);
+            await fbAuthMod.signInWithCustomToken(auth, __initial_auth_token);
           } else {
-            await signInAnonymously(auth);
+            await fbAuthMod.signInAnonymously(auth);
           }
-          fbDb = getFirestore(app);
+          fbDb = fbFsMod.getFirestore(app);
+          fbFuncs = { doc: fbFsMod.doc, setDoc: fbFsMod.setDoc, getDoc: fbFsMod.getDoc, onSnapshot: fbFsMod.onSnapshot };
           subscribeToPano(currentPanoCode);
           return;
         }
@@ -6668,14 +6673,38 @@
     (async function boot() {
       populateProvinceSelect();
       await initMediaDB();
-      await initFirebase();
-      // GitHub Pages veya RTDB üzerinden güncel ayarları sessizce çek
-      await pullConfigFromCloud(true);
-      await fetchPrayerTimes(false);
-      await fetchLiveTodayHistory(false);
+      const localCfg = loadConfigLocally();
+      if (localCfg) config = localCfg;
+
+      // Panoyu ağ isteklerini beklemeden anında ekrana çiz
       renderEntirePano();
-      fetchLiveWeather().then(() => renderRightColumn());
-      fetchTrtNews().then(() => renderRightColumn());
+
+      // #ayarlar veya ?ayarlar=1 ile doğrudan mobil yönetim panelini aç
+      if (window.location.hash === '#ayarlar' || urlParams.get('ayarlar') === '1') {
+        requestOpenSettings('general');
+      } else {
+        startAutoFullscreenCountdown();
+      }
+
+      // Bulut, namaz vakitleri, hava durumu, haberler ve tarihte bugün verilerini paralel çek
+      initFirebase();
+      pullConfigFromCloud(true);
+      fetchPrayerTimes(false).then(() => {
+        if (!document.getElementById('settings-view').classList.contains('active')) {
+          renderPanoHeader(); renderRegion('left'); renderRegion('center'); renderRegion('right');
+        }
+      });
+      fetchLiveTodayHistory(false).then(() => {
+        if (!document.getElementById('settings-view').classList.contains('active')) {
+          renderMarquee(); renderRegion('left'); renderRegion('center'); renderRegion('right');
+        }
+      });
+      fetchLiveWeather().then(() => {
+        if (!document.getElementById('settings-view').classList.contains('active')) renderRightColumn();
+      });
+      fetchTrtNews().then(() => {
+        if (!document.getElementById('settings-view').classList.contains('active')) renderRightColumn();
+      });
 
       // GitHub Pages / RTDB arka plan canlı senkronizasyonu (25 sn'de bir)
       setInterval(() => {
@@ -6685,13 +6714,6 @@
           pullConfigFromCloud(true);
         }
       }, 25000);
-
-      // #ayarlar veya ?ayarlar=1 ile doğrudan mobil yönetim panelini aç
-      if (window.location.hash === '#ayarlar' || urlParams.get('ayarlar') === '1') {
-        requestOpenSettings('general');
-      } else {
-        startAutoFullscreenCountdown();
-      }
     })();
   </script>
 </body>
