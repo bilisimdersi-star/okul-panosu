@@ -75,7 +75,7 @@
 
     .hdr-school-name {
       color: #ffffff;
-      font-size: clamp(0.85rem, 1.85vw, 2.25rem);
+      font-size: calc(clamp(1.05rem, 2.25vw, 2.85rem) * var(--hdr-title-scale, 1.15));
       font-weight: 900;
       letter-spacing: 0.45px;
       text-transform: uppercase;
@@ -290,7 +290,7 @@
 
     .hdr-date {
       color: #fff;
-      font-size: clamp(0.76rem, 1.3vw, 1.55rem);
+      font-size: clamp(0.76rem, 1.25vw, 1.48rem);
       font-weight: 800;
       text-shadow: 0 2px 4px rgba(0,0,0,0.7);
       white-space: nowrap;
@@ -300,9 +300,9 @@
 
     .hdr-hijri-date {
       color: #fef08a;
-      font-size: clamp(0.66rem, 1.0vw, 1.08rem);
-      font-weight: 700;
-      text-shadow: 0 1px 3px rgba(0,0,0,0.8);
+      font-size: clamp(0.76rem, 1.25vw, 1.48rem);
+      font-weight: 800;
+      text-shadow: 0 2px 4px rgba(0,0,0,0.7);
       white-space: nowrap;
       overflow: hidden;
       text-overflow: ellipsis;
@@ -1207,6 +1207,73 @@
       flex-shrink: 0;
     }
 
+    /* AYARLAR MENÜSÜ DİKEY (SOL KENAR) MODU */
+    #settings-view.vertical-nav {
+      flex-direction: row;
+    }
+    #settings-view.vertical-nav .set-navbar {
+      width: 228px;
+      min-width: 190px;
+      max-width: 42vw;
+      height: 100vh;
+      flex-direction: column;
+      align-items: stretch;
+      justify-content: flex-start;
+      flex-wrap: nowrap;
+      padding: 10px 8px;
+      gap: 8px;
+      box-shadow: 2px 0 8px rgba(0,0,0,0.28);
+      overflow: hidden;
+    }
+    #settings-view.vertical-nav .set-brand {
+      padding: 4px 6px 8px 6px;
+      border-bottom: 1px solid rgba(255,255,255,0.14);
+      justify-content: flex-start;
+    }
+    #settings-view.vertical-nav .set-tabs {
+      flex-direction: column;
+      align-items: stretch;
+      overflow-y: auto;
+      overflow-x: hidden;
+      gap: 3px;
+      padding-right: 2px;
+    }
+    #settings-view.vertical-nav .set-tab-btn {
+      text-align: left;
+      padding: 10px 11px;
+      border-bottom: none;
+      border-left: 3px solid transparent;
+      border-radius: 5px;
+    }
+    #settings-view.vertical-nav .set-tab-btn.active {
+      border-left-color: #0d6efd;
+      border-bottom-color: transparent;
+      background: rgba(13,110,253,0.18);
+    }
+    #settings-view.vertical-nav .set-actions {
+      flex-direction: column;
+      align-items: stretch;
+      border-top: 1px solid rgba(255,255,255,0.14);
+      padding-top: 8px;
+    }
+    #settings-view.vertical-nav .set-actions .btn {
+      width: 100%;
+    }
+    .tpl-chip.recent-chip {
+      border-color: #fbbf24;
+      background: #fffbeb;
+      color: #78350f;
+    }
+    .tpl-chip.recent-chip:hover {
+      border-color: #d97706;
+      background: #fef3c7;
+    }
+    .tpl-chip.recent-chip.active-tpl {
+      border-color: #b45309;
+      background: #d97706;
+      color: #ffffff;
+    }
+
     /* BUTONLAR */
     .btn {
       display: inline-flex;
@@ -1487,20 +1554,30 @@
     .theme-card-title { font-size: 0.83rem; font-weight: 800; color: #1e293b; }
     .theme-card-desc { font-size: 0.72rem; color: #64748b; }
 
-    /* TEMA 2: MODERN KOYU (GECE / OLED TV) */
+    /* TEMA 2: MODERN KOYU (GECE / OLED TV — 3B ÜST MENÜ) */
     #pano-view[data-theme="modern-dark"],
     #pano-view[data-theme="modern-dark"] .pano-body,
     #pano-view[data-theme="modern-dark"] .region-stack { background: #020617; }
     #pano-view[data-theme="modern-dark"] .pano-header { background: #020617; border-bottom-color: #020617; }
     #pano-view[data-theme="modern-dark"] .hdr-left {
-      background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+      background:
+        repeating-linear-gradient(-45deg, rgba(255,255,255,0.05) 0px, rgba(255,255,255,0.05) 10px, transparent 10px, transparent 20px),
+        linear-gradient(180deg, #3b4c68 0%, #1e293b 52%, #0f172a 53%, #172542 100%);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.32), inset 0 -2px 5px rgba(0,0,0,0.65);
       border-bottom: 2px solid #38bdf8;
     }
     #pano-view[data-theme="modern-dark"] .hdr-right {
-      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+      background:
+        repeating-linear-gradient(-45deg, rgba(255,255,255,0.05) 0px, rgba(255,255,255,0.05) 10px, transparent 10px, transparent 20px),
+        linear-gradient(180deg, #1f4b43 0%, #11342f 52%, #08201d 53%, #0f2f2a 100%);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.3), inset 0 -2px 5px rgba(0,0,0,0.65);
       border-bottom: 2px solid #22c55e;
     }
-    #pano-view[data-theme="modern-dark"] .hdr-logo-box { border-color: #020617; background: #0f172a; }
+    #pano-view[data-theme="modern-dark"] .hdr-logo-box {
+      border-color: #020617;
+      background: linear-gradient(180deg, #334155 0%, #0f172a 52%, #020617 53%, #0f172a 100%);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.25), inset 0 -2px 4px rgba(0,0,0,0.6);
+    }
     #pano-view[data-theme="modern-dark"] .hdr-clock-box, #pano-view[data-theme="modern-dark"] .hdr-date-box { border-color: #020617; }
     #pano-view[data-theme="modern-dark"] .pano-col,
     #pano-view[data-theme="modern-dark"] .region-slot {
@@ -1560,18 +1637,28 @@
     #pano-view[data-theme="modern-dark"] .pano-footer { background: #0b1120; border-top-color: #020617; }
     #pano-view[data-theme="modern-dark"] .marquee-track { text-shadow: 0 0 12px rgba(255,255,255,0.22); }
 
-    /* TEMA 3: KURUMSAL LACİVERT & ALTIN */
+    /* TEMA 3: KURUMSAL LACİVERT & ALTIN (3B ÜST MENÜ) */
     #pano-view[data-theme="kurumsal-lacivert"],
     #pano-view[data-theme="kurumsal-lacivert"] .pano-body,
     #pano-view[data-theme="kurumsal-lacivert"] .region-stack { background: #0b1d3a; }
     #pano-view[data-theme="kurumsal-lacivert"] .pano-header { background: #0b1d3a; border-bottom-color: #c89b3c; }
     #pano-view[data-theme="kurumsal-lacivert"] .hdr-left {
-      background: linear-gradient(180deg, #16325c 0%, #0d2142 100%);
+      background:
+        repeating-linear-gradient(-45deg, rgba(255,255,255,0.06) 0px, rgba(255,255,255,0.06) 10px, transparent 10px, transparent 20px),
+        linear-gradient(180deg, #2d5a9e 0%, #16325c 52%, #0c2040 53%, #15315c 100%);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.38), inset 0 -2px 5px rgba(0,0,0,0.55);
     }
     #pano-view[data-theme="kurumsal-lacivert"] .hdr-right {
-      background: linear-gradient(180deg, #1d3f73 0%, #10284d 100%);
+      background:
+        repeating-linear-gradient(-45deg, rgba(255,255,255,0.06) 0px, rgba(255,255,255,0.06) 10px, transparent 10px, transparent 20px),
+        linear-gradient(180deg, #376bb5 0%, #1d3f73 52%, #11294f 53%, #1b3c6e 100%);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.38), inset 0 -2px 5px rgba(0,0,0,0.55);
     }
-    #pano-view[data-theme="kurumsal-lacivert"] .hdr-logo-box { border-color: #c89b3c; background: #0b1d3a; }
+    #pano-view[data-theme="kurumsal-lacivert"] .hdr-logo-box {
+      border-color: #c89b3c;
+      background: linear-gradient(180deg, #223e6e 0%, #0f2447 52%, #08152b 53%, #0e2142 100%);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.3), inset 0 -2px 4px rgba(0,0,0,0.55);
+    }
     #pano-view[data-theme="kurumsal-lacivert"] .hdr-clock-box, #pano-view[data-theme="kurumsal-lacivert"] .hdr-date-box { border-color: #c89b3c; }
     #pano-view[data-theme="kurumsal-lacivert"] .mod-header {
       background: linear-gradient(90deg, #0f2952 0%, #1d4482 100%) !important;
@@ -1583,18 +1670,28 @@
     #pano-view[data-theme="kurumsal-lacivert"] .pano-footer { background: #0f2952; border-top-color: #c89b3c; }
     #pano-view[data-theme="kurumsal-lacivert"] .marquee-track { color: #fde68a !important; }
 
-    /* TEMA 4: ZÜMRÜT & KREM (HUZURLU / İHL) */
+    /* TEMA 4: ZÜMRÜT & KREM (HUZURLU / İHL — 3B ÜST MENÜ) */
     #pano-view[data-theme="zumrut-yesil"],
     #pano-view[data-theme="zumrut-yesil"] .pano-body,
     #pano-view[data-theme="zumrut-yesil"] .region-stack { background: #064e3b; }
     #pano-view[data-theme="zumrut-yesil"] .pano-header { background: #064e3b; border-bottom-color: #d97706; }
     #pano-view[data-theme="zumrut-yesil"] .hdr-left {
-      background: linear-gradient(180deg, #047857 0%, #065f46 100%);
+      background:
+        repeating-linear-gradient(-45deg, rgba(255,255,255,0.06) 0px, rgba(255,255,255,0.06) 10px, transparent 10px, transparent 20px),
+        linear-gradient(180deg, #10b981 0%, #047857 52%, #065f46 53%, #057a55 100%);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.4), inset 0 -2px 5px rgba(0,0,0,0.45);
     }
     #pano-view[data-theme="zumrut-yesil"] .hdr-right {
-      background: linear-gradient(180deg, #0f766e 0%, #115e59 100%);
+      background:
+        repeating-linear-gradient(-45deg, rgba(255,255,255,0.06) 0px, rgba(255,255,255,0.06) 10px, transparent 10px, transparent 20px),
+        linear-gradient(180deg, #2dd4bf 0%, #0f766e 52%, #115e59 53%, #0d746d 100%);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.4), inset 0 -2px 5px rgba(0,0,0,0.45);
     }
-    #pano-view[data-theme="zumrut-yesil"] .hdr-logo-box { border-color: #d97706; background: #064e3b; }
+    #pano-view[data-theme="zumrut-yesil"] .hdr-logo-box {
+      border-color: #d97706;
+      background: linear-gradient(180deg, #0d6e53 0%, #064e3b 52%, #033326 53%, #064e3b 100%);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.3), inset 0 -2px 4px rgba(0,0,0,0.5);
+    }
     #pano-view[data-theme="zumrut-yesil"] .hdr-clock-box, #pano-view[data-theme="zumrut-yesil"] .hdr-date-box { border-color: #d97706; }
     #pano-view[data-theme="zumrut-yesil"] .region-slot { background: #fffdf7; border-radius: 6px; }
     #pano-view[data-theme="zumrut-yesil"] .mod-header.red,
@@ -1609,43 +1706,61 @@
     #pano-view[data-theme="zumrut-yesil"] .pano-table td.col-key { color: #065f46; }
     #pano-view[data-theme="zumrut-yesil"] .pano-footer { background: #fffbeb; border-top-color: #d97706; }
 
-    /* TEMA 5: BORDO & TURKUAZ (CUMHURİYET / DİNAMİK) */
+    /* TEMA 5: BORDO & TURKUAZ (CUMHURİYET / DİNAMİK — 3B ÜST MENÜ) */
     #pano-view[data-theme="bordo-turkuaz"],
     #pano-view[data-theme="bordo-turkuaz"] .pano-body,
     #pano-view[data-theme="bordo-turkuaz"] .region-stack { background: #3b0a18; }
     #pano-view[data-theme="bordo-turkuaz"] .pano-header { background: #3b0a18; border-bottom-color: #3b0a18; }
     #pano-view[data-theme="bordo-turkuaz"] .hdr-left {
-      background: linear-gradient(135deg, #be123c 0%, #881337 100%);
+      background:
+        repeating-linear-gradient(-45deg, rgba(255,255,255,0.06) 0px, rgba(255,255,255,0.06) 10px, transparent 10px, transparent 20px),
+        linear-gradient(180deg, #e11d48 0%, #be123c 52%, #881337 53%, #a6133a 100%);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.4), inset 0 -2px 5px rgba(0,0,0,0.48);
     }
     #pano-view[data-theme="bordo-turkuaz"] .hdr-right {
-      background: linear-gradient(135deg, #0e7490 0%, #155e75 100%);
+      background:
+        repeating-linear-gradient(-45deg, rgba(255,255,255,0.06) 0px, rgba(255,255,255,0.06) 10px, transparent 10px, transparent 20px),
+        linear-gradient(180deg, #22d3ee 0%, #0e7490 52%, #155e75 53%, #0e7490 100%);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.4), inset 0 -2px 5px rgba(0,0,0,0.48);
     }
-    #pano-view[data-theme="bordo-turkuaz"] .hdr-logo-box { border-color: #3b0a18; background: #4c0519; }
+    #pano-view[data-theme="bordo-turkuaz"] .hdr-logo-box {
+      border-color: #3b0a18;
+      background: linear-gradient(180deg, #6e0f2b 0%, #4c0519 52%, #2b040e 53%, #450618 100%);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.28), inset 0 -2px 4px rgba(0,0,0,0.55);
+    }
     #pano-view[data-theme="bordo-turkuaz"] .hdr-clock-box, #pano-view[data-theme="bordo-turkuaz"] .hdr-date-box { border-color: #3b0a18; }
     #pano-view[data-theme="bordo-turkuaz"] .region-slot { border-radius: 6px; background: #ffffff; }
     #pano-view[data-theme="bordo-turkuaz"] .pano-table tr:nth-child(even) { background: #fff1f2; }
     #pano-view[data-theme="bordo-turkuaz"] .pano-table td.col-key { color: #881337; }
     #pano-view[data-theme="bordo-turkuaz"] .pano-footer { background: #ffffff; border-top-color: #881337; }
 
-    /* TEMA 6: MİNİMALİST AYDINLIK (MODERN FLAT) */
+    /* TEMA 6: MİNİMALİST AYDINLIK (3B CAM EFEKTLİ AYDINLIK ÜST MENÜ) */
     #pano-view[data-theme="minimal-aydinlik"],
     #pano-view[data-theme="minimal-aydinlik"] .pano-body,
     #pano-view[data-theme="minimal-aydinlik"] .region-stack { background: #e2e8f0; gap: 8px; }
     #pano-view[data-theme="minimal-aydinlik"] .pano-body { padding: 8px; }
-    #pano-view[data-theme="minimal-aydinlik"] .pano-header { background: #ffffff; border-bottom: 2px solid #cbd5e1; }
+    #pano-view[data-theme="minimal-aydinlik"] .pano-header { background: #cbd5e1; border-bottom: 4px solid #94a3b8; }
     #pano-view[data-theme="minimal-aydinlik"] .hdr-left {
-      background: #ffffff;
-      box-shadow: none;
+      background:
+        repeating-linear-gradient(-45deg, rgba(15,23,42,0.035) 0px, rgba(15,23,42,0.035) 10px, transparent 10px, transparent 20px),
+        linear-gradient(180deg, #ffffff 0%, #eff4fa 52%, #dbe5f0 53%, #edf3f9 100%);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.95), inset 0 -2px 5px rgba(15,23,42,0.18);
     }
-    #pano-view[data-theme="minimal-aydinlik"] .hdr-school-name { color: #0f172a; text-shadow: none; }
+    #pano-view[data-theme="minimal-aydinlik"] .hdr-school-name { color: #0f172a; text-shadow: 0 1px 0 rgba(255,255,255,0.95), 0 2px 3px rgba(15,23,42,0.14); }
     #pano-view[data-theme="minimal-aydinlik"] .hdr-right {
-      background: #f8fafc;
-      box-shadow: none;
+      background:
+        repeating-linear-gradient(-45deg, rgba(2,132,199,0.04) 0px, rgba(2,132,199,0.04) 10px, transparent 10px, transparent 20px),
+        linear-gradient(180deg, #f8fbff 0%, #e4f0fb 52%, #cfe3f6 53%, #e6f1fb 100%);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.95), inset 0 -2px 5px rgba(2,132,199,0.18);
     }
-    #pano-view[data-theme="minimal-aydinlik"] .hdr-date { color: #334155; text-shadow: none; }
-    #pano-view[data-theme="minimal-aydinlik"] .hdr-hijri-date { color: #0f766e; text-shadow: none; }
-    #pano-view[data-theme="minimal-aydinlik"] .hdr-clock { color: #0284c7; text-shadow: none; }
-    #pano-view[data-theme="minimal-aydinlik"] .hdr-logo-box { background: #f1f5f9; border-color: #e2e8f0; }
+    #pano-view[data-theme="minimal-aydinlik"] .hdr-date { color: #1e293b; text-shadow: 0 1px 0 rgba(255,255,255,0.9); }
+    #pano-view[data-theme="minimal-aydinlik"] .hdr-hijri-date { color: #0f766e; text-shadow: 0 1px 0 rgba(255,255,255,0.9); }
+    #pano-view[data-theme="minimal-aydinlik"] .hdr-clock { color: #0369a1; text-shadow: 0 1px 0 rgba(255,255,255,0.95), 0 2px 3px rgba(2,132,199,0.18); }
+    #pano-view[data-theme="minimal-aydinlik"] .hdr-logo-box {
+      background: linear-gradient(180deg, #ffffff 0%, #e2e8f0 52%, #cbd5e1 53%, #e2e8f0 100%);
+      border-color: #94a3b8;
+      box-shadow: inset 0 1px 0 #ffffff, inset 0 -2px 4px rgba(15,23,42,0.15);
+    }
     #pano-view[data-theme="minimal-aydinlik"] .hdr-clock-box, #pano-view[data-theme="minimal-aydinlik"] .hdr-date-box { border-color: #e2e8f0; }
     #pano-view[data-theme="minimal-aydinlik"] .pano-col { background: transparent; }
     #pano-view[data-theme="minimal-aydinlik"] .region-slot {
@@ -1781,6 +1896,7 @@
       </div>
 
       <div class="set-actions">
+        <button id="btn-toggle-nav-dir" type="button" class="btn btn-secondary btn-sm" onclick="toggleSettingsMenuDir()" title="Ayarlar menüsünü yatay veya dikey yap">☰ Dikey Menü</button>
         <button class="btn btn-success btn-sm" onclick="saveAndExitSettings()">💾 Kaydet</button>
         <button class="btn btn-danger btn-sm" onclick="cancelSettings()">✖ İptal</button>
       </div>
@@ -1794,6 +1910,13 @@
           <div class="form-row">
             <label class="form-label">Okul Adı</label>
             <input id="s-schoolName" type="text" class="form-control" placeholder="Okul Adını Girin" />
+          </div>
+          <div class="form-row">
+            <label class="form-label">🔠 Üst Başlık (Okul Adı) Yazı Boyutu</label>
+            <div class="range-wrap">
+              <input id="s-headerTitleSize" type="range" min="60" max="180" step="5" oninput="document.getElementById('v-headerTitleSize').textContent='%'+this.value" />
+              <span id="v-headerTitleSize" class="range-val">%115</span>
+            </div>
           </div>
           <div class="form-row">
             <label class="form-label">🎨 Pano Teması</label>
@@ -2028,15 +2151,30 @@
         <div class="form-card" style="margin-bottom:14px;">
           <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:10px;">
             <div>
-              <h3 style="font-size:1.02rem;color:#0d47a1;">⭐ Kayıtlı Pano Şablonları & Hızlı Tema</h3>
-              <p style="font-size:0.8rem;color:#6c757d;">Mevcut klasik hal <strong>Şablon 1</strong> olarak kayıtlıdır. İstediğiniz zaman Şablon 1'e dönebilir veya kendi özel şablonlarınızı oluşturabilirsiniz.</p>
+              <h3 style="font-size:1.02rem;color:#0d47a1;">📌 İsimli Kayıtlı Şablonlarım & Son 5 Kayıt</h3>
+              <p style="font-size:0.8rem;color:#6c757d;">İsim verip kaydettiğiniz özel şablonlar aşağıda listelenir. Ayrıca değişiklik yapıp <strong>Kaydet</strong> dediğiniz <strong>son 5 şablon</strong> otomatik saklanır ve tek tıkla geri yüklenir.</p>
             </div>
             <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;">
-              <input id="tpl-new-name" type="text" class="form-control" style="width:200px;" placeholder="Yeni şablon adı (Örn: Şablon 2)" />
-              <button class="btn btn-success btn-sm" onclick="saveCurrentAsTemplate()">💾 Şablon Olarak Kaydet</button>
+              <input id="tpl-new-name" type="text" class="form-control" style="width:220px;" placeholder="Şablon adı yazın (Örn: Cuma Düzeni)" />
+              <button class="btn btn-success btn-sm" onclick="saveCurrentAsTemplate()">💾 İsimle Şablon Kaydet</button>
             </div>
           </div>
-          <div id="tpl-chips-wrap" style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;"></div>
+
+          <div style="margin-bottom:12px;">
+            <div style="font-size:0.8rem;font-weight:700;color:#0d47a1;margin-bottom:6px;">📌 İsim Verip Kaydettiğim Şablonlar:</div>
+            <div id="tpl-user-chips-wrap" style="display:flex;gap:8px;flex-wrap:wrap;"></div>
+          </div>
+
+          <div style="border-top:1px solid #eef0f2;padding-top:10px;margin-bottom:12px;">
+            <div style="font-size:0.8rem;font-weight:700;color:#b45309;margin-bottom:6px;">🕒 Son 5 Kaydedilen Şablon (Değişiklik Geçmişi — Tek Tıkla Ulaş):</div>
+            <div id="tpl-recent-chips-wrap" style="display:flex;gap:8px;flex-wrap:wrap;"></div>
+          </div>
+
+          <div style="border-top:1px solid #eef0f2;padding-top:10px;margin-bottom:12px;">
+            <div style="font-size:0.78rem;font-weight:700;color:#64748b;margin-bottom:6px;">⭐ Hazır Başlangıç Şablonları:</div>
+            <div id="tpl-chips-wrap" style="display:flex;gap:8px;flex-wrap:wrap;"></div>
+          </div>
+
           <div style="border-top:1px solid #eef0f2;padding-top:10px;">
             <div style="font-size:0.82rem;font-weight:700;color:#334155;margin-bottom:8px;">🎨 Aktif Tema Seçimi:</div>
             <div id="ly-theme-grid" class="theme-grid"></div>
@@ -2045,7 +2183,7 @@
 
         <!-- BÖLGE GÖRÜNÜRLÜK VE BOYUTLANDIRMA -->
         <div class="form-card" style="margin-bottom:14px;">
-          <h3 style="font-size:1rem;margin-bottom:10px;">📐 Bölge Görünürlük & Genişlik / Yükseklik</h3>
+          <h3 style="font-size:1rem;margin-bottom:10px;">📐 Bölge Görünürlük, Genişlik & Yatay/Dikey Dizilim</h3>
           <div id="layout-live-preview" class="layout-preview-frame"></div>
 
           <div class="form-row">
@@ -2054,10 +2192,16 @@
                 <input id="ly-left-vis" type="checkbox" onchange="updateRegionVis('left', this.checked)" /> Sol Menü Göster
               </label>
             </label>
-            <div class="range-wrap">
-              <span style="font-size:0.8rem;color:#6c757d;">Genişlik:</span>
-              <input id="ly-left-width" type="range" min="12" max="48" oninput="updateRegionSize('left', this.value)" />
-              <span id="v-ly-left-width" class="range-val">21%</span>
+            <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
+              <div class="range-wrap" style="flex:1;min-width:180px;">
+                <span style="font-size:0.8rem;color:#6c757d;">Genişlik:</span>
+                <input id="ly-left-width" type="range" min="12" max="48" oninput="updateRegionSize('left', this.value)" />
+                <span id="v-ly-left-width" class="range-val">21%</span>
+              </div>
+              <select id="ly-left-orient" class="form-select" style="width:auto;font-size:0.82rem;" onchange="updateRegionOrient('left', this.value)">
+                <option value="vertical">Üst Üste (Dikey)</option>
+                <option value="horizontal">Yan Yana (Yatay)</option>
+              </select>
             </div>
           </div>
           <div class="form-row">
@@ -2068,7 +2212,7 @@
             </label>
             <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
               <span style="font-size:0.8rem;color:#6c757d;">Çoklu Modül Dizilimi:</span>
-              <select id="ly-center-orient" class="form-select" style="width:auto;" onchange="updateCenterOrient(this.value)">
+              <select id="ly-center-orient" class="form-select" style="width:auto;" onchange="updateRegionOrient('center', this.value)">
                 <option value="vertical">Üst Üste (Dikey)</option>
                 <option value="horizontal">Yan Yana (Yatay)</option>
               </select>
@@ -2080,10 +2224,16 @@
                 <input id="ly-right-vis" type="checkbox" onchange="updateRegionVis('right', this.checked)" /> Sağ Menü Göster
               </label>
             </label>
-            <div class="range-wrap">
-              <span style="font-size:0.8rem;color:#6c757d;">Genişlik:</span>
-              <input id="ly-right-width" type="range" min="12" max="48" oninput="updateRegionSize('right', this.value)" />
-              <span id="v-ly-right-width" class="range-val">21%</span>
+            <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
+              <div class="range-wrap" style="flex:1;min-width:180px;">
+                <span style="font-size:0.8rem;color:#6c757d;">Genişlik:</span>
+                <input id="ly-right-width" type="range" min="12" max="48" oninput="updateRegionSize('right', this.value)" />
+                <span id="v-ly-right-width" class="range-val">21%</span>
+              </div>
+              <select id="ly-right-orient" class="form-select" style="width:auto;font-size:0.82rem;" onchange="updateRegionOrient('right', this.value)">
+                <option value="vertical">Üst Üste (Dikey)</option>
+                <option value="horizontal">Yan Yana (Yatay)</option>
+              </select>
             </div>
           </div>
           <div class="form-row">
@@ -2132,10 +2282,14 @@
               <button id="btn-sess-afternoon" class="btn btn-outline btn-sm" onclick="switchLessonSession('afternoon')">Öğlenci</button>
             </div>
           </div>
-          <label style="display:inline-flex;align-items:center;gap:7px;font-size:0.88rem;cursor:pointer;margin-bottom:10px;">
-            <input id="lt-sameEveryDay" type="checkbox" onchange="onSameEveryDayChange()" /> Her gün için aynı programı uygula
-          </label>
-          <div id="lt-day-tabs" style="display:none;gap:6px;flex-wrap:wrap;margin-bottom:10px;"></div>
+          <div style="display:flex;flex-wrap:wrap;gap:16px;align-items:center;margin-bottom:12px;font-size:0.88rem;padding:9px 12px;background:#f8fafc;border:1px solid #dee2e6;border-radius:6px;">
+            <strong>Gün Düzeni:</strong>
+            <label style="cursor:pointer;"><input type="radio" name="lt-dayMode" value="same" onchange="onLessonDayModeChange()" /> Tüm günler aynı</label>
+            <label style="cursor:pointer;color:#0f766e;font-weight:700;"><input type="radio" name="lt-dayMode" value="friday" onchange="onLessonDayModeChange()" /> 🕌 Cuma günü farklı (Pzt–Per aynı, Cuma ayrı)</label>
+            <label style="cursor:pointer;"><input type="radio" name="lt-dayMode" value="perDay" onchange="onLessonDayModeChange()" /> Her gün ayrı ayrı</label>
+          </div>
+          <div id="lt-day-tabs" style="display:none;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:10px;"></div>
+          <div id="lt-day-info" style="display:none;margin-bottom:10px;padding:8px 12px;border-radius:6px;font-size:0.82rem;"></div>
           <div id="lt-cards-grid" class="lesson-grid"></div>
         </div>
       </div>
@@ -2988,6 +3142,8 @@
       return {
         general: {
           schoolName: 'ISPARTA ANADOLU İMAM HATİP LİSESİ',
+          headerTitleSize: 115,
+          settingsMenuDir: 'horizontal', // horizontal | vertical
           logoMode: 'emblem', // emblem | custom | lcd
           logoUrl: '',
           theme: 'classic',
@@ -3028,13 +3184,29 @@
         },
         lessonTimes: {
           mode: 'normal',
-          sameEveryDay: true,
-          morning: { ALL: JSON.parse(JSON.stringify(defaultLessons)) },
-          afternoon: { ALL: [
-            { start: '13:00', end: '13:40' }, { start: '13:50', end: '14:30' },
-            { start: '14:40', end: '15:20' }, { start: '15:30', end: '16:10' },
-            { start: '16:20', end: '17:00' }, { start: '17:10', end: '17:50' }
-          ]}
+          sameEveryDay: false,
+          dayMode: 'friday', // same | friday | perDay
+          morning: {
+            ALL: JSON.parse(JSON.stringify(defaultLessons)),
+            CUM: [
+              { start: '08:30', end: '09:10' }, { start: '09:20', end: '10:00' },
+              { start: '10:10', end: '10:50' }, { start: '11:00', end: '11:40' },
+              { start: '11:50', end: '12:30' }, { start: '14:00', end: '14:40' },
+              { start: '14:50', end: '15:30' }, { start: '15:40', end: '16:20' }
+            ]
+          },
+          afternoon: {
+            ALL: [
+              { start: '13:00', end: '13:40' }, { start: '13:50', end: '14:30' },
+              { start: '14:40', end: '15:20' }, { start: '15:30', end: '16:10' },
+              { start: '16:20', end: '17:00' }, { start: '17:10', end: '17:50' }
+            ],
+            CUM: [
+              { start: '14:00', end: '14:40' }, { start: '14:50', end: '15:30' },
+              { start: '15:40', end: '16:20' }, { start: '16:30', end: '17:10' },
+              { start: '17:20', end: '18:00' }, { start: '18:10', end: '18:50' }
+            ]
+          }
         },
         classes,
         schedule,
@@ -3098,6 +3270,7 @@
         activeTemplateId: 'sablon-1',
         layout: getTemplate1Layout(),
         templates: getDefaultTemplates(),
+        recentTemplates: [],
         cloud: {
           adminPin: '',
           rtdbUrl: '',
@@ -3332,10 +3505,23 @@
         right: { ...defLy.right, ...(sLy.right || {}) },
         footer: { ...defLy.footer, ...(sLy.footer || {}) }
       };
-      // Yerleşik şablonları koru
+      // Ders saatleri gün modu geriye dönük uyumluluğu
+      if (!saved.lessonTimes || !saved.lessonTimes.dayMode) {
+        merged.lessonTimes.dayMode = (saved.lessonTimes && saved.lessonTimes.sameEveryDay === false) ? 'perDay' : 'friday';
+      }
+      merged.lessonTimes.sameEveryDay = merged.lessonTimes.dayMode === 'same';
+      if (!merged.lessonTimes.morning.CUM) {
+        merged.lessonTimes.morning.CUM = JSON.parse(JSON.stringify(merged.lessonTimes.morning.ALL || def.lessonTimes.morning.CUM));
+      }
+      if (!merged.lessonTimes.afternoon.CUM) {
+        merged.lessonTimes.afternoon.CUM = JSON.parse(JSON.stringify(merged.lessonTimes.afternoon.ALL || def.lessonTimes.afternoon.CUM));
+      }
+
+      // Yerleşik şablonları koru ve son 5 kaydedilen şablonu taşı
       const baseTpls = getDefaultTemplates();
       const userTpls = Array.isArray(saved.templates) ? saved.templates.filter(t => !t.builtIn) : [];
       merged.templates = [...baseTpls, ...userTpls];
+      merged.recentTemplates = Array.isArray(saved.recentTemplates) ? saved.recentTemplates.slice(0, 5) : [];
 
       // GitHub Pages üzerindeysek ve depo bilgisi boşsa otomatik doldur
       const ghAuto = detectGitHubPagesRepo();
@@ -3786,9 +3972,21 @@
       return `${hDay} ${TR_HIJRI_MONTHS[(hMonth - 1 + 12) % 12]} ${hYear}`;
     }
 
+    function getLessonDayMode(ltObj) {
+      const lt = ltObj || {};
+      if (lt.dayMode === 'same' || lt.dayMode === 'friday' || lt.dayMode === 'perDay') return lt.dayMode;
+      return lt.sameEveryDay === false ? 'perDay' : 'same';
+    }
+
     function getActiveLessonList(now) {
       const lt = config.lessonTimes || {};
-      const key = lt.sameEveryDay !== false ? 'ALL' : now.dayKey;
+      const dayMode = getLessonDayMode(lt);
+      let key = 'ALL';
+      if (dayMode === 'friday') {
+        key = now.dayKey === 'CUM' ? 'CUM' : 'ALL';
+      } else if (dayMode === 'perDay') {
+        key = now.dayKey;
+      }
       const morning = (lt.morning && (lt.morning[key] || lt.morning.ALL)) || [];
       if (lt.mode === 'dual') {
         const afternoon = (lt.afternoon && (lt.afternoon[key] || lt.afternoon.ALL)) || [];
@@ -4131,7 +4329,9 @@
 
     function renderPanoHeader() {
       const now = getNow();
-      document.getElementById('p-school-name').textContent = config.general.schoolName;
+      const schoolEl = document.getElementById('p-school-name');
+      schoolEl.textContent = config.general.schoolName;
+      schoolEl.style.setProperty('--hdr-title-scale', String((Number(config.general.headerTitleSize) || 115) / 100));
       document.getElementById('p-date').textContent = formatCustomDate(now.date, config.general.dateFormat);
       const hijriEl = document.getElementById('p-hijri-date');
       if (hijriEl) {
@@ -4572,9 +4772,10 @@
         const lesson = ((config.schedule[cls] || {})[now.dayKey] || [])[bell.periodIdx] || '-';
         return `<tr><td class="col-key" style="font-size:${tblSize}rem;">${esc(cls)}</td><td class="col-val" style="font-size:${tblSize}rem;">${esc(lesson)}</td></tr>`;
       }).join('');
+      const isFridayMode = now.dayKey === 'CUM' && getLessonDayMode(config.lessonTimes) === 'friday';
       return `
         <div class="col-fade" style="display:flex;flex-direction:column;height:100%;min-height:0;">
-          <div class="mod-header green">📅 Ders Programı</div>
+          <div class="mod-header green">📅 Ders Programı${isFridayMode ? ' (🕌 Cuma)' : ''}</div>
           <div class="bell-alert-box" style="font-size:${bellSize}rem;">${bell.text}</div>
           <div style="flex:1;overflow-y:auto;"><table class="pano-table"><tbody>${rows}</tbody></table></div>
         </div>
@@ -4765,7 +4966,7 @@
         return;
       }
 
-      const isHoriz = regionKey === 'center' && reg.orientation === 'horizontal' && builtItems.length > 1;
+      const isHoriz = reg.orientation === 'horizontal' && builtItems.length > 1;
       const hasFlexSibling = builtItems.some(x => x.key !== 'exam' && x.key !== 'birthdays');
 
       col.innerHTML = `
@@ -5243,8 +5444,59 @@
       }
     }
 
+    function applySettingsMenuDir(dir) {
+      const mode = dir === 'vertical' ? 'vertical' : 'horizontal';
+      const sv = document.getElementById('settings-view');
+      if (sv) sv.classList.toggle('vertical-nav', mode === 'vertical');
+      const btn = document.getElementById('btn-toggle-nav-dir');
+      if (btn) btn.textContent = mode === 'vertical' ? '▭ Yatay Menü' : '☰ Dikey Menü';
+      try { localStorage.setItem('lcdPanoSettingsMenuDir', mode); } catch (e) {}
+    }
+
+    function toggleSettingsMenuDir() {
+      const sv = document.getElementById('settings-view');
+      const next = sv && sv.classList.contains('vertical-nav') ? 'horizontal' : 'vertical';
+      if (draft && draft.general) draft.general.settingsMenuDir = next;
+      applySettingsMenuDir(next);
+    }
+
+    function recordRecentTemplate(cfg) {
+      if (!cfg || !cfg.layout) return;
+      const snapObj = {
+        layout: cfg.layout,
+        theme: (cfg.general && cfg.general.theme) || 'classic',
+        headerTitleSize: (cfg.general && Number(cfg.general.headerTitleSize)) || 115
+      };
+      const fp = JSON.stringify(snapObj);
+      const prev = Array.isArray(cfg.recentTemplates) ? cfg.recentTemplates : [];
+      if (prev.length > 0) {
+        const firstFp = JSON.stringify({
+          layout: prev[0].layout,
+          theme: prev[0].theme || 'classic',
+          headerTitleSize: Number(prev[0].headerTitleSize) || 115
+        });
+        if (firstFp === fp) return;
+      }
+      const d = new Date();
+      const pad = n => String(n).padStart(2, '0');
+      const savedAt = `${pad(d.getDate())}.${pad(d.getMonth() + 1)} ${pad(d.getHours())}:${pad(d.getMinutes())}`;
+      const themeObj = THEMES.find(t => t.id === snapObj.theme);
+      const entry = {
+        id: 'rec-' + Date.now(),
+        savedAt,
+        themeName: themeObj ? themeObj.name : 'Klasik',
+        layout: JSON.parse(JSON.stringify(snapObj.layout)),
+        theme: snapObj.theme,
+        headerTitleSize: snapObj.headerTitleSize
+      };
+      cfg.recentTemplates = [entry, ...prev].slice(0, 5);
+    }
+
     function openSettings(tab = 'general') {
       draft = JSON.parse(JSON.stringify(config));
+      const savedDir = localStorage.getItem('lcdPanoSettingsMenuDir') || (draft.general && draft.general.settingsMenuDir) || 'horizontal';
+      draft.general.settingsMenuDir = savedDir;
+      applySettingsMenuDir(savedDir);
       document.getElementById('pano-view').style.display = 'none';
       document.getElementById('settings-view').classList.add('active');
       fillSettingsForms();
@@ -5261,6 +5513,7 @@
     async function saveAndExitSettings() {
       collectSettingsFromForms();
       config = JSON.parse(JSON.stringify(draft));
+      recordRecentTemplate(config);
       draft = null;
       document.getElementById('settings-view').classList.remove('active');
       document.getElementById('pano-view').style.display = 'flex';
@@ -5307,6 +5560,9 @@
       document.getElementById('s-globalFontScale').value = g.globalFontScale || 100;
       document.getElementById('v-globalFontScale').textContent = '%' + (g.globalFontScale || 100);
       document.getElementById('s-schoolName').value = g.schoolName;
+      const hts = Number(g.headerTitleSize) || 115;
+      document.getElementById('s-headerTitleSize').value = hts;
+      document.getElementById('v-headerTitleSize').textContent = '%' + hts;
       const logoRadio = document.querySelector(`input[name="s-logoMode"][value="${g.logoMode || 'emblem'}"]`);
       if (logoRadio) logoRadio.checked = true;
       document.getElementById('s-logoUrl').value = g.logoUrl || '';
@@ -5416,6 +5672,7 @@
       g.autoFit = document.getElementById('s-autoFit').checked;
       g.globalFontScale = Number(document.getElementById('s-globalFontScale').value) || 100;
       g.schoolName = document.getElementById('s-schoolName').value.trim() || 'DİJİTAL OKUL PANOSU';
+      g.headerTitleSize = Number(document.getElementById('s-headerTitleSize').value) || 115;
       const checkedLogo = document.querySelector('input[name="s-logoMode"]:checked');
       g.logoMode = checkedLogo ? checkedLogo.value : 'emblem';
       g.logoUrl = document.getElementById('s-logoUrl').value.trim();
@@ -5497,15 +5754,29 @@
     }
 
     // --- DERS SAATLERİ ---
+    function getDraftLessonKey() {
+      const dm = getLessonDayMode(draft.lessonTimes);
+      if (dm === 'same') return 'ALL';
+      if (dm === 'friday') return ltDay === 'CUM' ? 'CUM' : 'ALL';
+      return DAY_KEYS.includes(ltDay) ? ltDay : 'PTS';
+    }
+
     function getDraftLessonList() {
       const bucket = draft.lessonTimes[ltSession];
-      const key = draft.lessonTimes.sameEveryDay ? 'ALL' : ltDay;
+      const key = getDraftLessonKey();
       if (!bucket[key]) bucket[key] = JSON.parse(JSON.stringify(bucket.ALL || [{ start:'08:30', end:'09:10' }]));
       return bucket[key];
     }
+
     function renderLessonTimesEditor() {
+      const dm = getLessonDayMode(draft.lessonTimes);
+      draft.lessonTimes.dayMode = dm;
+      draft.lessonTimes.sameEveryDay = dm === 'same';
+
       document.querySelector(`input[name="lt-mode"][value="${draft.lessonTimes.mode}"]`).checked = true;
-      document.getElementById('lt-sameEveryDay').checked = draft.lessonTimes.sameEveryDay;
+      const dmRadio = document.querySelector(`input[name="lt-dayMode"][value="${dm}"]`);
+      if (dmRadio) dmRadio.checked = true;
+
       document.getElementById('lt-session-wrap').style.display = draft.lessonTimes.mode === 'dual' ? 'flex' : 'none';
       const btnMorning = document.getElementById('btn-sess-morning');
       const btnAfternoon = document.getElementById('btn-sess-afternoon');
@@ -5513,9 +5784,39 @@
         btnMorning.className = `btn btn-sm ${ltSession === 'morning' ? 'btn-primary' : 'btn-outline'}`;
         btnAfternoon.className = `btn btn-sm ${ltSession === 'afternoon' ? 'btn-primary' : 'btn-outline'}`;
       }
+
       const dayTabs = document.getElementById('lt-day-tabs');
-      dayTabs.style.display = draft.lessonTimes.sameEveryDay ? 'none' : 'flex';
-      dayTabs.innerHTML = DAY_KEYS.map(dk => `<button class="btn btn-sm ${dk === ltDay ? 'btn-primary' : 'btn-outline'}" onclick="window.setLtDay('${dk}')">${dk}</button>`).join('');
+      const dayInfo = document.getElementById('lt-day-info');
+      if (dm === 'same') {
+        dayTabs.style.display = 'none';
+        dayInfo.style.display = 'none';
+      } else if (dm === 'friday') {
+        if (ltDay !== 'ALL' && ltDay !== 'CUM') ltDay = 'ALL';
+        dayTabs.style.display = 'flex';
+        dayTabs.innerHTML = `
+          <button class="btn btn-sm ${ltDay === 'ALL' ? 'btn-primary' : 'btn-outline'}" onclick="window.setLtDay('ALL')">📅 Pazartesi – Perşembe (Normal)</button>
+          <button class="btn btn-sm ${ltDay === 'CUM' ? 'btn-success' : 'btn-outline'}" onclick="window.setLtDay('CUM')">🕌 Cuma Günü Ders Saatleri</button>
+          ${ltDay === 'CUM' ? `<button class="btn btn-warning btn-sm" onclick="window.copyNormalTimesToFriday()">📋 Normal Saatleri Cuma'ya Kopyala</button>` : ''}
+        `;
+        dayInfo.style.display = 'block';
+        if (ltDay === 'CUM') {
+          dayInfo.style.background = '#ecfdf5';
+          dayInfo.style.border = '1px solid #6ee7b7';
+          dayInfo.style.color = '#065f46';
+          dayInfo.innerHTML = '🕌 <strong>Cuma Günü Ders Saatleri</strong> düzenleniyor. Cuma namazı arasına göre başlangıç/bitiş saatlerini buradan ayarlayabilirsiniz; pano Cuma günleri otomatik olarak bu saatleri kullanır.';
+        } else {
+          dayInfo.style.background = '#eff6ff';
+          dayInfo.style.border = '1px solid #bfdbfe';
+          dayInfo.style.color = '#1e40af';
+          dayInfo.innerHTML = '📅 <strong>Pazartesi – Perşembe</strong> (ve hafta sonu) ders saatleri düzenleniyor. Cuma saatlerini ayarlamak için yukarıdan <strong>🕌 Cuma Günü Ders Saatleri</strong> sekmesine geçin.';
+        }
+      } else {
+        if (!DAY_KEYS.includes(ltDay)) ltDay = 'PTS';
+        dayTabs.style.display = 'flex';
+        dayTabs.innerHTML = DAY_KEYS.map(dk => `<button class="btn btn-sm ${dk === ltDay ? 'btn-primary' : 'btn-outline'}" onclick="window.setLtDay('${dk}')">${dk}</button>`).join('');
+        dayInfo.style.display = 'none';
+      }
+
       const list = getDraftLessonList();
       document.getElementById('lt-cards-grid').innerHTML = list.map((item, i) => `
         <div class="lesson-card">
@@ -5852,15 +6153,48 @@
     }
 
     function renderTemplateChips() {
-      const wrap = document.getElementById('tpl-chips-wrap');
-      if (!wrap || !draft) return;
+      if (!draft) return;
       const tpls = draft.templates || getDefaultTemplates();
-      wrap.innerHTML = tpls.map(t => `
-        <div class="tpl-chip ${draft.activeTemplateId === t.id ? 'active-tpl' : ''}" onclick="window.applyTemplateById('${esc(t.id)}')">
-          <span>${t.builtIn ? '⭐' : '📌'} ${esc(t.name)}</span>
-          ${!t.builtIn ? `<span style="margin-left:4px;opacity:0.8;" title="Sil" onclick="event.stopPropagation();window.deleteTemplateById('${esc(t.id)}')">✖</span>` : ''}
-        </div>
-      `).join('');
+      const userTpls = tpls.filter(t => !t.builtIn);
+      const builtInTpls = tpls.filter(t => t.builtIn);
+      const recentTpls = Array.isArray(draft.recentTemplates) ? draft.recentTemplates.slice(0, 5) : [];
+
+      const userWrap = document.getElementById('tpl-user-chips-wrap');
+      if (userWrap) {
+        if (userTpls.length) {
+          userWrap.innerHTML = userTpls.map(t => `
+            <div class="tpl-chip ${draft.activeTemplateId === t.id ? 'active-tpl' : ''}" onclick="window.applyTemplateById('${esc(t.id)}')">
+              <span>📌 ${esc(t.name)}</span>
+              <span style="margin-left:4px;opacity:0.85;" title="Şablonu Sil" onclick="event.stopPropagation();window.deleteTemplateById('${esc(t.id)}')">✖</span>
+            </div>
+          `).join('');
+        } else {
+          userWrap.innerHTML = `<span style="font-size:0.8rem;color:#6c757d;">Henüz isim verip kaydettiğiniz bir şablon yok. Yukarıya ad yazıp <strong>💾 İsimle Şablon Kaydet</strong> butonuna basın.</span>`;
+        }
+      }
+
+      const recentWrap = document.getElementById('tpl-recent-chips-wrap');
+      if (recentWrap) {
+        if (recentTpls.length) {
+          recentWrap.innerHTML = recentTpls.map((r, idx) => `
+            <div class="tpl-chip recent-chip ${draft.activeTemplateId === r.id ? 'active-tpl' : ''}" onclick="window.applyRecentTemplateById('${esc(r.id)}')" title="Bu kaydedilen şablonu yükle">
+              <span>🕒 #${idx + 1} · ${esc(r.savedAt || '')} · ${esc(r.themeName || 'Klasik')}</span>
+              <span style="margin-left:4px;opacity:0.9;" title="İsim verip Kalıcı Şablonlara Ekle" onclick="event.stopPropagation();window.promoteRecentTemplate('${esc(r.id)}')">📌</span>
+            </div>
+          `).join('');
+        } else {
+          recentWrap.innerHTML = `<span style="font-size:0.8rem;color:#6c757d;">Değişiklik yapıp <strong>💾 Kaydet</strong> butonuna bastıkça son 5 şablonunuz burada otomatik listelenir.</span>`;
+        }
+      }
+
+      const builtInWrap = document.getElementById('tpl-chips-wrap');
+      if (builtInWrap) {
+        builtInWrap.innerHTML = builtInTpls.map(t => `
+          <div class="tpl-chip ${draft.activeTemplateId === t.id ? 'active-tpl' : ''}" onclick="window.applyTemplateById('${esc(t.id)}')">
+            <span>⭐ ${esc(t.name)}</span>
+          </div>
+        `).join('');
+      }
     }
 
     function getModuleShortLabel(key) {
@@ -5941,11 +6275,13 @@
       document.getElementById('ly-left-vis').checked = ly.left.visible !== false;
       document.getElementById('ly-left-width').value = ly.left.width || 21;
       document.getElementById('v-ly-left-width').textContent = (ly.left.width || 21) + '%';
+      document.getElementById('ly-left-orient').value = ly.left.orientation || 'vertical';
       document.getElementById('ly-center-vis').checked = ly.center.visible !== false;
       document.getElementById('ly-center-orient').value = ly.center.orientation || 'vertical';
       document.getElementById('ly-right-vis').checked = ly.right.visible !== false;
       document.getElementById('ly-right-width').value = ly.right.width || 21;
       document.getElementById('v-ly-right-width').textContent = (ly.right.width || 21) + '%';
+      document.getElementById('ly-right-orient').value = ly.right.orientation || 'vertical';
       document.getElementById('ly-footer-vis').checked = ly.footer.visible !== false;
       document.getElementById('ly-footer-height').value = ly.footer.height || 10.5;
       document.getElementById('v-ly-footer-height').textContent = (ly.footer.height || 10.5) + '%';
@@ -6065,10 +6401,14 @@
       });
       XLSX.utils.book_append_sheet(wb, XLSX.utils.aoa_to_sheet(schedRows), 'DersProgrami');
 
-      // 3. Ders Saatleri
+      // 3. Ders Saatleri (Normal & Cuma)
       const ltRows = [['Ders', 'Baslangic', 'Bitis']];
       ((src.lessonTimes.morning && src.lessonTimes.morning.ALL) || []).forEach((l, i) => ltRows.push([i + 1, l.start, l.end]));
       XLSX.utils.book_append_sheet(wb, XLSX.utils.aoa_to_sheet(ltRows), 'DersSaatleri');
+
+      const ltCumRows = [['Ders', 'Baslangic', 'Bitis']];
+      ((src.lessonTimes.morning && (src.lessonTimes.morning.CUM || src.lessonTimes.morning.ALL)) || []).forEach((l, i) => ltCumRows.push([i + 1, l.start, l.end]));
+      XLSX.utils.book_append_sheet(wb, XLSX.utils.aoa_to_sheet(ltCumRows), 'CumaDersSaatleri');
 
       // 4. Ayet / Hadis
       const ahRows = [['Tur', 'Metin', 'Kaynak']];
@@ -6139,6 +6479,20 @@
               end: String(r.Bitis || r['Bitiş'] || '').trim()
             })).filter(x => x.start && x.end);
             if (list.length) { draft.lessonTimes.morning.ALL = list; count++; }
+          }
+
+          if (wb.Sheets['CumaDersSaatleri']) {
+            const rows = XLSX.utils.sheet_to_json(wb.Sheets['CumaDersSaatleri'], { defval: '' });
+            const list = rows.map(r => ({
+              start: String(r.Baslangic || r['Başlangıç'] || '').trim(),
+              end: String(r.Bitis || r['Bitiş'] || '').trim()
+            })).filter(x => x.start && x.end);
+            if (list.length) {
+              draft.lessonTimes.morning.CUM = list;
+              draft.lessonTimes.dayMode = 'friday';
+              draft.lessonTimes.sameEveryDay = false;
+              count++;
+            }
           }
 
           if (wb.Sheets['AyetHadis']) {
@@ -6353,11 +6707,13 @@
       ctxToggleFullscreen: () => { hideContextMenu(); toggleFullscreen(); },
       ctxOpenSettings: () => { hideContextMenu(); requestOpenSettings('general'); },
       ctxOpenLayout: () => { hideContextMenu(); requestOpenSettings('layout'); },
+      toggleSettingsMenuDir,
       ctxLoadTemplate1: () => {
         hideContextMenu();
         config.layout = getTemplate1Layout();
         config.activeTemplateId = 'sablon-1';
         regionPageIdx = { left: 0, center: 0, right: 0 };
+        recordRecentTemplate(config);
         renderEntirePano();
         pushConfigToCloud(config);
         showToast('Şablon 1 (Klasik LCD Pano) yüklendi!', 'success');
@@ -6367,6 +6723,7 @@
         const curIdx = THEMES.findIndex(t => t.id === (config.general.theme || 'classic'));
         const nextTheme = THEMES[(curIdx + 1) % THEMES.length];
         config.general.theme = nextTheme.id;
+        recordRecentTemplate(config);
         applyTheme();
         scheduleAutoFit();
         pushConfigToCloud(config);
@@ -6390,6 +6747,7 @@
         renderTemplateChips(); renderLayoutPreview();
       },
       updateCenterOrient: (val) => { draft.layout.center.orientation = val; draft.activeTemplateId = 'custom'; renderLayoutRegionEditor(); renderLayoutPreview(); },
+      updateRegionOrient: (rk, val) => { draft.layout[rk].orientation = val; draft.activeTemplateId = 'custom'; renderTemplateChips(); renderLayoutRegionEditor(); renderLayoutPreview(); },
       updateFooterVis: (val) => { draft.layout.footer.visible = val; draft.activeTemplateId = 'custom'; renderTemplateChips(); renderLayoutPreview(); },
       updateFooterHeight: (val) => {
         draft.layout.footer.height = Number(val);
@@ -6427,20 +6785,87 @@
         const t = (draft.templates || []).find(x => x.id === id);
         if (!t) return;
         draft.layout = JSON.parse(JSON.stringify(t.layout));
+        if (t.theme) draft.general.theme = t.theme;
+        if (t.headerTitleSize) {
+          draft.general.headerTitleSize = Number(t.headerTitleSize);
+          const inp = document.getElementById('s-headerTitleSize');
+          const lbl = document.getElementById('v-headerTitleSize');
+          if (inp) inp.value = draft.general.headerTitleSize;
+          if (lbl) lbl.textContent = '%' + draft.general.headerTitleSize;
+        }
         draft.activeTemplateId = t.id;
         renderLayoutEditor();
         showToast(`"${t.name}" uygulandı. Kaydet butonuna basarak yayınlayın.`, 'success');
       },
+      applyRecentTemplateById: (id) => {
+        const r = (draft.recentTemplates || []).find(x => x.id === id);
+        if (!r) return;
+        draft.layout = JSON.parse(JSON.stringify(r.layout));
+        if (r.theme) draft.general.theme = r.theme;
+        if (r.headerTitleSize) {
+          draft.general.headerTitleSize = Number(r.headerTitleSize);
+          const inp = document.getElementById('s-headerTitleSize');
+          const lbl = document.getElementById('v-headerTitleSize');
+          if (inp) inp.value = draft.general.headerTitleSize;
+          if (lbl) lbl.textContent = '%' + draft.general.headerTitleSize;
+        }
+        draft.activeTemplateId = r.id;
+        renderLayoutEditor();
+        showToast(`Son kayıt (${r.savedAt}) yüklendi. Kaydet butonuna basarak yayınlayın.`, 'success');
+      },
+      promoteRecentTemplate: (id) => {
+        const r = (draft.recentTemplates || []).find(x => x.id === id);
+        if (!r) return;
+        const name = prompt('Bu son kaydı hangi isimle Kayıtlı Şablonlarınıza eklemek istersiniz?', `Şablon (${r.savedAt})`);
+        if (!name || !name.trim()) return;
+        const cleanName = name.trim();
+        if (!draft.templates) draft.templates = getDefaultTemplates();
+        const existing = draft.templates.find(t => !t.builtIn && t.name.toLowerCase() === cleanName.toLowerCase());
+        const payload = {
+          layout: JSON.parse(JSON.stringify(r.layout)),
+          theme: r.theme || draft.general.theme || 'classic',
+          headerTitleSize: Number(r.headerTitleSize) || Number(draft.general.headerTitleSize) || 115
+        };
+        if (existing) {
+          Object.assign(existing, payload);
+          draft.activeTemplateId = existing.id;
+        } else {
+          const nid = 'tpl-' + Date.now();
+          draft.templates.push({ id: nid, name: cleanName, builtIn: false, ...payload });
+          draft.activeTemplateId = nid;
+        }
+        renderTemplateChips();
+        showToast(`"${cleanName}" kayıtlı şablonlara eklendi!`, 'success');
+      },
       saveCurrentAsTemplate: () => {
         const inp = document.getElementById('tpl-new-name');
-        const name = inp.value.trim() || `Şablon ${(draft.templates?.length || 1) + 1}`;
-        const id = 'tpl-' + Date.now();
+        const name = inp.value.trim();
+        if (!name) {
+          showToast('Lütfen şablon için bir isim yazın.', 'error');
+          inp.focus();
+          return;
+        }
         if (!draft.templates) draft.templates = getDefaultTemplates();
-        draft.templates.push({ id, name, builtIn: false, layout: JSON.parse(JSON.stringify(draft.layout)) });
-        draft.activeTemplateId = id;
+        const htsEl = document.getElementById('s-headerTitleSize');
+        const htsVal = htsEl ? Number(htsEl.value) : (Number(draft.general.headerTitleSize) || 115);
+        const payload = {
+          layout: JSON.parse(JSON.stringify(draft.layout)),
+          theme: draft.general.theme || 'classic',
+          headerTitleSize: htsVal
+        };
+        const existing = draft.templates.find(t => !t.builtIn && t.name.toLowerCase() === name.toLowerCase());
+        if (existing) {
+          Object.assign(existing, payload);
+          draft.activeTemplateId = existing.id;
+          showToast(`"${name}" şablonu güncellendi!`, 'success');
+        } else {
+          const id = 'tpl-' + Date.now();
+          draft.templates.push({ id, name, builtIn: false, ...payload });
+          draft.activeTemplateId = id;
+          showToast(`"${name}" kayıtlı şablonlara eklendi!`, 'success');
+        }
         inp.value = '';
         renderTemplateChips();
-        showToast(`"${name}" şablon olarak kaydedildi!`, 'success');
       },
       deleteTemplateById: (id) => {
         draft.templates = (draft.templates || []).filter(t => t.id !== id || t.builtIn);
@@ -6456,11 +6881,28 @@
           renderLessonTimesEditor();
         }
       },
-      onSameEveryDayChange: () => {
-        if (draft) {
-          draft.lessonTimes.sameEveryDay = document.getElementById('lt-sameEveryDay').checked;
-          renderLessonTimesEditor();
+      onLessonDayModeChange: () => {
+        if (!draft) return;
+        const checked = document.querySelector('input[name="lt-dayMode"]:checked');
+        const dm = checked ? checked.value : 'same';
+        draft.lessonTimes.dayMode = dm;
+        draft.lessonTimes.sameEveryDay = dm === 'same';
+        if (dm === 'friday') {
+          ltDay = 'ALL';
+          const bucket = draft.lessonTimes[ltSession];
+          if (!bucket.CUM) bucket.CUM = JSON.parse(JSON.stringify(bucket.ALL || [{ start:'08:30', end:'09:10' }]));
+        } else if (dm === 'perDay') {
+          ltDay = 'PTS';
         }
+        renderLessonTimesEditor();
+      },
+      copyNormalTimesToFriday: () => {
+        if (!draft) return;
+        const bucket = draft.lessonTimes[ltSession];
+        bucket.CUM = JSON.parse(JSON.stringify(bucket.ALL || []));
+        ltDay = 'CUM';
+        renderLessonTimesEditor();
+        showToast('Normal (Pzt–Per) saatler Cuma gününe kopyalandı!', 'success');
       },
       switchLessonSession: (s) => { ltSession = s; renderLessonTimesEditor(); },
       setLtDay: (dk) => { ltDay = dk; renderLessonTimesEditor(); },
