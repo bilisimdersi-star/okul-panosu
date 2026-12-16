@@ -15,7 +15,7 @@
     "marqueeIncludeAyetHadis": false,
     "marqueeIncludeSpecialDays": true,
     "marqueeIncludeTodayHistory": true,
-    "autoFullscreen": false,
+    "autoFullscreen": true,
     "autoFullscreenDelay": 5,
     "marqueeSpeed": 5,
     "marqueeSize": 4,
@@ -29,7 +29,7 @@
     "rightPrayer": true,
     "bellFontSize": 2,
     "dutyFontSize": 2,
-    "scheduleFontSize": 2,
+    "scheduleFontSize": 4,
     "ayetHadisFontSize": 2,
     "customFontSize": 2,
     "examFontSize": 2,
@@ -1523,7 +1523,7 @@
         {
           "slots": [
             "schedule",
-            "ayethadis",
+            "none",
             "none"
           ]
         }
@@ -1718,5 +1718,5 @@
     "day": 1,
     "time": "10:25"
   },
-  "_updatedAt": 1797441095595
+  "_updatedAt": 1797441197062
 }
