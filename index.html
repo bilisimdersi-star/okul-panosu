@@ -54,11 +54,12 @@
     }
 
     .hdr-left {
-      flex: 1;
+      flex: 1 1 auto;
+      min-width: 0;
       display: flex;
       align-items: center;
       justify-content: center;
-      padding: 0 18px;
+      padding: 0 clamp(8px, 1.3vw, 20px);
       background:
         repeating-linear-gradient(
           -45deg,
@@ -74,10 +75,11 @@
 
     .hdr-school-name {
       color: #ffffff;
-      font-size: clamp(1rem, 2.3vw, 2.35rem);
+      font-size: clamp(0.85rem, 1.85vw, 2.25rem);
       font-weight: 900;
-      letter-spacing: 0.6px;
+      letter-spacing: 0.45px;
       text-transform: uppercase;
+      text-align: center;
       text-shadow: 0 2px 4px rgba(0,0,0,0.75), 0 0 1px #000;
       white-space: nowrap;
       overflow: hidden;
@@ -85,8 +87,9 @@
     }
 
     .hdr-logo-box {
-      width: 112px;
-      min-width: 88px;
+      width: clamp(66px, 6.8vw, 108px);
+      min-width: 60px;
+      flex-shrink: 0;
       background: linear-gradient(180deg, #2c3138 0%, #0e1013 100%);
       border-left: 6px solid #111;
       border-right: 6px solid #111;
@@ -98,6 +101,8 @@
       transition: filter 0.2s;
       padding: 3px;
     }
+    .hdr-logo-left { border-left: none; }
+    .hdr-logo-right { border-right: none; }
     .hdr-logo-box:hover { filter: brightness(1.12); }
 
     /* OKUL AMBLEMİ KUTUSU (ÜST ORTA) */
@@ -245,12 +250,12 @@
     }
 
     .hdr-right {
-      flex: 1;
+      flex: 0 0 auto;
       display: flex;
       align-items: center;
-      justify-content: space-between;
-      padding: 0 22px;
-      gap: 12px;
+      justify-content: center;
+      padding: 0 clamp(10px, 1.4vw, 22px);
+      gap: 10px;
       position: relative;
       background:
         repeating-linear-gradient(
@@ -265,17 +270,27 @@
       overflow: hidden;
     }
 
+    .hdr-clock-box {
+      border-right: 6px solid #111;
+    }
+
+    .hdr-date-box {
+      border-left: 6px solid #111;
+    }
+
     .hdr-date-stack {
       display: flex;
       flex-direction: column;
+      align-items: center;
       justify-content: center;
+      text-align: center;
       line-height: 1.15;
       min-width: 0;
     }
 
     .hdr-date {
       color: #fff;
-      font-size: clamp(0.85rem, 1.55vw, 1.65rem);
+      font-size: clamp(0.76rem, 1.3vw, 1.55rem);
       font-weight: 800;
       text-shadow: 0 2px 4px rgba(0,0,0,0.7);
       white-space: nowrap;
@@ -285,7 +300,7 @@
 
     .hdr-hijri-date {
       color: #fef08a;
-      font-size: clamp(0.7rem, 1.08vw, 1.12rem);
+      font-size: clamp(0.66rem, 1.0vw, 1.08rem);
       font-weight: 700;
       text-shadow: 0 1px 3px rgba(0,0,0,0.8);
       white-space: nowrap;
@@ -296,11 +311,11 @@
 
     .hdr-clock {
       color: #fff;
-      font-size: clamp(1.3rem, 2.75vw, 2.9rem);
+      font-size: clamp(1.1rem, 2.35vw, 2.75rem);
       font-weight: 900;
       font-variant-numeric: tabular-nums;
       text-shadow: 0 2px 5px rgba(0,0,0,0.75);
-      letter-spacing: 1px;
+      letter-spacing: 0.8px;
       white-space: nowrap;
     }
 
@@ -395,7 +410,7 @@
     .lp-prev-hdr {
       height: 18px;
       border-radius: 3px;
-      background: linear-gradient(90deg, #1b6ca8 0%, #1b6ca8 46%, #222 46%, #222 54%, #4c8c1a 54%, #4c8c1a 100%);
+      background: linear-gradient(90deg, #222 0%, #222 8%, #4c8c1a 8%, #4c8c1a 22%, #1b6ca8 22%, #1b6ca8 72%, #4c8c1a 72%, #4c8c1a 92%, #222 92%, #222 100%);
     }
     .lp-prev-body {
       flex: 1;
@@ -1047,7 +1062,11 @@
       #mobile-fab { display: inline-flex; align-items: center; gap: 6px; }
       .pano-body { grid-template-columns: 1fr; overflow-y: auto; }
       .pano-col { min-height: 260px; }
-      .hdr-date-stack { display: none; }
+      .hdr-logo-box { width: 58px; min-width: 52px; }
+      .hdr-right { padding: 0 8px; }
+    }
+    @media (max-width: 540px) {
+      .hdr-logo-right { display: none; }
     }
 
     /* SAĞ TIK (CONTEXT) MENÜSÜ — LCD PANO 5.5 TARZI */
@@ -1482,6 +1501,7 @@
       border-bottom: 2px solid #22c55e;
     }
     #pano-view[data-theme="modern-dark"] .hdr-logo-box { border-color: #020617; background: #0f172a; }
+    #pano-view[data-theme="modern-dark"] .hdr-clock-box, #pano-view[data-theme="modern-dark"] .hdr-date-box { border-color: #020617; }
     #pano-view[data-theme="modern-dark"] .pano-col,
     #pano-view[data-theme="modern-dark"] .region-slot {
       background: linear-gradient(180deg, #0f172a 0%, #111c33 100%);
@@ -1552,6 +1572,7 @@
       background: linear-gradient(180deg, #1d3f73 0%, #10284d 100%);
     }
     #pano-view[data-theme="kurumsal-lacivert"] .hdr-logo-box { border-color: #c89b3c; background: #0b1d3a; }
+    #pano-view[data-theme="kurumsal-lacivert"] .hdr-clock-box, #pano-view[data-theme="kurumsal-lacivert"] .hdr-date-box { border-color: #c89b3c; }
     #pano-view[data-theme="kurumsal-lacivert"] .mod-header {
       background: linear-gradient(90deg, #0f2952 0%, #1d4482 100%) !important;
       border-bottom: 2px solid #d4a644 !important;
@@ -1574,6 +1595,7 @@
       background: linear-gradient(180deg, #0f766e 0%, #115e59 100%);
     }
     #pano-view[data-theme="zumrut-yesil"] .hdr-logo-box { border-color: #d97706; background: #064e3b; }
+    #pano-view[data-theme="zumrut-yesil"] .hdr-clock-box, #pano-view[data-theme="zumrut-yesil"] .hdr-date-box { border-color: #d97706; }
     #pano-view[data-theme="zumrut-yesil"] .region-slot { background: #fffdf7; border-radius: 6px; }
     #pano-view[data-theme="zumrut-yesil"] .mod-header.red,
     #pano-view[data-theme="zumrut-yesil"] .mod-header.purple,
@@ -1599,6 +1621,7 @@
       background: linear-gradient(135deg, #0e7490 0%, #155e75 100%);
     }
     #pano-view[data-theme="bordo-turkuaz"] .hdr-logo-box { border-color: #3b0a18; background: #4c0519; }
+    #pano-view[data-theme="bordo-turkuaz"] .hdr-clock-box, #pano-view[data-theme="bordo-turkuaz"] .hdr-date-box { border-color: #3b0a18; }
     #pano-view[data-theme="bordo-turkuaz"] .region-slot { border-radius: 6px; background: #ffffff; }
     #pano-view[data-theme="bordo-turkuaz"] .pano-table tr:nth-child(even) { background: #fff1f2; }
     #pano-view[data-theme="bordo-turkuaz"] .pano-table td.col-key { color: #881337; }
@@ -1623,6 +1646,7 @@
     #pano-view[data-theme="minimal-aydinlik"] .hdr-hijri-date { color: #0f766e; text-shadow: none; }
     #pano-view[data-theme="minimal-aydinlik"] .hdr-clock { color: #0284c7; text-shadow: none; }
     #pano-view[data-theme="minimal-aydinlik"] .hdr-logo-box { background: #f1f5f9; border-color: #e2e8f0; }
+    #pano-view[data-theme="minimal-aydinlik"] .hdr-clock-box, #pano-view[data-theme="minimal-aydinlik"] .hdr-date-box { border-color: #e2e8f0; }
     #pano-view[data-theme="minimal-aydinlik"] .pano-col { background: transparent; }
     #pano-view[data-theme="minimal-aydinlik"] .region-slot {
       background: #ffffff;
@@ -1652,24 +1676,34 @@
        ======================================================================== -->
   <div id="pano-view">
     <header class="pano-header">
-      <div class="hdr-left">
-        <div id="p-school-name" class="hdr-school-name">DİJİTAL OKUL PANOSU</div>
-      </div>
-
-      <div id="hdr-logo-box" class="hdr-logo-box" onclick="requestOpenSettings('general')" title="Ayarlar (S)">
+      <div id="hdr-logo-left" class="hdr-logo-box hdr-logo-left" onclick="requestOpenSettings('general')" title="Ayarlar (S)">
         <div class="lcd-badge">
           <span class="b-top">LCD</span>
           <span class="b-bot">PANO</span>
         </div>
       </div>
 
-      <div class="hdr-right">
+      <div class="hdr-right hdr-clock-box">
+        <div id="p-clock" class="hdr-clock">15:36</div>
+      </div>
+
+      <div class="hdr-left hdr-center-title">
+        <div id="p-school-name" class="hdr-school-name">DİJİTAL OKUL PANOSU</div>
+      </div>
+
+      <div class="hdr-right hdr-date-box">
         <div class="hdr-date-stack">
           <div id="p-date" class="hdr-date">Cts, 5 Ara 2026</div>
           <div id="p-hijri-date" class="hdr-hijri-date">☪ 25 Cemaziyelahir 1448</div>
         </div>
-        <div id="p-clock" class="hdr-clock">15:36</div>
         <div id="cloud-dot" class="cloud-dot" title="Bulut Durumu: Bağlanıyor..." onclick="requestOpenSettings('backup')"></div>
+      </div>
+
+      <div id="hdr-logo-right" class="hdr-logo-box hdr-logo-right" onclick="requestOpenSettings('general')" title="Ayarlar (S)">
+        <div class="lcd-badge">
+          <span class="b-top">LCD</span>
+          <span class="b-bot">PANO</span>
+        </div>
       </div>
     </header>
 
@@ -4089,9 +4123,10 @@
     }
 
     function renderHeaderLogo() {
-      const box = document.getElementById('hdr-logo-box');
-      if (!box) return;
-      box.innerHTML = buildHeaderLogoInnerHtml(config.general.logoMode, config.general.logoUrl);
+      const logoHtml = buildHeaderLogoInnerHtml(config.general.logoMode, config.general.logoUrl);
+      document.querySelectorAll('.hdr-logo-box').forEach(box => {
+        box.innerHTML = logoHtml;
+      });
     }
 
     function renderPanoHeader() {
@@ -6163,7 +6198,7 @@
       if (!autoFsPendingGesture) return;
       // Ayarlar ekranı açıksa veya sağ tık/ayar butonuna basıldıysa tetikleme
       if (document.getElementById('settings-view').classList.contains('active')) return;
-      if (e && e.target && (e.target.closest('#pano-context-menu') || e.target.closest('#mobile-fab') || e.target.closest('#hdr-logo-box'))) return;
+      if (e && e.target && (e.target.closest('#pano-context-menu') || e.target.closest('#mobile-fab') || e.target.closest('.hdr-logo-box'))) return;
       if (e && e.type === 'pointerdown' && e.button === 2) return;
 
       cancelAutoFullscreen();
