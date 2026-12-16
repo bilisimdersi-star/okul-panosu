@@ -384,8 +384,13 @@
     .region-slot.compact-slot {
       flex: 0 0 auto;
     }
+    .region-slot.compact-slot[data-mod^="exam"] {
+      flex: 0 0 auto;
+      min-height: clamp(126px, 20vh, 215px);
+    }
     .region-stack.horizontal .region-slot.compact-slot {
       flex: 1 1 0;
+      min-height: 0;
     }
     .region-slot .weather-section {
       height: auto;
@@ -838,18 +843,32 @@
     }
 
     /* SINAV SAYACI */
-    .exam-body {
-      padding: 10px 8px;
-      text-align: center;
-      background: linear-gradient(180deg, #ffffff 0%, #f1f3f5 100%);
+    .region-slot[data-mod^="exam"] .mod-header {
+      padding: 9px 12px;
+      font-weight: 900;
+      letter-spacing: 0.3px;
     }
-    .exam-kalan { font-size: 0.85rem; color: #333; margin-bottom: 4px; font-weight: 600; }
+    .exam-body {
+      padding: 16px 12px 18px 12px;
+      text-align: center;
+      gap: 6px;
+      background: linear-gradient(180deg, #ffffff 0%, #eef2f6 100%);
+    }
+    .exam-kalan {
+      font-size: 0.96rem;
+      color: #222;
+      margin-bottom: 2px;
+      font-weight: 800;
+      letter-spacing: 0.2px;
+    }
     .exam-countdown {
-      font-size: clamp(0.95rem, 1.3vw, 1.4rem);
+      font-size: clamp(1.05rem, 1.45vw, 1.65rem);
       font-weight: 900;
       color: #cc0000;
-      line-height: 1.3;
+      line-height: 1.35;
+      letter-spacing: 0.3px;
       font-variant-numeric: tabular-nums;
+      text-shadow: 0 1px 0 rgba(255,255,255,0.65);
     }
 
     /* DOĞUM GÜNLERİ */
@@ -1750,7 +1769,7 @@
     #pano-view[data-theme="kurumsal-lacivert"] .pano-table tr:nth-child(even) { background: #f0f4fa; }
     #pano-view[data-theme="kurumsal-lacivert"] .pano-table td.col-key { color: #0f2952; }
     #pano-view[data-theme="kurumsal-lacivert"] .pano-footer { background: #0f2952; border-top-color: #c89b3c; }
-    #pano-view[data-theme="kurumsal-lacivert"] .marquee-track { color: #fde68a !important; }
+    #pano-view[data-theme="kurumsal-lacivert"] .marquee-track { text-shadow: 0 1px 4px rgba(0,0,0,0.45); }
 
     /* TEMA 4: ZÜMRÜT & KREM (HUZURLU / İHL — 3B ÜST MENÜ) */
     #pano-view[data-theme="zumrut-yesil"],
@@ -2109,9 +2128,23 @@
           </div>
           <div class="form-row">
             <label class="form-label">Kayan Yazı Rengi</label>
-            <div style="display:flex;align-items:center;gap:12px;">
-              <input id="s-marqueeColor" type="color" style="flex:1;height:34px;border:1px solid #ced4da;border-radius:5px;cursor:pointer;padding:2px;" oninput="document.getElementById('v-marqueeColor').textContent=this.value" />
-              <span id="v-marqueeColor" class="range-val" style="min-width:72px;">#d8000c</span>
+            <div style="display:flex;flex-direction:column;gap:9px;">
+              <div style="display:flex;gap:16px;flex-wrap:wrap;align-items:center;font-size:0.86rem;">
+                <label style="display:inline-flex;align-items:center;gap:6px;cursor:pointer;font-weight:700;color:#0d47a1;">
+                  <input type="radio" name="s-marqueeColorMode" value="theme" onchange="onMarqueeColorModeChange()" /> 🎨 Temaya Göre Otomatik
+                </label>
+                <label style="display:inline-flex;align-items:center;gap:6px;cursor:pointer;font-weight:600;">
+                  <input type="radio" name="s-marqueeColorMode" value="custom" onchange="onMarqueeColorModeChange()" /> 🖌 Kendim Renk Belirle
+                </label>
+              </div>
+              <div id="s-marquee-theme-preview" style="display:none;align-items:center;gap:8px;font-size:0.8rem;color:#475569;background:#f8fafc;border:1px solid #dee2e6;border-radius:5px;padding:6px 10px;">
+                <span id="s-marquee-theme-dot" style="display:inline-block;width:16px;height:16px;border-radius:4px;border:1px solid rgba(0,0,0,0.2);flex-shrink:0;"></span>
+                <span id="s-marquee-theme-text">Seçili tema rengi otomatik uygulanır.</span>
+              </div>
+              <div id="s-marquee-custom-wrap" style="display:flex;align-items:center;gap:12px;">
+                <input id="s-marqueeColor" type="color" style="flex:1;height:34px;border:1px solid #ced4da;border-radius:5px;cursor:pointer;padding:2px;" oninput="document.getElementById('v-marqueeColor').textContent=this.value" />
+                <span id="v-marqueeColor" class="range-val" style="min-width:72px;">#d8000c</span>
+              </div>
             </div>
           </div>
           <div class="form-row">
@@ -3069,12 +3102,12 @@
 
     // 6 HAZIR PANO TEMASI
     const THEMES = [
-      { id: 'classic', name: 'Klasik LCD Pano', desc: 'Mavi-yeşil başlık & yüksek kontrast', colors: ['#165e91', '#4c8c1a', '#d32f2f', '#ffffff'] },
-      { id: 'modern-dark', name: 'Modern Koyu', desc: 'Gece / TV ekranları için koyu tema', colors: ['#0f172a', '#1e293b', '#38bdf8', '#22c55e'] },
-      { id: 'kurumsal-lacivert', name: 'Kurumsal Lacivert', desc: 'Resmi lacivert & altın şeritler', colors: ['#0b1d3a', '#1d4482', '#d4a644', '#f0f4fa'] },
-      { id: 'zumrut-yesil', name: 'Zümrüt & Krem', desc: 'Huzurlu zümrüt yeşili & krem tonlar', colors: ['#064e3b', '#059669', '#d97706', '#fffdf7'] },
-      { id: 'bordo-turkuaz', name: 'Bordo & Turkuaz', desc: 'Dinamik bordo ve turkuaz vurgu', colors: ['#881337', '#0e7490', '#be123c', '#ffffff'] },
-      { id: 'minimal-aydinlik', name: 'Minimalist Aydınlık', desc: 'Modern yuvarlak kartlı açık tema', colors: ['#ffffff', '#0284c7', '#e2e8f0', '#0f172a'] }
+      { id: 'classic', name: 'Klasik LCD Pano', desc: 'Mavi-yeşil başlık & yüksek kontrast', colors: ['#165e91', '#4c8c1a', '#d32f2f', '#ffffff'], marqueeColor: '#d8000c' },
+      { id: 'modern-dark', name: 'Modern Koyu', desc: 'Gece / TV ekranları için koyu tema', colors: ['#0f172a', '#1e293b', '#38bdf8', '#22c55e'], marqueeColor: '#38bdf8' },
+      { id: 'kurumsal-lacivert', name: 'Kurumsal Lacivert', desc: 'Resmi lacivert & altın şeritler', colors: ['#0b1d3a', '#1d4482', '#d4a644', '#f0f4fa'], marqueeColor: '#fde68a' },
+      { id: 'zumrut-yesil', name: 'Zümrüt & Krem', desc: 'Huzurlu zümrüt yeşili & krem tonlar', colors: ['#064e3b', '#059669', '#d97706', '#fffdf7'], marqueeColor: '#065f46' },
+      { id: 'bordo-turkuaz', name: 'Bordo & Turkuaz', desc: 'Dinamik bordo ve turkuaz vurgu', colors: ['#881337', '#0e7490', '#be123c', '#ffffff'], marqueeColor: '#9f1239' },
+      { id: 'minimal-aydinlik', name: 'Minimalist Aydınlık', desc: 'Modern yuvarlak kartlı açık tema', colors: ['#ffffff', '#0284c7', '#e2e8f0', '#0f172a'], marqueeColor: '#0369a1' }
     ];
 
     // YERLEŞİK DİYANET 9528 (ISPARTA) ÇEVRİMDIŞI YEDEK NAMAZ VAKİTLERİ
@@ -3391,6 +3424,7 @@
           autoFullscreenDelay: 5,
           marqueeSpeed: 5,
           marqueeSize: 4,
+          marqueeColorMode: 'theme', // theme | custom
           marqueeColor: '#d8000c',
           rotationSeconds: 10,
           leftDuty: true,
@@ -4673,7 +4707,9 @@
 
       const finalText = parts.length ? parts.join('   ✦   ') : (g.marqueeText || 'Dijital Okul Panosu');
       el.textContent = finalText;
-      el.style.color = g.marqueeColor || '#d8000c';
+      const activeThemeObj = THEMES.find(t => t.id === (g.theme || 'classic')) || THEMES[0];
+      const useCustomColor = g.marqueeColorMode === 'custom';
+      el.style.color = useCustomColor ? (g.marqueeColor || '#d8000c') : (activeThemeObj.marqueeColor || '#d8000c');
       const sizeMap = { 1:'1.3rem', 2:'1.7rem', 3:'2.1rem', 4:'2.6rem', 5:'3.1rem', 6:'3.6rem', 7:'4.1rem', 8:'4.6rem' };
       el.style.fontSize = sizeMap[g.marqueeSize] || '2.6rem';
       const baseSpeed = Number(g.marqueeSpeed) || 5;
@@ -5447,15 +5483,21 @@
           const userMul = (1 + (exVal - 2) * 0.16) * gScale;
           const cdEl = slot.querySelector('.exam-countdown');
           const lblEl = slot.querySelector('.exam-kalan');
+          const exHdr = slot.querySelector('.mod-header');
+          if (exHdr && autoFit) {
+            const ehPx = clampNum(Math.min(w * 0.056, h * 0.12), 15, 32) * gScale;
+            exHdr.style.fontSize = clampPx(ehPx, 13, 36);
+            exHdr.style.padding = `${clampNum(ehPx * 0.48, 8, 16).toFixed(0)}px ${clampNum(ehPx * 0.65, 10, 20).toFixed(0)}px`;
+          }
           if (cdEl) {
             if (autoFit) {
-              const px = clampNum(Math.min(w * 0.088, h * 0.175), 15, 62) * userMul;
-              cdEl.style.fontSize = clampPx(px, 13, 76);
-              if (lblEl) lblEl.style.fontSize = clampPx(px * 0.56, 12, 30);
+              const px = clampNum(Math.min(w * 0.094, h * 0.185), 16, 66) * userMul;
+              cdEl.style.fontSize = clampPx(px, 14, 78);
+              if (lblEl) lblEl.style.fontSize = clampPx(px * 0.6, 13, 32);
             } else {
-              const manualPx = (14 + exVal * 3.5) * gScale;
-              cdEl.style.fontSize = clampPx(manualPx, 12, 56);
-              if (lblEl) lblEl.style.fontSize = clampPx(manualPx * 0.62, 11, 26);
+              const manualPx = (15 + exVal * 3.8) * gScale;
+              cdEl.style.fontSize = clampPx(manualPx, 13, 58);
+              if (lblEl) lblEl.style.fontSize = clampPx(manualPx * 0.64, 12, 28);
             }
           }
         }
@@ -5884,8 +5926,12 @@
       document.getElementById('v-marqueeSpeed').textContent = g.marqueeSpeed;
       document.getElementById('s-marqueeSize').value = g.marqueeSize;
       document.getElementById('v-marqueeSize').textContent = g.marqueeSize;
-      document.getElementById('s-marqueeColor').value = g.marqueeColor;
-      document.getElementById('v-marqueeColor').textContent = g.marqueeColor;
+      const mqMode = g.marqueeColorMode === 'custom' ? 'custom' : 'theme';
+      const mqModeRadio = document.querySelector(`input[name="s-marqueeColorMode"][value="${mqMode}"]`);
+      if (mqModeRadio) mqModeRadio.checked = true;
+      document.getElementById('s-marqueeColor').value = g.marqueeColor || '#d8000c';
+      document.getElementById('v-marqueeColor').textContent = g.marqueeColor || '#d8000c';
+      onMarqueeColorModeChange();
       document.getElementById('s-rotationSeconds').value = g.rotationSeconds;
       document.getElementById('v-rotationSeconds').textContent = g.rotationSeconds + ' sn';
       document.getElementById('s-leftDuty').checked = !!g.leftDuty;
@@ -5990,6 +6036,8 @@
       g.autoFullscreenDelay = Math.max(1, Math.min(60, Number(document.getElementById('s-autoFullscreenDelay').value) || 5));
       g.marqueeSpeed = Number(document.getElementById('s-marqueeSpeed').value);
       g.marqueeSize = Number(document.getElementById('s-marqueeSize').value);
+      const checkedMqMode = document.querySelector('input[name="s-marqueeColorMode"]:checked');
+      g.marqueeColorMode = checkedMqMode ? checkedMqMode.value : 'theme';
       g.marqueeColor = document.getElementById('s-marqueeColor').value;
       g.rotationSeconds = Number(document.getElementById('s-rotationSeconds').value);
       g.leftDuty = document.getElementById('s-leftDuty').checked;
@@ -7169,6 +7217,23 @@
     // ========================================================================
     // OKUL AMBLEMİ / LOGO AYAR YARDIMCILARI
     // ========================================================================
+    function onMarqueeColorModeChange() {
+      const checked = document.querySelector('input[name="s-marqueeColorMode"]:checked');
+      const mode = checked ? checked.value : 'theme';
+      const customWrap = document.getElementById('s-marquee-custom-wrap');
+      const themePrev = document.getElementById('s-marquee-theme-preview');
+      if (customWrap) customWrap.style.display = mode === 'custom' ? 'flex' : 'none';
+      if (themePrev) {
+        themePrev.style.display = mode === 'theme' ? 'flex' : 'none';
+        const curThemeId = (draft && draft.general && draft.general.theme) || (config.general && config.general.theme) || 'classic';
+        const tObj = THEMES.find(t => t.id === curThemeId) || THEMES[0];
+        const dot = document.getElementById('s-marquee-theme-dot');
+        const txt = document.getElementById('s-marquee-theme-text');
+        if (dot) dot.style.background = tObj.marqueeColor || '#d8000c';
+        if (txt) txt.textContent = `Aktif tema (${tObj.name}) için otomatik kayan yazı rengi: ${tObj.marqueeColor}`;
+      }
+    }
+
     function renderLogoPreview() {
       const box = document.getElementById('s-logo-preview');
       if (!box) return;
@@ -7212,7 +7277,7 @@
       requestOpenSettings, openSettings, cancelSettings, saveAndExitSettings, switchSettingsTab,
       onProvinceChange, onSlideSourceChange, closePinModal, verifyPin, nextSlide,
       cancelAutoFullscreen, triggerAutoFullscreenNow,
-      getIspartaAihlEmblemSvg, renderLogoPreview, onLogoModeChange, handleLogoUpload, clearCustomLogo,
+      getIspartaAihlEmblemSvg, renderLogoPreview, onLogoModeChange, handleLogoUpload, clearCustomLogo, onMarqueeColorModeChange,
       downloadLocalServerBat,
       forceYoutubeOnFile: () => { forceYoutubeEmbedOnFile = true; renderRegion('left'); renderRegion('center'); renderRegion('right'); },
       openSliderSettingsById: (sid) => {
@@ -7242,6 +7307,7 @@
         config.general.theme = nextTheme.id;
         recordRecentTemplate(config);
         applyTheme();
+        renderMarquee();
         scheduleAutoFit();
         pushConfigToCloud(config);
         showToast(`Tema değiştirildi: ${nextTheme.name}`, 'success');
@@ -7250,6 +7316,7 @@
         if (!draft) return;
         draft.general.theme = themeId;
         renderThemeGrids();
+        onMarqueeColorModeChange();
       },
       ctxRefreshPrayer: () => { hideContextMenu(); fetchPrayerTimes(true).then(() => { renderLeftColumn(); renderRightColumn(); showToast(`Namaz vakitleri yenilendi (${prayerState.sourceLabel})`, 'success'); }); },
       ctxRefreshCloud: () => { hideContextMenu(); pullConfigFromCloud(); },
