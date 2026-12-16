@@ -1274,6 +1274,88 @@
       color: #ffffff;
     }
 
+    /* ÇOKLU MODÜL SAYI KONTROLÜ (ARTTIR / AZALT) */
+    .multi-count-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding: 12px 16px;
+      background: #f8fafc;
+      border: 1px solid #dee2e6;
+      border-radius: 8px;
+      margin-bottom: 14px;
+    }
+    .count-stepper {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #ffffff;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 7px;
+      padding: 3px 6px;
+    }
+    .count-stepper-val {
+      min-width: 58px;
+      text-align: center;
+      font-size: 0.86rem;
+      font-weight: 800;
+      color: #0f172a;
+    }
+    .multi-pill-bar {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+    .exam-cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+      gap: 12px;
+    }
+    .exam-edit-card {
+      background: #ffffff;
+      border: 1.5px solid #dee2e6;
+      border-radius: 8px;
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+    }
+    .exam-edit-card-hdr {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid #eef0f2;
+    }
+    .quick-counts-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      padding: 10px 12px;
+      background: #f0f6ff;
+      border: 1px solid #b6d4fe;
+      border-radius: 7px;
+      margin-bottom: 14px;
+      font-size: 0.82rem;
+    }
+    .quick-count-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 4px 8px;
+      font-weight: 700;
+      color: #1e293b;
+    }
+
     /* BUTONLAR */
     .btn {
       display: inline-flex;
@@ -2252,6 +2334,7 @@
 
         <!-- BÖLGE İÇERİK & DÖNERLİ / 3'LÜ MODÜL SEÇİCİ -->
         <div class="form-card">
+          <div id="ly-quick-counts-strip" class="quick-counts-strip"></div>
           <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:14px;">
             <div style="display:flex;gap:8px;flex-wrap:wrap;">
               <button id="ly-tab-left" class="btn btn-primary btn-sm" onclick="switchLayoutRegionTab('left')">⬅ Sol Menü Modülleri</button>
@@ -2334,7 +2417,27 @@
 
       <!-- SEKME 5: SLAYT ALANI AYARLARI -->
       <div id="panel-slider" class="set-panel">
+        <div class="multi-count-bar">
+          <div>
+            <strong style="font-size:0.96rem;color:#0d47a1;">🖼 Slayt Alanları</strong>
+            <div style="font-size:0.78rem;color:#64748b;">Slayt alanı sayısını arttırıp azaltabilir, her birini <strong>Düzen &amp; Şablonlar</strong> sekmesinden ayrı ayrı yerleştirebilirsiniz.</div>
+          </div>
+          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+            <div class="count-stepper">
+              <button type="button" class="btn btn-outline btn-sm" style="padding:2px 9px;" onclick="changeSliderCount(-1)" title="Slayt Alanı Sayısını Azalt">−</button>
+              <span id="sl-count-label" class="count-stepper-val">1 Adet</span>
+              <button type="button" class="btn btn-outline btn-sm" style="padding:2px 9px;" onclick="changeSliderCount(1)" title="Slayt Alanı Sayısını Arttır">+</button>
+            </div>
+            <button type="button" class="btn btn-success btn-sm" onclick="addSliderInstance()">+ Yeni Slayt Alanı</button>
+            <button id="btn-del-slider" type="button" class="btn btn-danger btn-sm" onclick="deleteSelectedSlider()" style="display:none;">🗑 Seçiliyi Sil</button>
+          </div>
+        </div>
+        <div id="sl-instance-pills" class="multi-pill-bar"></div>
         <div class="form-card">
+          <div class="form-row">
+            <label class="form-label">Slayt Alanı Adı</label>
+            <input id="sl-name" type="text" class="form-control" placeholder="Slayt Alanı 1" oninput="onSliderNameInput(this.value)" />
+          </div>
           <div class="form-row">
             <label class="form-label">Slayt Alanı Kaynağı</label>
             <div style="display:flex;gap:16px;flex-wrap:wrap;font-size:0.88rem;">
@@ -2615,33 +2718,62 @@
 
       <!-- SEKME 11: SINAV SAYACI -->
       <div id="panel-exam-timer" class="set-panel">
-        <div class="form-card">
-          <div class="form-row">
-            <label class="form-label">Modül Konumu (Klasik Düzen)</label>
-            <div style="display:flex;gap:14px;flex-wrap:wrap;font-size:0.86rem;">
-              <label style="cursor:pointer;"><input type="radio" name="ex-pos" value="duty" /> Nöbetçi Personel Altı</label>
-              <label style="cursor:pointer;"><input type="radio" name="ex-pos" value="custom" /> Özel Modül Altı</label>
-              <label style="cursor:pointer;"><input type="radio" name="ex-pos" value="ayethadis" /> Ayet/Hadis Altı</label>
-              <label style="cursor:pointer;"><input type="radio" name="ex-pos" value="disabled" /> Modül Devre Dışı</label>
+        <div class="multi-count-bar">
+          <div>
+            <strong style="font-size:0.96rem;color:#b45309;">⏱ Sınav Sayaçları</strong>
+            <div style="font-size:0.78rem;color:#64748b;">Sınav sayacı sayısını arttırıp azaltabilir (YKS, LGS, Yazılılar vb.), her birini <strong>Düzen &amp; Şablonlar</strong> sekmesinden istediğiniz bölmeye yerleştirebilirsiniz.</div>
+          </div>
+          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+            <div class="count-stepper">
+              <button type="button" class="btn btn-outline btn-sm" style="padding:2px 9px;" onclick="changeExamTimerCount(-1)" title="Sınav Sayacı Sayısını Azalt">−</button>
+              <span id="ex-count-label" class="count-stepper-val">1 Adet</span>
+              <button type="button" class="btn btn-outline btn-sm" style="padding:2px 9px;" onclick="changeExamTimerCount(1)" title="Sınav Sayacı Sayısını Arttır">+</button>
             </div>
-          </div>
-          <div class="form-row">
-            <label class="form-label">Sınav Adı</label>
-            <input id="ex-name" type="text" class="form-control" placeholder="YKS / LGS" />
-          </div>
-          <div class="form-row">
-            <label class="form-label">Sınav Tarih ve Saati</label>
-            <input id="ex-date" type="datetime-local" class="form-control" />
+            <button type="button" class="btn btn-success btn-sm" onclick="addExamTimerInstance()">+ Yeni Sınav Sayacı</button>
           </div>
         </div>
+        <div id="ex-cards-wrap" class="exam-cards-grid"></div>
       </div>
 
       <!-- SEKME 12: ÖZEL MODÜL -->
       <div id="panel-custom-module" class="set-panel">
+        <div class="multi-count-bar">
+          <div>
+            <strong style="font-size:0.96rem;color:#6a1b9a;">✨ Özel Menüler (Özel Modüller)</strong>
+            <div style="font-size:0.78rem;color:#64748b;">Özel menü sayısını arttırıp azaltabilir, her biri için ayrı başlık, renk ve içerik hazırlayıp <strong>Düzen &amp; Şablonlar</strong> sekmesinden panoya yerleştirebilirsiniz.</div>
+          </div>
+          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+            <div class="count-stepper">
+              <button type="button" class="btn btn-outline btn-sm" style="padding:2px 9px;" onclick="changeCustomModuleCount(-1)" title="Özel Menü Sayısını Azalt">−</button>
+              <span id="cm-count-label" class="count-stepper-val">1 Adet</span>
+              <button type="button" class="btn btn-outline btn-sm" style="padding:2px 9px;" onclick="changeCustomModuleCount(1)" title="Özel Menü Sayısını Arttır">+</button>
+            </div>
+            <button type="button" class="btn btn-success btn-sm" onclick="addCustomModuleInstance()">+ Yeni Özel Menü</button>
+            <button id="btn-del-custom" type="button" class="btn btn-danger btn-sm" onclick="deleteSelectedCustomModule()" style="display:none;">🗑 Seçiliyi Sil</button>
+          </div>
+        </div>
+        <div id="cm-instance-pills" class="multi-pill-bar"></div>
         <div class="form-card">
-          <div style="margin-bottom:12px;">
-            <label class="form-label" style="display:block;margin-bottom:6px;">Özel Modül Başlığı</label>
-            <input id="cm-title" type="text" class="form-control" placeholder="Özel Modül" />
+          <div style="display:grid;grid-template-columns:1fr 190px;gap:12px;margin-bottom:12px;">
+            <div>
+              <label class="form-label" style="display:block;margin-bottom:6px;">Özel Menü Başlığı</label>
+              <input id="cm-title" type="text" class="form-control" placeholder="Özel Modül" oninput="onCustomTitleInput(this.value)" />
+            </div>
+            <div>
+              <label class="form-label" style="display:block;margin-bottom:6px;">Başlık Rengi</label>
+              <select id="cm-color" class="form-select" onchange="onCustomColorChange(this.value)">
+                <option value="purple">Mor (Klasik)</option>
+                <option value="blue">Mavi</option>
+                <option value="green">Yeşil</option>
+                <option value="red">Kırmızı</option>
+                <option value="emerald">Zümrüt</option>
+                <option value="teal">Turkuaz</option>
+                <option value="indigo">Lacivert / İndigo</option>
+                <option value="bronze">Bronz / Kehribar</option>
+                <option value="pink">Pembe</option>
+                <option value="yellow">Sarı</option>
+              </select>
+            </div>
           </div>
           <div class="rte-toolbar">
             <button type="button" class="rte-btn" onclick="rteCmd('bold')"><b>B</b></button>
@@ -3020,22 +3152,119 @@
     // ========================================================================
     // MODÜL KATALOĞU VE HAZIR ŞABLONLAR (ŞABLON 1 = MEVCUT KLASİK HAL)
     // ========================================================================
-    const MODULE_CATALOG = [
-      { key: 'none', label: '— Boş (Yok) —' },
-      { key: 'slider', label: '🖼 Slayt Alanı (Resim / Video / iFrame / YouTube)' },
-      { key: 'duty', label: '🛡 Nöbetçi Personel' },
-      { key: 'schedule', label: '📅 Ders Programı (Canlı Zil)' },
-      { key: 'weatherNews', label: '🌤 Hava Durumu & TRT Haber' },
-      { key: 'weather', label: '☀ Sadece Hava Durumu' },
-      { key: 'news', label: '📰 Sadece TRT Haber' },
-      { key: 'prayer', label: '🕌 Namaz Vakitleri (Diyanet)' },
-      { key: 'ayethadis', label: '☪ Ayet / Hadis' },
-      { key: 'specialDays', label: '🗓 Belirli Gün ve Haftalar' },
-      { key: 'todayHistory', label: '📜 Tarihte Bugün' },
-      { key: 'custom', label: '✨ Özel Modül' },
-      { key: 'exam', label: '⏱ Sınav Sayacı' },
-      { key: 'birthdays', label: '🎂 Doğum Günleri' }
+    const MAX_MULTI_MODULES = 10;
+    const HEADER_COLOR_OPTIONS = [
+      ['yellow', 'Sarı'], ['purple', 'Mor'], ['blue', 'Mavi'], ['green', 'Yeşil'],
+      ['red', 'Kırmızı'], ['emerald', 'Zümrüt'], ['teal', 'Turkuaz'],
+      ['indigo', 'İndigo'], ['bronze', 'Bronz'], ['pink', 'Pembe']
     ];
+
+    function makeDefaultSliderItem(id = 'slider', name = 'Slayt Alanı 1') {
+      return {
+        id,
+        name,
+        source: 'media', // media | weburls | iframe | youtube
+        speed: 5,
+        animation: 'cube',
+        fit: 'fill',
+        webUrls: [],
+        iframeUrl: '',
+        youtubeUrl: '',
+        youtubeMuted: true,
+        youtubeNoCookie: false
+      };
+    }
+
+    function makeDefaultExamTimerItem(id = 'exam', name = 'YKS', dateTime = '2027-06-19T10:00') {
+      return {
+        id,
+        name,
+        dateTime,
+        color: 'yellow'
+      };
+    }
+
+    function makeDefaultCustomModuleItem(id = 'custom', title = 'Özel Modül', htmlContent = '') {
+      return {
+        id,
+        title,
+        html: htmlContent || '<p>Bu modülü ayarlardan özelleştirebilirsiniz.</p><p style="margin-top:8px;"><strong>Duyuru:</strong> <em>Tüm öğrencilerimize sınavlarında başarılar dileriz.</em></p>',
+        color: 'purple'
+      };
+    }
+
+    function getSliderList(cfg) {
+      const c = cfg || config;
+      if (Array.isArray(c.sliders) && c.sliders.length) return c.sliders;
+      return [{ ...makeDefaultSliderItem('slider', 'Slayt Alanı 1'), ...(c.slider || {}), id: 'slider' }];
+    }
+
+    function getExamTimerList(cfg) {
+      const c = cfg || config;
+      if (Array.isArray(c.examTimers) && c.examTimers.length) return c.examTimers;
+      return [{ ...makeDefaultExamTimerItem('exam'), ...(c.examTimer || {}), id: 'exam' }];
+    }
+
+    function getCustomModuleList(cfg) {
+      const c = cfg || config;
+      if (Array.isArray(c.customModules) && c.customModules.length) return c.customModules;
+      return [{ ...makeDefaultCustomModuleItem('custom'), ...(c.customModule || {}), id: 'custom' }];
+    }
+
+    function getSliderById(cfg, id = 'slider') {
+      const list = getSliderList(cfg);
+      return list.find(x => x.id === id) || (id === 'slider' ? list[0] : null);
+    }
+
+    function getExamTimerById(cfg, id = 'exam') {
+      const list = getExamTimerList(cfg);
+      return list.find(x => x.id === id) || (id === 'exam' ? list[0] : null);
+    }
+
+    function getCustomModuleById(cfg, id = 'custom') {
+      const list = getCustomModuleList(cfg);
+      return list.find(x => x.id === id) || (id === 'custom' ? list[0] : null);
+    }
+
+    function isSliderModKey(k) { return k === 'slider' || (typeof k === 'string' && k.startsWith('slider_')); }
+    function isExamModKey(k) { return k === 'exam' || (typeof k === 'string' && k.startsWith('exam_')); }
+    function isCustomModKey(k) { return k === 'custom' || (typeof k === 'string' && k.startsWith('custom_')); }
+
+    function getModuleCatalog(srcCfg) {
+      const c = srcCfg || draft || config;
+      const sliders = getSliderList(c);
+      const exams = getExamTimerList(c);
+      const customs = getCustomModuleList(c);
+      return [
+        { key: 'none', label: '— Boş (Yok) —' },
+        ...sliders.map((sl, i) => ({
+          key: sl.id,
+          label: `🖼 ${sl.name || `Slayt Alanı ${i + 1}`} (Resim / Video / iFrame / YouTube)`
+        })),
+        { key: 'duty', label: '🛡 Nöbetçi Personel' },
+        { key: 'schedule', label: '📅 Ders Programı (Canlı Zil)' },
+        { key: 'weatherNews', label: '🌤 Hava Durumu & TRT Haber' },
+        { key: 'weather', label: '☀ Sadece Hava Durumu' },
+        { key: 'news', label: '📰 Sadece TRT Haber' },
+        { key: 'prayer', label: '🕌 Namaz Vakitleri (Diyanet)' },
+        { key: 'ayethadis', label: '☪ Ayet / Hadis' },
+        { key: 'specialDays', label: '🗓 Belirli Gün ve Haftalar' },
+        { key: 'todayHistory', label: '📜 Tarihte Bugün' },
+        ...customs.map((cm, i) => ({
+          key: cm.id,
+          label: customs.length > 1
+            ? `✨ Özel Menü ${i + 1}: ${cm.title || 'Özel Modül'}`
+            : `✨ Özel Modül${cm.title && cm.title !== 'Özel Modül' ? ': ' + cm.title : ''}`
+        })),
+        ...exams.map((ex, i) => ({
+          key: ex.id,
+          label: exams.length > 1
+            ? `⏱ Sınav Sayacı ${i + 1}: ${ex.name || 'Sınav'}`
+            : `⏱ Sınav Sayacı${ex.name ? ' (' + ex.name + ')' : ''}`
+        })),
+        { key: 'birthdays', label: '🎂 Doğum Günleri' }
+      ];
+    }
 
     function getTemplate1Layout() {
       return {
@@ -3218,17 +3447,8 @@
           { location: '2. KAT', locked: false, days: { PTS: 'Öğretmen 4', SAL: 'Öğretmen 9', ÇAR: 'Öğretmen 14', PER: 'Öğretmen 19', CUM: 'Öğretmen 7', CTS: 'Öğretmen 6', PAZ: 'Öğretmen 1' } },
           { location: '3. KAT', locked: false, days: { PTS: 'Öğretmen 5', SAL: 'Öğretmen 10', ÇAR: 'Öğretmen 15', PER: 'Öğretmen 20', CUM: 'Öğretmen 8', CTS: 'Öğretmen 5', PAZ: 'Öğretmen 7' } }
         ],
-        slider: {
-          source: 'media', // media | weburls | iframe | youtube
-          speed: 5,
-          animation: 'cube',
-          fit: 'fill',
-          webUrls: [],
-          iframeUrl: '',
-          youtubeUrl: '',
-          youtubeMuted: true,
-          youtubeNoCookie: false
-        },
+        slider: makeDefaultSliderItem('slider', 'Slayt Alanı 1'),
+        sliders: [makeDefaultSliderItem('slider', 'Slayt Alanı 1')],
         ayetHadis: {
           enabled: true,
           displayMode: 'both', // both | ayet | hadis | alternate
@@ -3261,12 +3481,12 @@
         examTimer: {
           position: 'custom', // duty | custom | ayethadis | disabled
           name: 'YKS',
-          dateTime: '2027-06-19T10:00'
+          dateTime: '2027-06-19T10:00',
+          color: 'yellow'
         },
-        customModule: {
-          title: 'Özel Modül',
-          html: '<p>Bu modülü ayarlardan özelleştirebilirsiniz.</p><p style="margin-top:8px;"><strong>Duyuru:</strong> <em>Tüm öğrencilerimize sınavlarında başarılar dileriz.</em></p>'
-        },
+        examTimers: [makeDefaultExamTimerItem('exam', 'YKS', '2027-06-19T10:00')],
+        customModule: makeDefaultCustomModuleItem('custom', 'Özel Modül'),
+        customModules: [makeDefaultCustomModuleItem('custom', 'Özel Modül')],
         activeTemplateId: 'sablon-1',
         layout: getTemplate1Layout(),
         templates: getDefaultTemplates(),
@@ -3366,13 +3586,29 @@
       });
     }
 
-    function addMediaBlob(file) {
+    function getMediaForSlider(sliderId = 'slider') {
+      return cachedMediaItems.filter(m => (m.sliderId || 'slider') === sliderId);
+    }
+
+    function addMediaBlob(file, sliderId = 'slider') {
       return new Promise((resolve, reject) => {
         if (!mediaDB) return reject();
         const tx = mediaDB.transaction(STORE_NAME, 'readwrite');
-        tx.objectStore(STORE_NAME).add({ name: file.name, type: file.type, size: file.size, blob: file });
+        tx.objectStore(STORE_NAME).add({ sliderId: sliderId || 'slider', name: file.name, type: file.type, size: file.size, blob: file });
         tx.oncomplete = () => loadAllMedia().then(resolve);
         tx.onerror = reject;
+      });
+    }
+
+    function deleteMediaForSlider(sliderId) {
+      return new Promise((resolve) => {
+        const targets = getMediaForSlider(sliderId);
+        if (!mediaDB || !targets.length) return resolve();
+        const tx = mediaDB.transaction(STORE_NAME, 'readwrite');
+        const store = tx.objectStore(STORE_NAME);
+        targets.forEach(m => store.delete(m.id));
+        tx.oncomplete = () => loadAllMedia().then(resolve);
+        tx.onerror = () => resolve();
       });
     }
 
@@ -3394,8 +3630,11 @@
     let activeLayoutRegionTab = 'left';
     let rotCounter = 0;
     let ahRotationStep = 0;
-    let slideIdx = 0;
-    let slideCounter = 0;
+    let slideIdxMap = {};
+    let slideCounterMap = {};
+    let selectedSliderIdx = 0;
+    let selectedCustomIdx = 0;
+    let activeSettingsTab = 'general';
     let selectedClass = config.classes[0] || '9-A';
     let ltSession = 'morning';
     let ltDay = 'PTS';
@@ -3516,6 +3755,48 @@
       if (!merged.lessonTimes.afternoon.CUM) {
         merged.lessonTimes.afternoon.CUM = JSON.parse(JSON.stringify(merged.lessonTimes.afternoon.ALL || def.lessonTimes.afternoon.CUM));
       }
+
+      // Çoklu Slayt Alanları, Sınav Sayaçları ve Özel Menüler geriye dönük uyumluluğu
+      if (Array.isArray(saved.sliders) && saved.sliders.length) {
+        merged.sliders = saved.sliders.map((s, idx) => ({
+          ...makeDefaultSliderItem(idx === 0 ? 'slider' : `slider_${idx + 1}`, `Slayt Alanı ${idx + 1}`),
+          ...(s || {}),
+          id: (s && s.id) ? String(s.id) : (idx === 0 ? 'slider' : `slider_${idx + 1}`),
+          name: (s && s.name) ? String(s.name) : `Slayt Alanı ${idx + 1}`,
+          webUrls: Array.isArray(s && s.webUrls) ? s.webUrls : []
+        }));
+      } else {
+        merged.sliders = [{ ...makeDefaultSliderItem('slider', 'Slayt Alanı 1'), ...(merged.slider || {}), id: 'slider' }];
+      }
+      merged.slider = { ...merged.sliders[0] };
+
+      if (Array.isArray(saved.examTimers) && saved.examTimers.length) {
+        merged.examTimers = saved.examTimers.map((ex, idx) => ({
+          ...makeDefaultExamTimerItem(idx === 0 ? 'exam' : `exam_${idx + 1}`, `Sınav ${idx + 1}`),
+          ...(ex || {}),
+          id: (ex && ex.id) ? String(ex.id) : (idx === 0 ? 'exam' : `exam_${idx + 1}`)
+        }));
+      } else {
+        merged.examTimers = [{
+          ...makeDefaultExamTimerItem('exam', merged.examTimer.name || 'YKS', merged.examTimer.dateTime || '2027-06-19T10:00'),
+          color: merged.examTimer.color || 'yellow'
+        }];
+      }
+      merged.examTimer = { ...merged.examTimer, ...merged.examTimers[0] };
+
+      if (Array.isArray(saved.customModules) && saved.customModules.length) {
+        merged.customModules = saved.customModules.map((cm, idx) => ({
+          ...makeDefaultCustomModuleItem(idx === 0 ? 'custom' : `custom_${idx + 1}`, `Özel Modül ${idx + 1}`),
+          ...(cm || {}),
+          id: (cm && cm.id) ? String(cm.id) : (idx === 0 ? 'custom' : `custom_${idx + 1}`)
+        }));
+      } else {
+        merged.customModules = [{
+          ...makeDefaultCustomModuleItem('custom', merged.customModule.title || 'Özel Modül', merged.customModule.html),
+          color: merged.customModule.color || 'purple'
+        }];
+      }
+      merged.customModule = { ...merged.customModules[0] };
 
       // Yerleşik şablonları koru ve son 5 kaydedilen şablonu taşı
       const baseTpls = getDefaultTemplates();
@@ -4588,36 +4869,36 @@
       `;
     }
 
-    function buildExamSubmoduleHtml() {
-      const ex = config.examTimer || {};
-      const name = ex.name || 'YKS';
-      const target = ex.dateTime ? new Date(ex.dateTime) : null;
+    function formatExamCountdownHtml(ex) {
+      const target = ex && ex.dateTime ? new Date(ex.dateTime) : null;
       const now = getNow().date;
-      let cdHtml = 'Tarih Belirtilmedi';
+      if (!target || Number.isNaN(target.getTime())) return 'Tarih Belirtilmedi';
+      const diffSec = Math.floor((target.getTime() - now.getTime()) / 1000);
+      if (diffSec <= 0) return 'Sınav Zamanı Geldi! Başarılar!';
+      const totalDays = Math.floor(diffSec / 86400);
+      const months = Math.floor(totalDays / 30);
+      const days = totalDays % 30;
+      const hours = Math.floor((diffSec % 86400) / 3600);
+      const mins = Math.floor((diffSec % 3600) / 60);
+      const secs = diffSec % 60;
+      const line1 = months > 0 ? `${months} ay ${days} gün ${hours} saat` : `${days} gün ${hours} saat`;
+      const line2 = `${mins} dakika ${secs} saniye`;
+      return `${line1}<br/>${line2}`;
+    }
 
-      if (target && !Number.isNaN(target.getTime())) {
-        let diffSec = Math.floor((target.getTime() - now.getTime()) / 1000);
-        if (diffSec <= 0) {
-          cdHtml = 'Sınav Zamanı Geldi! Başarılar!';
-        } else {
-          const totalDays = Math.floor(diffSec / 86400);
-          const months = Math.floor(totalDays / 30);
-          const days = totalDays % 30;
-          const hours = Math.floor((diffSec % 86400) / 3600);
-          const mins = Math.floor((diffSec % 3600) / 60);
-          const secs = diffSec % 60;
-          const line1 = months > 0 ? `${months} ay ${days} gün ${hours} saat` : `${days} gün ${hours} saat`;
-          const line2 = `${mins} dakika ${secs} saniye`;
-          cdHtml = `${line1}<br/>${line2}`;
-        }
-      }
+    function buildExamSubmoduleHtml(examId = 'exam') {
+      const ex = getExamTimerById(config, examId);
+      if (!ex) return '';
+      const name = ex.name || 'YKS';
+      const hdrColor = ex.color || 'yellow';
+      const cdHtml = formatExamCountdownHtml(ex);
 
       return `
         <div class="col-fade" style="display:flex;flex-direction:column;height:100%;min-height:0;">
-          <div class="mod-header yellow">⏱ ${esc(name)} Sayacı</div>
+          <div class="mod-header ${esc(hdrColor)}">⏱ ${esc(name)} Sayacı</div>
           <div class="exam-body" style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;">
             <div class="exam-kalan">Kalan Süre:</div>
-            <div class="exam-countdown live-exam-cd">${cdHtml}</div>
+            <div class="exam-countdown live-exam-cd" data-exam-id="${esc(ex.id)}">${cdHtml}</div>
           </div>
         </div>
       `;
@@ -4698,12 +4979,15 @@
       `;
     }
 
-    function buildCustomModuleHtml() {
+    function buildCustomModuleHtml(customId = 'custom') {
+      const cm = getCustomModuleById(config, customId);
+      if (!cm) return '';
       const fSize = 0.8 + (Number(config.general.customFontSize) || 2) * 0.14;
+      const hdrColor = cm.color || 'purple';
       return `
         <div class="col-fade" style="display:flex;flex-direction:column;height:100%;min-height:0;">
-          <div class="mod-header purple">☀ ${esc(config.customModule.title || 'Özel Modül')}</div>
-          <div class="custom-content-body" style="flex:1;padding:12px;overflow-y:auto;font-size:${fSize}rem;line-height:1.48;">${config.customModule.html || ''}</div>
+          <div class="mod-header ${esc(hdrColor)}">☀ ${esc(cm.title || 'Özel Modül')}</div>
+          <div class="custom-content-body" style="flex:1;padding:12px;overflow-y:auto;font-size:${fSize}rem;line-height:1.48;">${cm.html || ''}</div>
         </div>
       `;
     }
@@ -4782,8 +5066,11 @@
       `;
     }
 
-    function buildSliderInnerHtml() {
-      const sl = config.slider;
+    function buildSliderInnerHtml(sliderId = 'slider') {
+      const sl = getSliderById(config, sliderId);
+      if (!sl) return '';
+      const sid = sl.id;
+      const curIdx = slideIdxMap[sid] || 0;
       if (sl.source === 'iframe' && sl.iframeUrl) {
         return `<iframe src="${esc(sl.iframeUrl)}" style="width:100%;height:100%;border:none;background:#fff;"></iframe>`;
       }
@@ -4845,8 +5132,8 @@
         return `
           <div class="slide-empty-wrap">
             <div class="slide-empty-box">
-              Girilen YouTube bağlantısı tanınamadı.<br/>
-              <span class="slide-empty-link" onclick="requestOpenSettings('slider')">Slayt Alanı Ayarları</span> ekranından geçerli bir video veya oynatma listesi bağlantısı girin.
+              <strong>${esc(sl.name || 'Slayt Alanı')}:</strong> Girilen YouTube bağlantısı tanınamadı.<br/>
+              <span class="slide-empty-link" onclick="window.openSliderSettingsById('${esc(sid)}')">Slayt Alanı Ayarları</span> ekranından geçerli bir video veya oynatma listesi bağlantısı girin.
             </div>
           </div>
         `;
@@ -4854,22 +5141,23 @@
       const fitCls = `fit-${sl.fit || 'fill'}`;
       const animCls = `anim-${sl.animation || 'cube'}`;
       if (sl.source === 'weburls' && sl.webUrls && sl.webUrls.length > 0) {
-        const u = sl.webUrls[slideIdx % sl.webUrls.length];
+        const u = sl.webUrls[curIdx % sl.webUrls.length];
         return `
           <div class="slide-stage">
             <div class="slide-item ${fitCls} ${animCls}">
-              <img src="${esc(u)}" alt="Slayt" onerror="this.src='https://placehold.co/800x450/1e293b/ffffff?text=Resim+Yuklenemedi'" />
+              <img src="${esc(u)}" alt="${esc(sl.name || 'Slayt')}" onerror="this.src='https://placehold.co/800x450/1e293b/ffffff?text=Resim+Yuklenemedi'" />
             </div>
           </div>
         `;
       }
-      if (sl.source === 'media' && cachedMediaItems.length > 0) {
-        const item = cachedMediaItems[slideIdx % cachedMediaItems.length];
+      const localItems = getMediaForSlider(sid);
+      if (sl.source === 'media' && localItems.length > 0) {
+        const item = localItems[curIdx % localItems.length];
         const isVid = (item.type || '').startsWith('video/');
         return `
           <div class="slide-stage">
             <div class="slide-item ${fitCls} ${animCls}">
-              ${isVid ? `<video src="${item.url}" autoplay muted playsinline onended="window.nextSlide()"></video>` : `<img src="${item.url}" alt="${esc(item.name)}" />`}
+              ${isVid ? `<video src="${item.url}" autoplay muted playsinline onended="window.nextSlide('${esc(sid)}')"></video>` : `<img src="${item.url}" alt="${esc(item.name)}" />`}
             </div>
           </div>
         `;
@@ -4877,17 +5165,22 @@
       return `
         <div class="slide-empty-wrap">
           <div class="slide-empty-box">
-            Slayt alanında görüntülenmek üzere herhangi bir resim/video seçmediniz.<br/>
-            Bu işlemi <span class="slide-empty-link" onclick="requestOpenSettings('slider')">Slayt Alanı Ayarları</span> ekranından gerçekleştirebilirsiniz.
+            <strong>${esc(sl.name || 'Slayt Alanı')}</strong> için henüz resim/video seçmediniz.<br/>
+            Bu işlemi <span class="slide-empty-link" onclick="window.openSliderSettingsById('${esc(sid)}')">Slayt Alanı Ayarları</span> ekranından gerçekleştirebilirsiniz.
           </div>
         </div>
       `;
     }
 
     function buildModuleHtml(modKey) {
+      if (isSliderModKey(modKey)) {
+        const inner = buildSliderInnerHtml(modKey);
+        return inner ? `<div class="slider-host" data-slider-id="${esc(modKey)}" style="width:100%;height:100%;position:relative;">${inner}</div>` : '';
+      }
+      if (isExamModKey(modKey)) return buildExamSubmoduleHtml(modKey);
+      if (isCustomModKey(modKey)) return buildCustomModuleHtml(modKey);
       switch (modKey) {
         case 'duty': return buildDutyHtml();
-        case 'custom': return buildCustomModuleHtml();
         case 'ayethadis': return buildAyetHadisHtml();
         case 'specialDays': return buildSpecialDaysHtml();
         case 'todayHistory': return buildTodayHistoryHtml();
@@ -4896,9 +5189,7 @@
         case 'weather': return `<div class="col-fade" style="display:flex;flex-direction:column;height:100%;">${buildWeatherOnlyHtml()}</div>`;
         case 'news': return `<div class="col-fade" style="display:flex;flex-direction:column;height:100%;">${buildNewsOnlyHtml()}</div>`;
         case 'schedule': return buildScheduleHtml();
-        case 'exam': return buildExamSubmoduleHtml();
         case 'birthdays': return buildBirthdaySubmoduleHtml();
-        case 'slider': return `<div class="slider-host" style="width:100%;height:100%;position:relative;">${buildSliderInnerHtml()}</div>`;
         default: return '';
       }
     }
@@ -4967,12 +5258,12 @@
       }
 
       const isHoriz = reg.orientation === 'horizontal' && builtItems.length > 1;
-      const hasFlexSibling = builtItems.some(x => x.key !== 'exam' && x.key !== 'birthdays');
+      const hasFlexSibling = builtItems.some(x => !isExamModKey(x.key) && x.key !== 'birthdays');
 
       col.innerHTML = `
         <div class="region-stack ${isHoriz ? 'horizontal' : ''}">
           ${builtItems.map(item => {
-            const isCompact = hasFlexSibling && (item.key === 'exam' || item.key === 'birthdays');
+            const isCompact = hasFlexSibling && (isExamModKey(item.key) || item.key === 'birthdays');
             const extraCls = item.key === 'weather' ? 'weather-only' : '';
             return `<div class="region-slot ${isCompact ? 'compact-slot' : ''} ${extraCls}" data-mod="${item.key}">${item.html}</div>`;
           }).join('')}
@@ -5151,7 +5442,7 @@
         }
 
         // 4. SINAV SAYACI
-        if (mod === 'exam') {
+        if (isExamModKey(mod)) {
           const exVal = Number(config.general.examFontSize) || 2;
           const userMul = (1 + (exVal - 2) * 0.16) * gScale;
           const cdEl = slot.querySelector('.exam-countdown');
@@ -5170,7 +5461,7 @@
         }
 
         // 5. ÖZEL MODÜL
-        if (mod === 'custom') {
+        if (isCustomModKey(mod)) {
           const cmVal = Number(config.general.customFontSize) || 2;
           const userMul = (1 + (cmVal - 2) * 0.16) * gScale;
           const bodyEl = slot.querySelector('.custom-content-body');
@@ -5394,15 +5685,18 @@
       showToast('Pano_Baslat.bat indirildi! İndirilenler klasöründe çift tıklayın.', 'success');
     }
 
-    function nextSlide() {
-      const len = config.slider.source === 'weburls' ? (config.slider.webUrls || []).length : cachedMediaItems.length;
+    function nextSlide(sliderId = 'slider') {
+      const sl = getSliderById(config, sliderId);
+      if (!sl) return;
+      const sid = sl.id;
+      const len = sl.source === 'weburls' ? (sl.webUrls || []).length : getMediaForSlider(sid).length;
       if (len <= 1) return;
-      slideIdx = (slideIdx + 1) % len;
-      slideCounter = 0;
-      const hosts = document.querySelectorAll('.slider-host');
+      slideIdxMap[sid] = ((slideIdxMap[sid] || 0) + 1) % len;
+      slideCounterMap[sid] = 0;
+      const hosts = document.querySelectorAll(`.slider-host[data-slider-id="${sid}"]`);
       if (hosts.length) {
-        const html = buildSliderInnerHtml();
-        hosts.forEach(h => { h.innerHTML = html; });
+        const inner = buildSliderInnerHtml(sid);
+        hosts.forEach(h => { h.innerHTML = inner; });
       }
     }
 
@@ -5528,18 +5822,26 @@
     }
 
     function switchSettingsTab(tab) {
+      // Sekmeden ayrılırken aktif çoklu modül formlarını taslağa kaydet
+      if (draft) {
+        if (activeSettingsTab === 'slider') saveCurrentSliderFormToDraft();
+        if (activeSettingsTab === 'custom-module') saveCurrentCustomFormToDraft();
+      }
+      activeSettingsTab = tab;
       document.querySelectorAll('.set-tab-btn').forEach(b => b.classList.toggle('active', b.dataset.tab === tab));
       document.querySelectorAll('.set-panel').forEach(p => p.classList.toggle('active', p.id === `panel-${tab}`));
       if (tab === 'layout') renderLayoutEditor();
       if (tab === 'lesson-times') renderLessonTimesEditor();
       if (tab === 'lesson-program') renderLessonProgramEditor();
       if (tab === 'monitoring-tasks') renderDutyEditor();
-      if (tab === 'slider') { renderSliderMediaList(); renderWebUrlSlidesList(); }
+      if (tab === 'slider') renderSliderEditor();
       if (tab === 'ayet-hadis') renderAyetHadisEditor();
       if (tab === 'prayer-times') renderPrayerPreview();
       if (tab === 'special-days') renderSpecialDaysEditor();
       if (tab === 'today-history') renderTodayHistoryEditor();
       if (tab === 'birthdays') renderBirthdaysEditor();
+      if (tab === 'exam-timer') renderExamTimersEditor();
+      if (tab === 'custom-module') renderCustomModulesEditor();
       if (tab === 'backup') renderBackupTab();
     }
 
@@ -5615,17 +5917,12 @@
       document.getElementById('s-simDay').value = String(draft.sim.day);
       document.getElementById('s-simTime').value = draft.sim.time || '10:25';
 
-      // Slider
-      document.querySelector(`input[name="sl-source"][value="${draft.slider.source}"]`).checked = true;
-      document.getElementById('sl-speed').value = draft.slider.speed;
-      document.getElementById('v-sl-speed').textContent = draft.slider.speed + ' sn';
-      document.querySelector(`input[name="sl-anim"][value="${draft.slider.animation}"]`).checked = true;
-      document.querySelector(`input[name="sl-fit"][value="${draft.slider.fit}"]`).checked = true;
-      document.getElementById('sl-iframe-url').value = draft.slider.iframeUrl || '';
-      document.getElementById('sl-youtube-url').value = draft.slider.youtubeUrl || '';
-      document.getElementById('sl-yt-muted').checked = draft.slider.youtubeMuted !== false;
-      document.getElementById('sl-yt-nocookie').checked = !!draft.slider.youtubeNoCookie;
-      onSlideSourceChange();
+      // Slayt Alanları (Çoklu)
+      if (!Array.isArray(draft.sliders) || !draft.sliders.length) {
+        draft.sliders = [{ ...makeDefaultSliderItem('slider', 'Slayt Alanı 1'), ...(draft.slider || {}), id: 'slider' }];
+      }
+      if (selectedSliderIdx >= draft.sliders.length) selectedSliderIdx = 0;
+      renderSliderEditor();
 
       // Ayet/Hadis
       document.getElementById('ah-enabled').checked = draft.ayetHadis.enabled !== false && !!g.leftAyetHadis;
@@ -5650,13 +5947,17 @@
       document.getElementById('sd-window').value = draft.specialDays.upcomingDaysWindow || 14;
       document.getElementById('th-useLiveWiki').checked = draft.todayHistory.useLiveWiki !== false;
 
-      // Birthdays, Exam, Custom, Cloud
+      // Doğum Günleri, Sınav Sayaçları (Çoklu), Özel Menüler (Çoklu), Bulut
       document.querySelector(`input[name="bd-pos"][value="${draft.birthdays.position}"]`).checked = true;
-      document.querySelector(`input[name="ex-pos"][value="${draft.examTimer.position}"]`).checked = true;
-      document.getElementById('ex-name').value = draft.examTimer.name;
-      document.getElementById('ex-date').value = draft.examTimer.dateTime;
-      document.getElementById('cm-title').value = draft.customModule.title;
-      document.getElementById('cm-editor').innerHTML = draft.customModule.html;
+      if (!Array.isArray(draft.examTimers) || !draft.examTimers.length) {
+        draft.examTimers = [{ ...makeDefaultExamTimerItem('exam'), ...(draft.examTimer || {}), id: 'exam' }];
+      }
+      renderExamTimersEditor();
+      if (!Array.isArray(draft.customModules) || !draft.customModules.length) {
+        draft.customModules = [{ ...makeDefaultCustomModuleItem('custom'), ...(draft.customModule || {}), id: 'custom' }];
+      }
+      if (selectedCustomIdx >= draft.customModules.length) selectedCustomIdx = 0;
+      renderCustomModulesEditor();
       document.getElementById('bk-pano-code').value = currentPanoCode;
       document.getElementById('bk-admin-pin').value = draft.cloud.adminPin || '';
       document.getElementById('bk-rtdb-url').value = draft.cloud.rtdbUrl || '';
@@ -5712,14 +6013,8 @@
       draft.sim.day = Number(document.getElementById('s-simDay').value);
       draft.sim.time = document.getElementById('s-simTime').value || '10:25';
 
-      draft.slider.source = document.querySelector('input[name="sl-source"]:checked').value;
-      draft.slider.speed = Number(document.getElementById('sl-speed').value);
-      draft.slider.animation = document.querySelector('input[name="sl-anim"]:checked').value;
-      draft.slider.fit = document.querySelector('input[name="sl-fit"]:checked').value;
-      draft.slider.iframeUrl = document.getElementById('sl-iframe-url').value.trim();
-      draft.slider.youtubeUrl = document.getElementById('sl-youtube-url').value.trim();
-      draft.slider.youtubeMuted = document.getElementById('sl-yt-muted').checked;
-      draft.slider.youtubeNoCookie = document.getElementById('sl-yt-nocookie').checked;
+      saveCurrentSliderFormToDraft();
+      draft.slider = { ...draft.sliders[0] };
 
       draft.ayetHadis.enabled = document.getElementById('ah-enabled').checked;
       g.leftAyetHadis = draft.ayetHadis.enabled;
@@ -5739,11 +6034,13 @@
       draft.todayHistory.useLiveWiki = document.getElementById('th-useLiveWiki').checked;
 
       draft.birthdays.position = document.querySelector('input[name="bd-pos"]:checked').value;
-      draft.examTimer.position = document.querySelector('input[name="ex-pos"]:checked').value;
-      draft.examTimer.name = document.getElementById('ex-name').value.trim() || 'YKS';
-      draft.examTimer.dateTime = document.getElementById('ex-date').value;
-      draft.customModule.title = document.getElementById('cm-title').value.trim() || 'Özel Modül';
-      draft.customModule.html = document.getElementById('cm-editor').innerHTML;
+      if (Array.isArray(draft.examTimers) && draft.examTimers.length) {
+        draft.examTimer = { ...draft.examTimer, ...draft.examTimers[0] };
+      }
+      saveCurrentCustomFormToDraft();
+      if (Array.isArray(draft.customModules) && draft.customModules.length) {
+        draft.customModule = { ...draft.customModules[0] };
+      }
       draft.cloud.adminPin = document.getElementById('bk-admin-pin').value.trim();
       draft.cloud.rtdbUrl = document.getElementById('bk-rtdb-url').value.trim();
       draft.cloud.ghOwner = document.getElementById('bk-gh-owner').value.trim();
@@ -5891,18 +6188,116 @@
       `;
     }
 
-    // --- SLAYT ALANI ---
+    // --- YARDIMCI: SİLİNEN MODÜLÜ DÜZEN SLOTLARINDAN TEMİZLE & SONRAKİ ID ÜRET ---
+    function nextSequentialModId(list, baseKey) {
+      const used = new Set((list || []).map(x => x.id));
+      if (!used.has(baseKey)) return baseKey;
+      let n = 2;
+      while (used.has(`${baseKey}_${n}`)) n++;
+      return `${baseKey}_${n}`;
+    }
+
+    function purgeModKeyFromLayout(modKey) {
+      if (!draft || !draft.layout) return;
+      ['left', 'center', 'right'].forEach(rk => {
+        const reg = draft.layout[rk];
+        if (reg && Array.isArray(reg.pages)) {
+          reg.pages.forEach(p => {
+            if (Array.isArray(p.slots)) {
+              p.slots = p.slots.map(s => (s === modKey ? 'none' : s));
+            }
+          });
+        }
+      });
+    }
+
+    // --- SLAYT ALANLARI (ÇOKLU) ---
+    function getDraftActiveSlider() {
+      if (!draft) return null;
+      if (!Array.isArray(draft.sliders) || !draft.sliders.length) {
+        draft.sliders = [makeDefaultSliderItem('slider', 'Slayt Alanı 1')];
+      }
+      if (selectedSliderIdx < 0 || selectedSliderIdx >= draft.sliders.length) selectedSliderIdx = 0;
+      return draft.sliders[selectedSliderIdx];
+    }
+
+    function saveCurrentSliderFormToDraft() {
+      const sl = getDraftActiveSlider();
+      if (!sl) return;
+      const nameEl = document.getElementById('sl-name');
+      const srcEl = document.querySelector('input[name="sl-source"]:checked');
+      const speedEl = document.getElementById('sl-speed');
+      const animEl = document.querySelector('input[name="sl-anim"]:checked');
+      const fitEl = document.querySelector('input[name="sl-fit"]:checked');
+      if (nameEl) sl.name = nameEl.value.trim() || `Slayt Alanı ${selectedSliderIdx + 1}`;
+      if (srcEl) sl.source = srcEl.value;
+      if (speedEl) sl.speed = Number(speedEl.value) || 5;
+      if (animEl) sl.animation = animEl.value;
+      if (fitEl) sl.fit = fitEl.value;
+      const ifrEl = document.getElementById('sl-iframe-url');
+      const ytEl = document.getElementById('sl-youtube-url');
+      const mutEl = document.getElementById('sl-yt-muted');
+      const ncEl = document.getElementById('sl-yt-nocookie');
+      if (ifrEl) sl.iframeUrl = ifrEl.value.trim();
+      if (ytEl) sl.youtubeUrl = ytEl.value.trim();
+      if (mutEl) sl.youtubeMuted = mutEl.checked;
+      if (ncEl) sl.youtubeNoCookie = ncEl.checked;
+      draft.slider = { ...draft.sliders[0] };
+    }
+
+    function renderSliderEditor() {
+      const sl = getDraftActiveSlider();
+      if (!sl) return;
+      const list = draft.sliders;
+      const cntLbl = document.getElementById('sl-count-label');
+      if (cntLbl) cntLbl.textContent = `${list.length} Adet`;
+      const delBtn = document.getElementById('btn-del-slider');
+      if (delBtn) delBtn.style.display = list.length > 1 ? 'inline-flex' : 'none';
+
+      const pills = document.getElementById('sl-instance-pills');
+      if (pills) {
+        pills.innerHTML = list.map((item, idx) => `
+          <div class="tpl-chip ${idx === selectedSliderIdx ? 'active-tpl' : ''}" onclick="window.selectSliderInstance(${idx})">
+            <span>🖼 ${esc(item.name || `Slayt Alanı ${idx + 1}`)}</span>
+            ${list.length > 1 ? `<span style="margin-left:4px;opacity:0.85;" title="Bu Slayt Alanını Sil" onclick="event.stopPropagation();window.deleteSliderAt(${idx})">✖</span>` : ''}
+          </div>
+        `).join('');
+      }
+
+      document.getElementById('sl-name').value = sl.name || `Slayt Alanı ${selectedSliderIdx + 1}`;
+      const srcR = document.querySelector(`input[name="sl-source"][value="${sl.source || 'media'}"]`);
+      if (srcR) srcR.checked = true;
+      document.getElementById('sl-speed').value = sl.speed || 5;
+      document.getElementById('v-sl-speed').textContent = (sl.speed || 5) + ' sn';
+      const animR = document.querySelector(`input[name="sl-anim"][value="${sl.animation || 'cube'}"]`);
+      if (animR) animR.checked = true;
+      const fitR = document.querySelector(`input[name="sl-fit"][value="${sl.fit || 'fill'}"]`);
+      if (fitR) fitR.checked = true;
+      document.getElementById('sl-iframe-url').value = sl.iframeUrl || '';
+      document.getElementById('sl-youtube-url').value = sl.youtubeUrl || '';
+      document.getElementById('sl-yt-muted').checked = sl.youtubeMuted !== false;
+      document.getElementById('sl-yt-nocookie').checked = !!sl.youtubeNoCookie;
+      onSlideSourceChange();
+      renderSliderMediaList();
+      renderWebUrlSlidesList();
+    }
+
     function onSlideSourceChange() {
-      const src = document.querySelector('input[name="sl-source"]:checked').value;
+      const checked = document.querySelector('input[name="sl-source"]:checked');
+      const src = checked ? checked.value : 'media';
       document.getElementById('sl-panel-media').style.display = src === 'media' ? 'block' : 'none';
       document.getElementById('sl-panel-weburls').style.display = src === 'weburls' ? 'block' : 'none';
       document.getElementById('sl-panel-iframe').style.display = src === 'iframe' ? 'block' : 'none';
       document.getElementById('sl-panel-youtube').style.display = src === 'youtube' ? 'block' : 'none';
     }
+
     function renderSliderMediaList() {
+      const sl = getDraftActiveSlider();
+      const sid = sl ? sl.id : 'slider';
+      const items = getMediaForSlider(sid);
       const totalBytes = cachedMediaItems.reduce((a, b) => a + (b.size || 0), 0);
-      document.getElementById('sl-storage-text').textContent = `${(totalBytes / (1024 * 1024)).toFixed(2)} MB / 500 MB`;
-      document.getElementById('sl-media-list').innerHTML = cachedMediaItems.map(m => `
+      document.getElementById('sl-storage-text').textContent = `Bu slayt: ${items.length} dosya · Toplam: ${(totalBytes / (1024 * 1024)).toFixed(2)} MB / 500 MB`;
+      document.getElementById('sl-media-list').innerHTML = items.map(m => `
         <div style="border:1px solid #dee2e6;border-radius:6px;overflow:hidden;background:#f8f9fa;">
           <div style="height:95px;background:#000;display:flex;align-items:center;justify-content:center;overflow:hidden;">
             ${(m.type||'').startsWith('video/') ? `<video src="${m.url}" muted style="width:100%;height:100%;object-fit:cover;"></video>` : `<img src="${m.url}" style="width:100%;height:100%;object-fit:cover;" />`}
@@ -5914,8 +6309,10 @@
         </div>
       `).join('');
     }
+
     function renderWebUrlSlidesList() {
-      const urls = draft.slider.webUrls || [];
+      const sl = getDraftActiveSlider();
+      const urls = (sl && sl.webUrls) || [];
       document.getElementById('sl-weburl-list').innerHTML = urls.map((u, i) => `
         <div style="border:1px solid #dee2e6;border-radius:6px;overflow:hidden;background:#f8f9fa;">
           <div style="height:95px;background:#000;overflow:hidden;">
@@ -5927,6 +6324,89 @@
           </div>
         </div>
       `).join('');
+    }
+
+    // --- SINAV SAYAÇLARI (ÇOKLU) ---
+    function renderExamTimersEditor() {
+      if (!draft) return;
+      if (!Array.isArray(draft.examTimers) || !draft.examTimers.length) {
+        draft.examTimers = [makeDefaultExamTimerItem('exam', 'YKS', '2027-06-19T10:00')];
+      }
+      const list = draft.examTimers;
+      const cntLbl = document.getElementById('ex-count-label');
+      if (cntLbl) cntLbl.textContent = `${list.length} Adet`;
+
+      const wrap = document.getElementById('ex-cards-wrap');
+      if (!wrap) return;
+      wrap.innerHTML = list.map((ex, i) => `
+        <div class="exam-edit-card">
+          <div class="exam-edit-card-hdr">
+            <strong style="font-size:0.9rem;color:#b45309;">⏱ Sınav Sayacı ${i + 1}</strong>
+            ${list.length > 1 ? `<button type="button" class="btn btn-danger btn-sm" style="padding:3px 8px;" onclick="window.deleteExamTimerAt(${i})">🗑 Sil</button>` : '<span style="font-size:0.74rem;color:#64748b;">Ana Sayaç</span>'}
+          </div>
+          <div>
+            <label class="form-label" style="display:block;font-size:0.8rem;margin-bottom:4px;">Sınav Adı</label>
+            <input type="text" class="form-control" placeholder="YKS / LGS / Yazılılar" value="${esc(ex.name)}" oninput="window.updateExamTimerField(${i},'name',this.value)" />
+          </div>
+          <div>
+            <label class="form-label" style="display:block;font-size:0.8rem;margin-bottom:4px;">Sınav Tarih ve Saati</label>
+            <input type="datetime-local" class="form-control" value="${esc(ex.dateTime)}" onchange="window.updateExamTimerField(${i},'dateTime',this.value)" />
+          </div>
+          <div>
+            <label class="form-label" style="display:block;font-size:0.8rem;margin-bottom:4px;">Başlık Rengi</label>
+            <select class="form-select" onchange="window.updateExamTimerField(${i},'color',this.value)">
+              ${HEADER_COLOR_OPTIONS.map(([val, lbl]) => `<option value="${val}" ${(ex.color || 'yellow') === val ? 'selected' : ''}>${lbl}</option>`).join('')}
+            </select>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    // --- ÖZEL MENÜLER / ÖZEL MODÜLLER (ÇOKLU) ---
+    function getDraftActiveCustomModule() {
+      if (!draft) return null;
+      if (!Array.isArray(draft.customModules) || !draft.customModules.length) {
+        draft.customModules = [makeDefaultCustomModuleItem('custom', 'Özel Modül')];
+      }
+      if (selectedCustomIdx < 0 || selectedCustomIdx >= draft.customModules.length) selectedCustomIdx = 0;
+      return draft.customModules[selectedCustomIdx];
+    }
+
+    function saveCurrentCustomFormToDraft() {
+      const cm = getDraftActiveCustomModule();
+      if (!cm) return;
+      const titleEl = document.getElementById('cm-title');
+      const colorEl = document.getElementById('cm-color');
+      const edEl = document.getElementById('cm-editor');
+      if (titleEl) cm.title = titleEl.value.trim() || `Özel Modül ${selectedCustomIdx + 1}`;
+      if (colorEl) cm.color = colorEl.value || 'purple';
+      if (edEl) cm.html = edEl.innerHTML;
+      draft.customModule = { ...draft.customModules[0] };
+    }
+
+    function renderCustomModulesEditor() {
+      const cm = getDraftActiveCustomModule();
+      if (!cm) return;
+      const list = draft.customModules;
+      const cntLbl = document.getElementById('cm-count-label');
+      if (cntLbl) cntLbl.textContent = `${list.length} Adet`;
+      const delBtn = document.getElementById('btn-del-custom');
+      if (delBtn) delBtn.style.display = list.length > 1 ? 'inline-flex' : 'none';
+
+      const pills = document.getElementById('cm-instance-pills');
+      if (pills) {
+        pills.innerHTML = list.map((item, idx) => `
+          <div class="tpl-chip ${idx === selectedCustomIdx ? 'active-tpl' : ''}" onclick="window.selectCustomModuleInstance(${idx})">
+            <span>✨ ${idx + 1}. ${esc(item.title || 'Özel Modül')}</span>
+            ${list.length > 1 ? `<span style="margin-left:4px;opacity:0.85;" title="Bu Özel Menüyü Sil" onclick="event.stopPropagation();window.deleteCustomModuleAt(${idx})">✖</span>` : ''}
+          </div>
+        `).join('');
+      }
+
+      document.getElementById('cm-title').value = cm.title || '';
+      const colorEl = document.getElementById('cm-color');
+      if (colorEl) colorEl.value = cm.color || 'purple';
+      document.getElementById('cm-editor').innerHTML = cm.html || '';
     }
 
     // --- AYET / HADİS EDİTÖRÜ ---
@@ -6198,8 +6678,37 @@
     }
 
     function getModuleShortLabel(key) {
-      const found = MODULE_CATALOG.find(m => m.key === key);
+      const found = getModuleCatalog(draft || config).find(m => m.key === key);
       return found ? found.label.replace(/^—.*—$/, '') : key;
+    }
+
+    function renderQuickCountsStrip() {
+      const box = document.getElementById('ly-quick-counts-strip');
+      if (!box || !draft) return;
+      const slCount = getSliderList(draft).length;
+      const exCount = getExamTimerList(draft).length;
+      const cmCount = getCustomModuleList(draft).length;
+      box.innerHTML = `
+        <strong style="color:#0d47a1;">⚡ Modül Sayıları:</strong>
+        <div class="quick-count-item">
+          <span>🖼 Slayt Alanı:</span>
+          <button type="button" class="btn btn-outline btn-sm" style="padding:1px 7px;" onclick="window.changeSliderCount(-1, true)">−</button>
+          <span style="min-width:20px;text-align:center;">${slCount}</span>
+          <button type="button" class="btn btn-outline btn-sm" style="padding:1px 7px;" onclick="window.changeSliderCount(1, true)">+</button>
+        </div>
+        <div class="quick-count-item">
+          <span>⏱ Sınav Sayacı:</span>
+          <button type="button" class="btn btn-outline btn-sm" style="padding:1px 7px;" onclick="window.changeExamTimerCount(-1, true)">−</button>
+          <span style="min-width:20px;text-align:center;">${exCount}</span>
+          <button type="button" class="btn btn-outline btn-sm" style="padding:1px 7px;" onclick="window.changeExamTimerCount(1, true)">+</button>
+        </div>
+        <div class="quick-count-item">
+          <span>✨ Özel Menü:</span>
+          <button type="button" class="btn btn-outline btn-sm" style="padding:1px 7px;" onclick="window.changeCustomModuleCount(-1, true)">−</button>
+          <span style="min-width:20px;text-align:center;">${cmCount}</span>
+          <button type="button" class="btn btn-outline btn-sm" style="padding:1px 7px;" onclick="window.changeCustomModuleCount(1, true)">+</button>
+        </div>
+      `;
     }
 
     function renderLayoutPreview() {
@@ -6233,8 +6742,10 @@
       const host = document.getElementById('ly-region-editor-body');
       if (!reg || !host) return;
       if (!reg.pages || !reg.pages.length) reg.pages = [{ slots: ['none', 'none', 'none'] }];
+      renderQuickCountsStrip();
       const visiblePages = reg.rotating ? reg.pages : [reg.pages[0]];
-      const optsHtml = (selected) => MODULE_CATALOG.map(m => `<option value="${m.key}" ${m.key === selected ? 'selected' : ''}>${esc(m.label)}</option>`).join('');
+      const catalog = getModuleCatalog(draft);
+      const optsHtml = (selected) => catalog.map(m => `<option value="${m.key}" ${m.key === selected ? 'selected' : ''}>${esc(m.label)}</option>`).join('');
 
       host.innerHTML = `
         <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:12px;">
@@ -6703,7 +7214,13 @@
       cancelAutoFullscreen, triggerAutoFullscreenNow,
       getIspartaAihlEmblemSvg, renderLogoPreview, onLogoModeChange, handleLogoUpload, clearCustomLogo,
       downloadLocalServerBat,
-      forceYoutubeOnFile: () => { forceYoutubeEmbedOnFile = true; renderCenterSlide(); },
+      forceYoutubeOnFile: () => { forceYoutubeEmbedOnFile = true; renderRegion('left'); renderRegion('center'); renderRegion('right'); },
+      openSliderSettingsById: (sid) => {
+        const list = getSliderList(config);
+        const idx = list.findIndex(x => x.id === sid);
+        selectedSliderIdx = idx >= 0 ? idx : 0;
+        requestOpenSettings('slider');
+      },
       ctxToggleFullscreen: () => { hideContextMenu(); toggleFullscreen(); },
       ctxOpenSettings: () => { hideContextMenu(); requestOpenSettings('general'); },
       ctxOpenLayout: () => { hideContextMenu(); requestOpenSettings('layout'); },
@@ -6939,18 +7456,178 @@
       },
       rotateAllDutyRows: () => { DAY_KEYS.forEach(dk => window.shiftDutyColDown(dk)); showToast('Nöbetler döndürüldü.', 'info'); },
       clearAllDuty: () => { draft.duty.forEach(r => { if (!r.locked) DAY_KEYS.forEach(dk => r.days[dk] = ''); }); renderDutyEditor(); },
+      // --- ÇOKLU SLAYT ALANI KONTROLLERİ ---
+      selectSliderInstance: (idx) => {
+        saveCurrentSliderFormToDraft();
+        selectedSliderIdx = idx;
+        renderSliderEditor();
+      },
+      onSliderNameInput: (val) => {
+        const sl = getDraftActiveSlider();
+        if (!sl) return;
+        sl.name = val;
+        const pills = document.querySelectorAll('#sl-instance-pills .tpl-chip');
+        if (pills[selectedSliderIdx]) {
+          const sp = pills[selectedSliderIdx].querySelector('span');
+          if (sp) sp.textContent = `🖼 ${val.trim() || `Slayt Alanı ${selectedSliderIdx + 1}`}`;
+        }
+      },
+      addSliderInstance: (fromLayout = false) => {
+        if (!draft) return;
+        if (!fromLayout) saveCurrentSliderFormToDraft();
+        if (draft.sliders.length >= MAX_MULTI_MODULES) {
+          showToast(`En fazla ${MAX_MULTI_MODULES} slayt alanı ekleyebilirsiniz.`, 'info');
+          return;
+        }
+        const nid = nextSequentialModId(draft.sliders, 'slider');
+        const num = draft.sliders.length + 1;
+        draft.sliders.push(makeDefaultSliderItem(nid, `Slayt Alanı ${num}`));
+        selectedSliderIdx = draft.sliders.length - 1;
+        if (fromLayout) { renderLayoutRegionEditor(); renderLayoutPreview(); }
+        else renderSliderEditor();
+        showToast(`Slayt Alanı ${num} eklendi!`, 'success');
+      },
+      deleteSliderAt: (idx, fromLayout = false) => {
+        if (!draft || draft.sliders.length <= 1) {
+          showToast('En az 1 slayt alanı kalmalıdır.', 'info');
+          return;
+        }
+        if (!fromLayout) saveCurrentSliderFormToDraft();
+        const removed = draft.sliders.splice(idx, 1)[0];
+        if (removed) {
+          purgeModKeyFromLayout(removed.id);
+          deleteMediaForSlider(removed.id);
+        }
+        if (selectedSliderIdx >= draft.sliders.length) selectedSliderIdx = draft.sliders.length - 1;
+        draft.slider = { ...draft.sliders[0] };
+        if (fromLayout) { renderLayoutRegionEditor(); renderLayoutPreview(); }
+        else renderSliderEditor();
+        showToast(`${removed?.name || 'Slayt Alanı'} silindi.`, 'info');
+      },
+      deleteSelectedSlider: () => window.deleteSliderAt(selectedSliderIdx, false),
+      changeSliderCount: (delta, fromLayout = false) => {
+        if (delta > 0) window.addSliderInstance(fromLayout);
+        else if (delta < 0) window.deleteSliderAt(draft.sliders.length - 1, fromLayout);
+      },
       handleMediaUpload: async (e) => {
-        for (const f of Array.from(e.target.files || [])) await addMediaBlob(f);
-        e.target.value = ''; renderSliderMediaList(); showToast('Medya eklendi.', 'success');
+        const sl = getDraftActiveSlider();
+        const sid = sl ? sl.id : 'slider';
+        for (const f of Array.from(e.target.files || [])) await addMediaBlob(f, sid);
+        e.target.value = ''; renderSliderMediaList(); showToast('Medya bu slayt alanına eklendi.', 'success');
       },
       removeLocalMedia: (id) => deleteMediaById(id).then(renderSliderMediaList),
       addWebUrlSlide: () => {
+        const sl = getDraftActiveSlider();
         const inp = document.getElementById('sl-new-weburl');
-        const u = inp.value.trim(); if (!u) return;
-        if (!draft.slider.webUrls) draft.slider.webUrls = [];
-        draft.slider.webUrls.push(u); inp.value = ''; renderWebUrlSlidesList();
+        const u = inp.value.trim(); if (!u || !sl) return;
+        if (!sl.webUrls) sl.webUrls = [];
+        sl.webUrls.push(u); inp.value = ''; renderWebUrlSlidesList();
       },
-      removeWebUrlSlide: (i) => { draft.slider.webUrls.splice(i, 1); renderWebUrlSlidesList(); },
+      removeWebUrlSlide: (i) => {
+        const sl = getDraftActiveSlider();
+        if (!sl || !sl.webUrls) return;
+        sl.webUrls.splice(i, 1); renderWebUrlSlidesList();
+      },
+
+      // --- ÇOKLU SINAV SAYACI KONTROLLERİ ---
+      addExamTimerInstance: (fromLayout = false) => {
+        if (!draft) return;
+        if (!Array.isArray(draft.examTimers)) draft.examTimers = [makeDefaultExamTimerItem('exam')];
+        if (draft.examTimers.length >= MAX_MULTI_MODULES) {
+          showToast(`En fazla ${MAX_MULTI_MODULES} sınav sayacı ekleyebilirsiniz.`, 'info');
+          return;
+        }
+        const nid = nextSequentialModId(draft.examTimers, 'exam');
+        const num = draft.examTimers.length + 1;
+        const sampleNames = ['YKS', 'LGS', 'Yazılı Sınav', 'MSÜ', 'KPSS', 'Deneme Sınavı'];
+        const defName = sampleNames[num - 1] || `Sınav ${num}`;
+        const palette = ['yellow', 'blue', 'emerald', 'red', 'indigo', 'pink', 'teal', 'bronze', 'green', 'purple'];
+        const item = makeDefaultExamTimerItem(nid, defName, '2027-06-19T10:00');
+        item.color = palette[(num - 1) % palette.length];
+        draft.examTimers.push(item);
+        if (fromLayout) { renderLayoutRegionEditor(); renderLayoutPreview(); }
+        else renderExamTimersEditor();
+        showToast(`Sınav Sayacı ${num} (${defName}) eklendi!`, 'success');
+      },
+      deleteExamTimerAt: (idx, fromLayout = false) => {
+        if (!draft || !draft.examTimers || draft.examTimers.length <= 1) {
+          showToast('En az 1 sınav sayacı kalmalıdır.', 'info');
+          return;
+        }
+        const removed = draft.examTimers.splice(idx, 1)[0];
+        if (removed) purgeModKeyFromLayout(removed.id);
+        draft.examTimer = { ...draft.examTimer, ...draft.examTimers[0] };
+        if (fromLayout) { renderLayoutRegionEditor(); renderLayoutPreview(); }
+        else renderExamTimersEditor();
+        showToast(`Sınav Sayacı (${removed?.name || ''}) silindi.`, 'info');
+      },
+      changeExamTimerCount: (delta, fromLayout = false) => {
+        if (delta > 0) window.addExamTimerInstance(fromLayout);
+        else if (delta < 0) window.deleteExamTimerAt(draft.examTimers.length - 1, fromLayout);
+      },
+      updateExamTimerField: (idx, field, val) => {
+        if (!draft || !draft.examTimers || !draft.examTimers[idx]) return;
+        draft.examTimers[idx][field] = val;
+        if (idx === 0) draft.examTimer[field] = val;
+      },
+
+      // --- ÇOKLU ÖZEL MENÜ (ÖZEL MODÜL) KONTROLLERİ ---
+      selectCustomModuleInstance: (idx) => {
+        saveCurrentCustomFormToDraft();
+        selectedCustomIdx = idx;
+        renderCustomModulesEditor();
+      },
+      onCustomTitleInput: (val) => {
+        const cm = getDraftActiveCustomModule();
+        if (!cm) return;
+        cm.title = val;
+        const pills = document.querySelectorAll('#cm-instance-pills .tpl-chip');
+        if (pills[selectedCustomIdx]) {
+          const sp = pills[selectedCustomIdx].querySelector('span');
+          if (sp) sp.textContent = `✨ ${selectedCustomIdx + 1}. ${val.trim() || 'Özel Modül'}`;
+        }
+      },
+      onCustomColorChange: (val) => {
+        const cm = getDraftActiveCustomModule();
+        if (cm) cm.color = val;
+      },
+      addCustomModuleInstance: (fromLayout = false) => {
+        if (!draft) return;
+        if (!fromLayout) saveCurrentCustomFormToDraft();
+        if (draft.customModules.length >= MAX_MULTI_MODULES) {
+          showToast(`En fazla ${MAX_MULTI_MODULES} özel menü ekleyebilirsiniz.`, 'info');
+          return;
+        }
+        const nid = nextSequentialModId(draft.customModules, 'custom');
+        const num = draft.customModules.length + 1;
+        const palette = ['purple', 'blue', 'emerald', 'indigo', 'teal', 'bronze', 'red', 'green', 'pink', 'yellow'];
+        const item = makeDefaultCustomModuleItem(nid, `Özel Menü ${num}`, `<p><strong>Özel Menü ${num}</strong> içeriğini buradan düzenleyebilirsiniz.</p>`);
+        item.color = palette[(num - 1) % palette.length];
+        draft.customModules.push(item);
+        selectedCustomIdx = draft.customModules.length - 1;
+        if (fromLayout) { renderLayoutRegionEditor(); renderLayoutPreview(); }
+        else renderCustomModulesEditor();
+        showToast(`Özel Menü ${num} eklendi!`, 'success');
+      },
+      deleteCustomModuleAt: (idx, fromLayout = false) => {
+        if (!draft || draft.customModules.length <= 1) {
+          showToast('En az 1 özel menü kalmalıdır.', 'info');
+          return;
+        }
+        if (!fromLayout) saveCurrentCustomFormToDraft();
+        const removed = draft.customModules.splice(idx, 1)[0];
+        if (removed) purgeModKeyFromLayout(removed.id);
+        if (selectedCustomIdx >= draft.customModules.length) selectedCustomIdx = draft.customModules.length - 1;
+        draft.customModule = { ...draft.customModules[0] };
+        if (fromLayout) { renderLayoutRegionEditor(); renderLayoutPreview(); }
+        else renderCustomModulesEditor();
+        showToast(`${removed?.title || 'Özel Menü'} silindi.`, 'info');
+      },
+      deleteSelectedCustomModule: () => window.deleteCustomModuleAt(selectedCustomIdx, false),
+      changeCustomModuleCount: (delta, fromLayout = false) => {
+        if (delta > 0) window.addCustomModuleInstance(fromLayout);
+        else if (delta < 0) window.deleteCustomModuleAt(draft.customModules.length - 1, fromLayout);
+      },
       addAyetHadisRow: () => { draft.ayetHadis.list.unshift({ type:'Ayet', text:'', source:'' }); renderAyetHadisEditor(); },
       updateAhField: (i, f, v) => { draft.ayetHadis.list[i][f] = v; },
       deleteAhRow: (i) => { draft.ayetHadis.list.splice(i, 1); renderAyetHadisEditor(); },
@@ -7044,13 +7721,14 @@
       if (document.getElementById('settings-view').classList.contains('active')) return;
       renderPanoHeader();
 
-      // Ekrandaki tüm Sınav Sayaçlarını canlı güncelle
+      // Ekrandaki tüm Sınav Sayaçlarını kendi ID'sine göre canlı güncelle
       const cdEls = document.querySelectorAll('.live-exam-cd');
       if (cdEls.length) {
-        const tmp = document.createElement('div');
-        tmp.innerHTML = buildExamSubmoduleHtml();
-        const fresh = tmp.querySelector('.live-exam-cd');
-        if (fresh) cdEls.forEach(el => { el.innerHTML = fresh.innerHTML; });
+        cdEls.forEach(el => {
+          const eid = el.dataset.examId || 'exam';
+          const ex = getExamTimerById(config, eid);
+          if (ex) el.innerHTML = formatExamCountdownHtml(ex);
+        });
       }
 
       // Canlı Namaz Vakti Geri Sayımı & Gece Yarısı Yenileme
@@ -7081,16 +7759,24 @@
             }
           });
         }
-        const slSrc = config.slider.source;
-        if ((slSrc === 'media' || slSrc === 'weburls') && document.querySelector('.slider-host')) {
-          const slLen = slSrc === 'weburls' ? (config.slider.webUrls || []).length : cachedMediaItems.length;
-          if (slLen > 1) {
-            slideCounter++;
-            if (slideCounter >= (Number(config.slider.speed) || 5)) {
-              nextSlide();
+        // Ekrandaki her Slayt Alanını kendi hız ve kaynağına göre bağımsız ilerlet
+        const activeSliderIds = new Set();
+        document.querySelectorAll('.slider-host[data-slider-id]').forEach(el => {
+          if (el.dataset.sliderId) activeSliderIds.add(el.dataset.sliderId);
+        });
+        activeSliderIds.forEach(sid => {
+          const sl = getSliderById(config, sid);
+          if (!sl) return;
+          if (sl.source === 'media' || sl.source === 'weburls') {
+            const slLen = sl.source === 'weburls' ? (sl.webUrls || []).length : getMediaForSlider(sl.id).length;
+            if (slLen > 1) {
+              slideCounterMap[sid] = (slideCounterMap[sid] || 0) + 1;
+              if (slideCounterMap[sid] >= (Number(sl.speed) || 5)) {
+                nextSlide(sid);
+              }
             }
           }
-        }
+        });
       }
     }, 1000);
 
