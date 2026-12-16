@@ -3,7 +3,7 @@
     "schoolName": "ISPARTA ANADOLU İMAM HATİP LİSESİ",
     "logoMode": "emblem",
     "logoUrl": "",
-    "theme": "classic",
+    "theme": "kurumsal-lacivert",
     "autoFit": true,
     "globalFontScale": 100,
     "dateFormat": "ddd, ll",
@@ -1021,26 +1021,26 @@
       "location": "MÜDÜR YRD.",
       "locked": true,
       "days": {
-        "PTS": "Mustafa Burak Kalkan",
-        "SAL": "Ahmet Yılmaz",
-        "ÇAR": "Mehmet Kaya",
+        "PTS": "Ahmet Yılmaz",
+        "SAL": "Öğretmen 14",
+        "ÇAR": "Öğretmen 19",
         "PER": "Mustafa Burak Kalkan",
         "CUM": "Ahmet Yılmaz",
-        "CTS": "Öğretmen 14",
-        "PAZ": "Öğretmen 19"
+        "CTS": "Mehmet Kaya",
+        "PAZ": "Mustafa Burak Kalkan"
       }
     },
     {
       "location": "BAHÇE",
       "locked": false,
       "days": {
-        "PTS": "Öğretmen 1",
-        "SAL": "Öğretmen 6",
-        "ÇAR": "Öğretmen 11",
-        "PER": "Öğretmen 16",
-        "CUM": "Öğretmen 4",
-        "CTS": "Öğretmen 7",
-        "PAZ": "Öğretmen 15"
+        "PTS": "Öğretmen 16",
+        "SAL": "Öğretmen 4",
+        "ÇAR": "Öğretmen 7",
+        "PER": "Öğretmen 15",
+        "CUM": "Öğretmen 1",
+        "CTS": "Öğretmen 6",
+        "PAZ": "Öğretmen 11"
       }
     },
     {
@@ -1501,7 +1501,7 @@
     ]
   },
   "birthdays": {
-    "position": "duty",
+    "position": "disabled",
     "list": []
   },
   "examTimer": {
@@ -1517,14 +1517,14 @@
   "layout": {
     "left": {
       "visible": true,
-      "width": 24,
+      "width": 15,
       "rotating": false,
       "pages": [
         {
           "slots": [
-            "duty",
+            "schedule",
             "ayethadis",
-            "exam"
+            "none"
           ]
         }
       ]
@@ -1718,5 +1718,5 @@
     "day": 1,
     "time": "10:25"
   },
-  "_updatedAt": 1797440186269
+  "_updatedAt": 1797441095595
 }
