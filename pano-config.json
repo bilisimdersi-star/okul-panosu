@@ -1,0 +1,1725 @@
+{
+  "general": {
+    "schoolName": "ISPARTA ANADOLU İMAM HATİP LİSESİ",
+    "logoMode": "emblem",
+    "logoUrl": "",
+    "theme": "classic",
+    "autoFit": true,
+    "globalFontScale": 100,
+    "dateFormat": "ddd, ll",
+    "timeFormat": "LT",
+    "showHeaderHijri": true,
+    "hijriOffset": 0,
+    "marqueeText": "ISPARTA ANADOLU İMAM HATİP LİSESİ — Başarılı ve verimli bir eğitim günü dileriz.",
+    "marqueeIncludeCustom": true,
+    "marqueeIncludeAyetHadis": false,
+    "marqueeIncludeSpecialDays": true,
+    "marqueeIncludeTodayHistory": true,
+    "autoFullscreen": false,
+    "autoFullscreenDelay": 5,
+    "marqueeSpeed": 5,
+    "marqueeSize": 4,
+    "marqueeColor": "#d8000c",
+    "rotationSeconds": 10,
+    "leftDuty": true,
+    "leftCustom": true,
+    "leftAyetHadis": true,
+    "rightWeatherNews": true,
+    "rightSchedule": true,
+    "rightPrayer": true,
+    "bellFontSize": 2,
+    "dutyFontSize": 2,
+    "scheduleFontSize": 2,
+    "ayetHadisFontSize": 2,
+    "customFontSize": 2,
+    "examFontSize": 2,
+    "specialDaysFontSize": 2,
+    "todayHistoryFontSize": 2,
+    "trtCategory": "egitim",
+    "weatherProvince": "32",
+    "weatherDisplay": "ISPARTA"
+  },
+  "lessonTimes": {
+    "mode": "normal",
+    "sameEveryDay": true,
+    "morning": {
+      "ALL": [
+        {
+          "start": "08:30",
+          "end": "09:10"
+        },
+        {
+          "start": "09:20",
+          "end": "10:00"
+        },
+        {
+          "start": "10:10",
+          "end": "10:50"
+        },
+        {
+          "start": "11:00",
+          "end": "11:40"
+        },
+        {
+          "start": "11:50",
+          "end": "12:30"
+        },
+        {
+          "start": "13:30",
+          "end": "14:10"
+        },
+        {
+          "start": "14:50",
+          "end": "15:30"
+        },
+        {
+          "start": "15:40",
+          "end": "16:20"
+        }
+      ]
+    },
+    "afternoon": {
+      "ALL": [
+        {
+          "start": "13:00",
+          "end": "13:40"
+        },
+        {
+          "start": "13:50",
+          "end": "14:30"
+        },
+        {
+          "start": "14:40",
+          "end": "15:20"
+        },
+        {
+          "start": "15:30",
+          "end": "16:10"
+        },
+        {
+          "start": "16:20",
+          "end": "17:00"
+        },
+        {
+          "start": "17:10",
+          "end": "17:50"
+        }
+      ]
+    }
+  },
+  "classes": [
+    "9-A",
+    "9-B",
+    "9-C",
+    "9-D",
+    "9-E",
+    "10-A",
+    "10-B",
+    "10-C",
+    "10-D",
+    "11-A",
+    "11-B",
+    "11-C",
+    "11-D",
+    "12-A",
+    "12-B",
+    "12-C",
+    "12-D"
+  ],
+  "schedule": {
+    "9-A": {
+      "PTS": [
+        "BMG",
+        "BMG",
+        "YDİL5",
+        "YDİL5",
+        "KİM",
+        "KİM",
+        "TDEB",
+        "TDEB"
+      ],
+      "SAL": [
+        "TDEB",
+        "SAĞB",
+        "ARP4",
+        "ARP4",
+        "KUR5",
+        "KUR5",
+        "MAT",
+        "MAT"
+      ],
+      "ÇAR": [
+        "FİZ",
+        "FİZ",
+        "ARP4",
+        "ARP4",
+        "MAT",
+        "MAT",
+        "BİY",
+        "BİY"
+      ],
+      "PER": [
+        "TDEB",
+        "TDEB",
+        "YDİL5",
+        "KUR5",
+        "MAT",
+        "MAT",
+        "TAR",
+        "TAR"
+      ],
+      "CUM": [
+        "YDİL5",
+        "YDİL5",
+        "COĞ",
+        "COĞ",
+        "TDB",
+        "REH",
+        "KUR5",
+        "KUR5"
+      ]
+    },
+    "9-B": {
+      "PTS": [
+        "FİZ",
+        "FİZ",
+        "KUR5",
+        "KUR5",
+        "TDEB",
+        "TDEB",
+        "MAT",
+        "MAT"
+      ],
+      "SAL": [
+        "BİY",
+        "BİY",
+        "SAĞB",
+        "BMG",
+        "BMG",
+        "YDİL5",
+        "TDEB",
+        "TDEB"
+      ],
+      "ÇAR": [
+        "MAT",
+        "MAT",
+        "KUR5",
+        "KUR5",
+        "ARP4",
+        "ARP4",
+        "YDİL5",
+        "YDİL5"
+      ],
+      "PER": [
+        "TAR",
+        "TAR",
+        "TDB",
+        "YDİL5",
+        "YDİL5",
+        "TDEB",
+        "MAT",
+        "MAT"
+      ],
+      "CUM": [
+        "COĞ",
+        "COĞ",
+        "ARP4",
+        "ARP4",
+        "KUR5",
+        "REH",
+        "KİM",
+        "KİM"
+      ]
+    },
+    "9-C": {
+      "PTS": [
+        "ARP4",
+        "ARP4",
+        "KUR5",
+        "KUR5",
+        "TDEB",
+        "TDEB",
+        "YDİL5",
+        "YDİL5"
+      ],
+      "SAL": [
+        "BMG",
+        "BMG",
+        "TAR",
+        "TAR",
+        "MAT",
+        "MAT",
+        "BİY",
+        "BİY"
+      ],
+      "ÇAR": [
+        "ARP4",
+        "ARP4",
+        "MAT",
+        "MAT",
+        "KİM",
+        "TDB",
+        "SAĞB",
+        "TDEB"
+      ],
+      "PER": [
+        "KUR5",
+        "KUR5",
+        "COĞ",
+        "COĞ",
+        "YDİL5",
+        "YDİL5",
+        "FİZ",
+        "FİZ"
+      ],
+      "CUM": [
+        "MAT",
+        "MAT",
+        "TDEB",
+        "TDEB",
+        "KİM",
+        "KUR5",
+        "REH",
+        "YDİL5"
+      ]
+    },
+    "9-D": {
+      "PTS": [
+        "TDEB",
+        "TDEB",
+        "TDB",
+        "SAĞB",
+        "KUR5",
+        "YDİL5",
+        "ARP4",
+        "ARP4"
+      ],
+      "SAL": [
+        "KİM",
+        "KİM",
+        "TDEB",
+        "TDEB",
+        "MAT",
+        "MAT",
+        "FİZ",
+        "FİZ"
+      ],
+      "ÇAR": [
+        "KUR5",
+        "KUR5",
+        "MAT",
+        "MAT",
+        "COĞ",
+        "COĞ",
+        "REH",
+        "TDEB"
+      ],
+      "PER": [
+        "YDİL5",
+        "YDİL5",
+        "BİY",
+        "BİY",
+        "MAT",
+        "MAT",
+        "ARP4",
+        "ARP4"
+      ],
+      "CUM": [
+        "TAR",
+        "TAR",
+        "KUR5",
+        "KUR5",
+        "YDİL5",
+        "YDİL5",
+        "BMG",
+        "BMG"
+      ]
+    },
+    "9-E": {
+      "PTS": [
+        "YDİL5",
+        "TDB",
+        "TDEB",
+        "TDEB",
+        "MAT",
+        "MAT",
+        "KİM",
+        "KİM"
+      ],
+      "SAL": [
+        "MAT",
+        "MAT",
+        "KUR5",
+        "SAĞB",
+        "FİZ",
+        "FİZ",
+        "YDİL5",
+        "YDİL5"
+      ],
+      "ÇAR": [
+        "KUR5",
+        "KUR5",
+        "BİY",
+        "BİY",
+        "BMG",
+        "BMG",
+        "MAT",
+        "MAT"
+      ],
+      "PER": [
+        "ARP4",
+        "ARP4",
+        "TDEB",
+        "TDEB",
+        "TAR",
+        "TAR",
+        "YDİL5",
+        "YDİL5"
+      ],
+      "CUM": [
+        "ARP4",
+        "ARP4",
+        "KUR5",
+        "KUR5",
+        "COĞ",
+        "COĞ",
+        "REH",
+        "TDEB"
+      ]
+    },
+    "10-A": {
+      "PTS": [
+        "MAT",
+        "MAT",
+        "FEL",
+        "FEL",
+        "TAR",
+        "TAR",
+        "YDİL2",
+        "YDİL2"
+      ],
+      "SAL": [
+        "HAD",
+        "HAD",
+        "COĞ",
+        "COĞ",
+        "ARP2",
+        "ARP2",
+        "SİY",
+        "SİY"
+      ],
+      "ÇAR": [
+        "KİM",
+        "KİM",
+        "S.BİLG",
+        "S.BİLG",
+        "TDEB",
+        "BMG1",
+        "MAT",
+        "MAT"
+      ],
+      "PER": [
+        "FİZ",
+        "FİZ",
+        "KUR4",
+        "KUR4",
+        "TDEB",
+        "TDEB",
+        "BİY",
+        "FIK"
+      ],
+      "CUM": [
+        "KUR4",
+        "KUR4",
+        "BİY",
+        "FIK",
+        "TDEB",
+        "TDEB",
+        "MAT",
+        "MAT"
+      ]
+    },
+    "10-B": {
+      "PTS": [
+        "TAR",
+        "TAR",
+        "YDİL2",
+        "YDİL2",
+        "TDEB",
+        "TDEB",
+        "MAT",
+        "MAT"
+      ],
+      "SAL": [
+        "MAT",
+        "MAT",
+        "FİZ",
+        "FİZ",
+        "HAD",
+        "FIK",
+        "TDEB",
+        "TDEB"
+      ],
+      "ÇAR": [
+        "BMG1",
+        "TDEB",
+        "MAT",
+        "MAT",
+        "HAD",
+        "SİY",
+        "KUR4",
+        "KUR4"
+      ],
+      "PER": [
+        "KUR4",
+        "KUR4",
+        "KİM",
+        "KİM",
+        "COĞ",
+        "COĞ",
+        "FEL",
+        "FEL"
+      ],
+      "CUM": [
+        "BİY",
+        "BİY",
+        "SİY",
+        "FIK",
+        "ARP2",
+        "ARP2",
+        "S.BİLG",
+        "S.BİLG"
+      ]
+    },
+    "10-C": {
+      "PTS": [
+        "FEL",
+        "FEL",
+        "TDEB",
+        "TDEB",
+        "YDİL2",
+        "YDİL2",
+        "SİY",
+        "FIK"
+      ],
+      "SAL": [
+        "KUR4",
+        "KUR4",
+        "HAD",
+        "HAD",
+        "MAT",
+        "MAT",
+        "TAR",
+        "TAR"
+      ],
+      "ÇAR": [
+        "COĞ",
+        "COĞ",
+        "BMG1",
+        "SİY",
+        "TDEB",
+        "TDEB",
+        "FİZ",
+        "FİZ"
+      ],
+      "PER": [
+        "BİY",
+        "BİY",
+        "TDEB",
+        "ARP2",
+        "ARP2",
+        "FIK",
+        "MAT",
+        "MAT"
+      ],
+      "CUM": [
+        "KİM",
+        "KİM",
+        "S.BİLG",
+        "S.BİLG",
+        "MAT",
+        "MAT",
+        "KUR4",
+        "KUR4"
+      ]
+    },
+    "10-D": {
+      "PTS": [
+        "HAD",
+        "HAD",
+        "KİM",
+        "KİM",
+        "ARP3",
+        "SİY",
+        "TDEB",
+        "TDEB"
+      ],
+      "SAL": [
+        "MAT",
+        "MAT",
+        "ARP3",
+        "ARP3",
+        "FIK",
+        "FEL",
+        "FEL",
+        "OSMT"
+      ],
+      "ÇAR": [
+        "KUR4",
+        "KUR4",
+        "FIK",
+        "TDEB",
+        "YDİL2",
+        "YDİL2",
+        "SİY",
+        "BMG1"
+      ],
+      "PER": [
+        "MAT",
+        "MAT",
+        "TAR",
+        "TAR",
+        "FİZ",
+        "FİZ",
+        "TDEB",
+        "TDEB"
+      ],
+      "CUM": [
+        "KUR4",
+        "KUR4",
+        "MAT",
+        "MAT",
+        "BİY",
+        "BİY",
+        "COĞ",
+        "COĞ"
+      ]
+    },
+    "11-A": {
+      "PTS": [
+        "KUR3",
+        "TAR",
+        "TAR",
+        "MARP2",
+        "MARP2",
+        "YDİL2",
+        "YDİL2",
+        "TDEB"
+      ],
+      "SAL": [
+        "S.FİZ",
+        "S.FİZ",
+        "S.KİM3",
+        "S.KİM3",
+        "TDEB",
+        "TDEB",
+        "S.MAT6",
+        "S.MAT6"
+      ],
+      "ÇAR": [
+        "KUR3",
+        "KUR3",
+        "TDEB",
+        "TDEB",
+        "S.BİY3",
+        "S.BİY3",
+        "S.BİLG",
+        "S.BİLG"
+      ],
+      "PER": [
+        "S.KİM3",
+        "TEFS",
+        "S.FİZ",
+        "S.FİZ",
+        "AKAİ",
+        "S.MAT6",
+        "S.MAT6",
+        "S.BİY3"
+      ],
+      "CUM": [
+        "HİT",
+        "HİT",
+        "S.MAT6",
+        "S.MAT6",
+        "TEFS",
+        "BMG1",
+        "FEL",
+        "FEL"
+      ]
+    },
+    "11-B": {
+      "PTS": [
+        "KUR3",
+        "SFIKOK",
+        "SFIKOK",
+        "S.MAT6",
+        "S.MAT6",
+        "MARP2",
+        "TDEB",
+        "TEFS"
+      ],
+      "SAL": [
+        "S.MAT6",
+        "S.MAT6",
+        "TDEB",
+        "TDEB",
+        "S.COĞ4",
+        "S.COĞ4",
+        "S.BİLG",
+        "S.BİLG"
+      ],
+      "ÇAR": [
+        "KUR3",
+        "KUR3",
+        "YDİL2",
+        "YDİL2",
+        "BMG1",
+        "MARP2",
+        "TDEB",
+        "TDEB"
+      ],
+      "PER": [
+        "FEL",
+        "FEL",
+        "AKAİ",
+        "S.MAT6",
+        "S.MAT6",
+        "TEFS",
+        "S.COĞ4",
+        "S.COĞ4"
+      ],
+      "CUM": [
+        "HİT",
+        "HİT",
+        "TAR",
+        "TAR",
+        "S.PSİ",
+        "S.PSİ",
+        "S.TKMT",
+        "S.TKMT"
+      ]
+    },
+    "11-C": {
+      "PTS": [
+        "TDEB",
+        "TDEB",
+        "S.COĞ4",
+        "S.COĞ4",
+        "S.TKMT",
+        "S.TKMT",
+        "S.BİLG",
+        "S.BİLG"
+      ],
+      "SAL": [
+        "HİT",
+        "KUR3",
+        "MARP2",
+        "MARP2",
+        "TAR",
+        "TAR",
+        "SFIKOK",
+        "S.PSİ"
+      ],
+      "ÇAR": [
+        "HİT",
+        "BMG1",
+        "SSPOR",
+        "SSPOR",
+        "TDEB",
+        "TDEB",
+        "SDİNM2",
+        "SDİNM2"
+      ],
+      "PER": [
+        "KUR3",
+        "KUR3",
+        "SFIKOK",
+        "S.PSİ",
+        "FEL",
+        "FEL",
+        "TEFS",
+        "TDEB"
+      ],
+      "CUM": [
+        "S.TMAT",
+        "S.TMAT",
+        "YDİL2",
+        "YDİL2",
+        "TEFS",
+        "S.COĞ4",
+        "S.COĞ4",
+        "AKAİ"
+      ]
+    },
+    "11-D": {
+      "PTS": [
+        "YDİL2",
+        "YDİL2",
+        "TDEB",
+        "TDEB",
+        "SSPOR",
+        "SSPOR",
+        "S.TKMT",
+        "S.TKMT"
+      ],
+      "SAL": [
+        "HİT",
+        "S.PSİ",
+        "S.PSİ",
+        "FEL",
+        "FEL",
+        "S.COĞ4",
+        "S.COĞ4",
+        "BMG1"
+      ],
+      "ÇAR": [
+        "HİT",
+        "TDEB",
+        "S.COĞ4",
+        "S.COĞ4",
+        "MARP3",
+        "MARP3",
+        "S.TMAT",
+        "S.TMAT"
+      ],
+      "PER": [
+        "KUR4",
+        "KUR4",
+        "TDEB",
+        "TDEB",
+        "TEFS",
+        "TEFS",
+        "S.BİLG",
+        "S.BİLG"
+      ],
+      "CUM": [
+        "MARP3",
+        "SFIKOK",
+        "SFIKOK",
+        "AKAİ",
+        "TAR",
+        "TAR",
+        "KUR4",
+        "KUR4"
+      ]
+    },
+    "12-A": {
+      "PTS": [
+        "S.KİM4",
+        "S.KİM4",
+        "S.MAT6",
+        "KEL",
+        "KUR3",
+        "TDEB",
+        "S.FİZ",
+        "S.FİZ"
+      ],
+      "SAL": [
+        "TDEB",
+        "TDEB",
+        "YDİL2",
+        "YDİL2",
+        "KUR3",
+        "KUR3",
+        "MARP2",
+        "MARP2"
+      ],
+      "ÇAR": [
+        "S.MAT6",
+        "S.MAT6",
+        "S.KİM4",
+        "S.KİM4",
+        "S.FİZ",
+        "S.FİZ",
+        "İKMT",
+        "İKMT"
+      ],
+      "PER": [
+        "HDT3",
+        "HDT3",
+        "S.MAT6",
+        "DİNT1",
+        "S.BİY4",
+        "S.BİY4",
+        "TDEB",
+        "TDEB"
+      ],
+      "CUM": [
+        "TCİNK",
+        "TCİNK",
+        "S.MAT6",
+        "S.MAT6",
+        "HDT3",
+        "KEL",
+        "S.BİY4",
+        "S.BİY4"
+      ]
+    },
+    "12-B": {
+      "PTS": [
+        "KEL",
+        "S.MAT6",
+        "S.MAT6",
+        "HTD1",
+        "KUR3",
+        "S.SOS",
+        "S.SOS",
+        "S.TEFO"
+      ],
+      "SAL": [
+        "KEL",
+        "TCİNK",
+        "S.TMAT",
+        "S.TMAT",
+        "KUR3",
+        "KUR3",
+        "TDEB",
+        "TDEB"
+      ],
+      "ÇAR": [
+        "S.COĞ4",
+        "S.COĞ4",
+        "İKMT",
+        "İKMT",
+        "S.MAT6",
+        "S.MAT6",
+        "TDEB",
+        "TDEB"
+      ],
+      "PER": [
+        "S.MAT6",
+        "S.MAT6",
+        "TDEB",
+        "S.TEFO",
+        "HTD2",
+        "HTD2",
+        "S.ÇAĞT",
+        "S.ÇAĞT"
+      ],
+      "CUM": [
+        "S.COĞ4",
+        "S.COĞ4",
+        "TCİNK",
+        "DİNT1",
+        "MARP2",
+        "MARP2",
+        "YDİL2",
+        "YDİL2"
+      ]
+    },
+    "12-C": {
+      "PTS": [
+        "S.COĞ4",
+        "S.COĞ4",
+        "S.MAN",
+        "S.MAN",
+        "TDEB",
+        "KEL",
+        "İKMT",
+        "İKMT"
+      ],
+      "SAL": [
+        "TCİNK",
+        "SMUYG",
+        "TDEB",
+        "TDEB",
+        "HTD2",
+        "HTD2",
+        "SSPOR",
+        "SSPOR"
+      ],
+      "ÇAR": [
+        "S.TMAT",
+        "S.TMAT",
+        "SMUYG",
+        "KUR3",
+        "KEL",
+        "S.COĞ4",
+        "S.COĞ4",
+        "S.TEFO"
+      ],
+      "PER": [
+        "TDEB",
+        "TDEB",
+        "S.ÇAĞT",
+        "S.ÇAĞT",
+        "KUR3",
+        "KUR3",
+        "MARP2",
+        "MARP2"
+      ],
+      "CUM": [
+        "DİNT1",
+        "S.TEFO",
+        "S.SOS",
+        "S.SOS",
+        "YDİL2",
+        "YDİL2",
+        "TCİNK",
+        "HTD1"
+      ]
+    },
+    "12-D": {
+      "PTS": [
+        "S.TEFO",
+        "TDEB",
+        "TDEB",
+        "TCİNK",
+        "KEL",
+        "KEL",
+        "YDİL2",
+        "YDİL2"
+      ],
+      "SAL": [
+        "S.COĞ4",
+        "S.COĞ4",
+        "SMUYG",
+        "HTD1",
+        "SSPOR",
+        "SSPOR",
+        "S.ÇAĞT",
+        "S.ÇAĞT"
+      ],
+      "ÇAR": [
+        "HTD2",
+        "HTD2",
+        "S.TEFO",
+        "KUR3",
+        "TDEB",
+        "TDEB",
+        "S.MAN",
+        "S.MAN"
+      ],
+      "PER": [
+        "DİNT1",
+        "S.TMAT",
+        "S.TMAT",
+        "TDEB",
+        "KUR3",
+        "KUR3",
+        "İKMT",
+        "İKMT"
+      ],
+      "CUM": [
+        "S.SOS",
+        "S.SOS",
+        "S.COĞ4",
+        "S.COĞ4",
+        "SMUYG",
+        "MARP2",
+        "MARP2",
+        "TCİNK"
+      ]
+    }
+  },
+  "duty": [
+    {
+      "location": "MÜDÜR YRD.",
+      "locked": true,
+      "days": {
+        "PTS": "Mustafa Burak Kalkan",
+        "SAL": "Ahmet Yılmaz",
+        "ÇAR": "Mehmet Kaya",
+        "PER": "Mustafa Burak Kalkan",
+        "CUM": "Ahmet Yılmaz",
+        "CTS": "Öğretmen 14",
+        "PAZ": "Öğretmen 19"
+      }
+    },
+    {
+      "location": "BAHÇE",
+      "locked": false,
+      "days": {
+        "PTS": "Öğretmen 1",
+        "SAL": "Öğretmen 6",
+        "ÇAR": "Öğretmen 11",
+        "PER": "Öğretmen 16",
+        "CUM": "Öğretmen 4",
+        "CTS": "Öğretmen 7",
+        "PAZ": "Öğretmen 15"
+      }
+    },
+    {
+      "location": "ZEMİN",
+      "locked": false,
+      "days": {
+        "PTS": "Öğretmen 2",
+        "SAL": "Öğretmen 7",
+        "ÇAR": "Öğretmen 12",
+        "PER": "Öğretmen 17",
+        "CUM": "Öğretmen 5",
+        "CTS": "Öğretmen 2",
+        "PAZ": "Öğretmen 4"
+      }
+    },
+    {
+      "location": "1. KAT",
+      "locked": false,
+      "days": {
+        "PTS": "Öğretmen 3",
+        "SAL": "Öğretmen 8",
+        "ÇAR": "Öğretmen 13",
+        "PER": "Öğretmen 18",
+        "CUM": "Öğretmen 6",
+        "CTS": "Öğretmen 6",
+        "PAZ": "Öğretmen 8"
+      }
+    },
+    {
+      "location": "2. KAT",
+      "locked": false,
+      "days": {
+        "PTS": "Öğretmen 4",
+        "SAL": "Öğretmen 9",
+        "ÇAR": "Öğretmen 14",
+        "PER": "Öğretmen 19",
+        "CUM": "Öğretmen 7",
+        "CTS": "Öğretmen 6",
+        "PAZ": "Öğretmen 1"
+      }
+    },
+    {
+      "location": "3. KAT",
+      "locked": false,
+      "days": {
+        "PTS": "Öğretmen 5",
+        "SAL": "Öğretmen 10",
+        "ÇAR": "Öğretmen 15",
+        "PER": "Öğretmen 20",
+        "CUM": "Öğretmen 8",
+        "CTS": "Öğretmen 5",
+        "PAZ": "Öğretmen 7"
+      }
+    }
+  ],
+  "slider": {
+    "source": "youtube",
+    "speed": 6,
+    "animation": "cube",
+    "fit": "fill",
+    "webUrls": [],
+    "iframeUrl": "",
+    "youtubeUrl": "6aB39cVyZ0M",
+    "youtubeMuted": true,
+    "youtubeNoCookie": false
+  },
+  "ayetHadis": {
+    "enabled": true,
+    "displayMode": "both",
+    "changePeriod": "daily",
+    "list": [
+      {
+        "type": "Ayet",
+        "text": "De ki: \"Hiç bilenlerle bilmeyenler bir olur mu?\" Şüphesiz, ancak akıl sahipleri öğüt alır.",
+        "source": "Zümer Suresi, 9"
+      },
+      {
+        "type": "Hadis",
+        "text": "İlim öğrenmek, kadın erkek her Müslümana farzdır.",
+        "source": "İbn Mâce, Mukaddime, 17"
+      },
+      {
+        "type": "Ayet",
+        "text": "Ey iman edenler! Sabır ve namazla yardım dileyin. Şüphesiz Allah sabredenlerle beraberdir.",
+        "source": "Bakara Suresi, 153"
+      },
+      {
+        "type": "Hadis",
+        "text": "Sizin en hayırlınız, ahlakı en güzel olanınızdır.",
+        "source": "Buhârî, Edeb, 38"
+      },
+      {
+        "type": "Ayet",
+        "text": "Şüphesiz insan için kendi çalışmasından başka bir şey yoktur.",
+        "source": "Necm Suresi, 39"
+      },
+      {
+        "type": "Hadis",
+        "text": "İnsanların en hayırlısı, insanlara en faydalı olanıdır.",
+        "source": "Taberânî, el-Mu'cemü'l-Evsat"
+      },
+      {
+        "type": "Ayet",
+        "text": "Rabbin, sadece kendisine kulluk etmenizi ve anne babanıza iyi davranmanızı emretti.",
+        "source": "İsrâ Suresi, 23"
+      },
+      {
+        "type": "Hadis",
+        "text": "Kolaylaştırınız, zorlaştırmayınız; müjdeleyiniz, nefret ettirmeyiniz.",
+        "source": "Buhârî, İlim, 11"
+      },
+      {
+        "type": "Ayet",
+        "text": "Şüphesiz güçlükle beraber bir kolaylık vardır.",
+        "source": "İnşirah Suresi, 5"
+      },
+      {
+        "type": "Hadis",
+        "text": "Doğruluk iyiliğe, iyilik de cennete götürür.",
+        "source": "Buhârî, Edeb, 69"
+      },
+      {
+        "type": "Ayet",
+        "text": "Rabbim! İlmimi artır.",
+        "source": "Tâhâ Suresi, 114"
+      },
+      {
+        "type": "Hadis",
+        "text": "Komşusu açken tok yatan bizden değildir.",
+        "source": "Hâkim, el-Müstedrek"
+      },
+      {
+        "type": "Ayet",
+        "text": "İyilik ve takva hususunda yardımlaşın, günah ve haksızlık yolunda yardımlaşmayın.",
+        "source": "Mâide Suresi, 2"
+      },
+      {
+        "type": "Hadis",
+        "text": "Güzel söz sadakadır.",
+        "source": "Buhârî, Edeb, 34"
+      },
+      {
+        "type": "Ayet",
+        "text": "Allah, adaleti, iyilik yapmayı ve yakınlara yardım etmeyi emreder.",
+        "source": "Nahl Suresi, 90"
+      },
+      {
+        "type": "Hadis",
+        "text": "Kim ilim tahsil etmek için bir yola girerse, Allah ona cennete giden yolu kolaylaştırır.",
+        "source": "Müslim, Zikir, 39"
+      }
+    ]
+  },
+  "prayerTimes": {
+    "position": "right",
+    "url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/9528/isparta-icin-namaz-vakti",
+    "districtId": "9528",
+    "city": "ISPARTA",
+    "showHijri": true,
+    "showCountdown": true,
+    "fontSize": 2,
+    "customTable": {}
+  },
+  "specialDays": {
+    "showUpcoming": true,
+    "upcomingDaysWindow": 14,
+    "list": [
+      {
+        "date": "01.01",
+        "title": "Yılbaşı",
+        "desc": "Yeni yılın sağlık, huzur ve başarı getirmesini dileriz."
+      },
+      {
+        "date": "07.01-13.01",
+        "title": "Enerji Tasarrufu Haftası",
+        "desc": "Enerjimizi koruyalım, geleceğimize sahip çıkalım."
+      },
+      {
+        "date": "26.01",
+        "title": "Dünya Gümrük Günü",
+        "desc": "Uluslararası ticaret ve gümrük bilinci günü."
+      },
+      {
+        "date": "28.02",
+        "title": "Sivil Savunma Günü",
+        "desc": "Doğal afetlere ve acil durumlara karşı bilinçli olalım."
+      },
+      {
+        "date": "01.03-07.03",
+        "title": "Yeşilay Haftası & Deprem Haftası",
+        "desc": "Bağımlılıktan uzak sağlıklı yaşam ve afetlere hazırlık haftası."
+      },
+      {
+        "date": "08.03",
+        "title": "Dünya Kadınlar Günü",
+        "desc": "Tüm kadınların 8 Mart Dünya Kadınlar Günü kutlu olsun."
+      },
+      {
+        "date": "12.03",
+        "title": "İstiklâl Marşı'nın Kabulü ve Mehmet Akif Ersoy'u Anma Günü",
+        "desc": "Allah bu millete bir daha İstiklâl Marşı yazdırmasın."
+      },
+      {
+        "date": "14.03",
+        "title": "Tıp Bayramı & Pi Günü",
+        "desc": "Sağlık çalışanlarımızın Tıp Bayramı kutlu olsun."
+      },
+      {
+        "date": "18.03",
+        "title": "Şehitleri Anma Günü ve Çanakkale Deniz Zaferi",
+        "desc": "Çanakkale Geçilmez! Aziz şehitlerimizi rahmet ve minnetle anıyoruz."
+      },
+      {
+        "date": "21.03-26.03",
+        "title": "Orman Haftası & Nevruz Bayramı",
+        "desc": "Bir fidan dik, geleceğe nefes ol."
+      },
+      {
+        "date": "27.03-02.04",
+        "title": "Kütüphaneler Haftası",
+        "desc": "Kitap en iyi dosttur; okuyalım, gelişelim."
+      },
+      {
+        "date": "07.04-13.04",
+        "title": "Sağlık Haftası",
+        "desc": "Sağlıklı beslenme ve düzenli hareket ile güçlü yarınlar."
+      },
+      {
+        "date": "14.04-20.04",
+        "title": "Kutlu Doğum / Şehitler Haftası",
+        "desc": "Vatan uğruna can veren tüm şehitlerimizi rahmetle anıyoruz."
+      },
+      {
+        "date": "15.04-22.04",
+        "title": "Turizm Haftası",
+        "desc": "Ülkemizin tarihi ve doğal güzelliklerini tanıyalım."
+      },
+      {
+        "date": "23.04",
+        "title": "23 Nisan Ulusal Egemenlik ve Çocuk Bayramı",
+        "desc": "Egemenlik kayıtsız şartsız milletindir."
+      },
+      {
+        "date": "01.05-07.05",
+        "title": "Trafik ve İlk Yardım Haftası",
+        "desc": "Trafik kurallarına uyalım, hayata bağlanalım."
+      },
+      {
+        "date": "10.05-16.05",
+        "title": "Engelliler Haftası",
+        "desc": "Sevgi varsa engel yoktur."
+      },
+      {
+        "date": "19.05",
+        "title": "19 Mayıs Atatürk'ü Anma, Gençlik ve Spor Bayramı",
+        "desc": "Bütün ümidim gençliktedir."
+      },
+      {
+        "date": "29.05",
+        "title": "İstanbul'un Fethi",
+        "desc": "1453 — Fatih Sultan Mehmet Han ve kutlu askerlerini rahmetle anıyoruz."
+      },
+      {
+        "date": "05.06",
+        "title": "Dünya Çevre Günü",
+        "desc": "Temiz çevre, sağlıklı gelecek."
+      },
+      {
+        "date": "15.07",
+        "title": "15 Temmuz Demokrasi ve Millî Birlik Günü",
+        "desc": "Demokrasi şehitlerimizi rahmet ve minnetle anıyoruz."
+      },
+      {
+        "date": "30.08",
+        "title": "30 Ağustos Zafer Bayramı",
+        "desc": "Büyük Taarruz ve Başkomutanlık Meydan Muharebesi Zaferi kutlu olsun."
+      },
+      {
+        "date": "15.09-21.09",
+        "title": "İlköğretim Haftası",
+        "desc": "Yeni eğitim-öğretim yılında tüm öğrenci ve öğretmenlerimize başarılar."
+      },
+      {
+        "date": "19.09",
+        "title": "Gaziler Günü",
+        "desc": "Kahraman gazilerimize minnet ve şükranla."
+      },
+      {
+        "date": "26.09",
+        "title": "Türk Dil Bayramı",
+        "desc": "Türkçemizi doğru, güzel ve özenli kullanalım."
+      },
+      {
+        "date": "04.10",
+        "title": "Hayvanları Koruma Günü",
+        "desc": "Tüm canlılara merhametle yaklaşalım."
+      },
+      {
+        "date": "29.10",
+        "title": "29 Ekim Cumhuriyet Bayramı",
+        "desc": "Yaşasın Cumhuriyet! Cumhuriyet Bayramımız kutlu olsun."
+      },
+      {
+        "date": "29.10-04.11",
+        "title": "Kızılay Haftası",
+        "desc": "İyilik bulaşıcıdır; Kızılay ile yardımlaşma bilinci."
+      },
+      {
+        "date": "10.11",
+        "title": "10 Kasım Atatürk'ü Anma Günü",
+        "desc": "Gazi Mustafa Kemal Atatürk'ü saygı, rahmet ve özlemle anıyoruz."
+      },
+      {
+        "date": "10.11-16.11",
+        "title": "Atatürk Haftası",
+        "desc": "Cumhuriyetimizin kurucusunu fikirleri ve eserleriyle anıyoruz."
+      },
+      {
+        "date": "24.11",
+        "title": "24 Kasım Öğretmenler Günü",
+        "desc": "Geleceğimizi aydınlatan tüm öğretmenlerimizin günü kutlu olsun."
+      },
+      {
+        "date": "01.12-07.12",
+        "title": "Acil Sağlık Hizmetleri (112) Haftası",
+        "desc": "112 Acil hattını gereksiz meşgul etmeyelim, yaşama yol verelim."
+      },
+      {
+        "date": "03.12",
+        "title": "Dünya Engelliler Günü",
+        "desc": "Farkındalık ve empatiyle engelsiz bir okul ve toplum."
+      },
+      {
+        "date": "04.12",
+        "title": "Dünya Madenciler Günü",
+        "desc": "Alın teriyle çalışan tüm madencilerimizi saygıyla selamlıyoruz."
+      },
+      {
+        "date": "05.12",
+        "title": "Dünya Kadın Hakları Günü & Mühendisler Günü",
+        "desc": "Türk kadınına seçme ve seçilme hakkının verilmesinin yıl dönümü ve Dünya Gönüllüler Günü."
+      },
+      {
+        "date": "10.12",
+        "title": "Dünya İnsan Hakları Günü",
+        "desc": "İnsan Hakları ve Demokrasi Haftası."
+      },
+      {
+        "date": "12.12-18.12",
+        "title": "Tutum, Yatırım ve Türk Malları Haftası",
+        "desc": "Yerli üretim, bilinçli tüketim ve tasarruf haftası."
+      },
+      {
+        "date": "21.12",
+        "title": "Kış Gündönümü (En Uzun Gece)",
+        "desc": "Kuzey yarım kürede kış mevsiminin başlangıcı."
+      },
+      {
+        "date": "27.12",
+        "title": "Mehmet Akif Ersoy'u Anma Günü",
+        "desc": "İstiklâl şairimiz Mehmet Akif Ersoy'u rahmetle anıyoruz."
+      }
+    ]
+  },
+  "todayHistory": {
+    "useLiveWiki": true,
+    "list": [
+      {
+        "date": "05.12",
+        "year": "1934",
+        "text": "Türkiye'de kadınlara milletvekili seçme ve seçilme hakkı tanındı."
+      },
+      {
+        "date": "05.12",
+        "year": "1927",
+        "text": "Cumhuriyet döneminin ilk kağıt paraları (banknotları) tedavüle çıkarıldı."
+      },
+      {
+        "date": "05.12",
+        "year": "1920",
+        "text": "TBMM'de \"Anadolu ve Rumeli Müdafaa-i Hukuk Grubu\" kuruldu."
+      },
+      {
+        "date": "05.12",
+        "year": "1985",
+        "text": "Birleşmiş Milletler tarafından 5 Aralık \"Dünya Gönüllüler Günü\" ilan edildi."
+      },
+      {
+        "date": "06.12",
+        "year": "1922",
+        "text": "Mustafa Kemal Paşa, Halk Fırkası'nı kuracağını açıkladı."
+      },
+      {
+        "date": "06.12",
+        "year": "1938",
+        "text": "Fransa ve Almanya arasında dostluk antlaşması imzalandı."
+      },
+      {
+        "date": "07.12",
+        "year": "1923",
+        "text": "Resmî Gazete'nin öncüsü Ceride-i Resmiye düzenli yayınına devam etti."
+      },
+      {
+        "date": "08.12",
+        "year": "1987",
+        "text": "ABD ve SSCB arasında Orta Menzilli Nükleer Kuvvetler Antlaşması imzalandı."
+      },
+      {
+        "date": "10.12",
+        "year": "1948",
+        "text": "Birleşmiş Milletler İnsan Hakları Evrensel Beyannamesi kabul edildi."
+      },
+      {
+        "date": "12.12",
+        "year": "1929",
+        "text": "Başbakan İsmet İnönü, yerli malı kullanımını teşvik eden konuşmasını yaptı."
+      },
+      {
+        "date": "18.03",
+        "year": "1915",
+        "text": "Çanakkale Deniz Zaferi kazanıldı."
+      },
+      {
+        "date": "23.04",
+        "year": "1920",
+        "text": "Türkiye Büyük Millet Meclisi Ankara'da açıldı."
+      },
+      {
+        "date": "19.05",
+        "year": "1919",
+        "text": "Gazi Mustafa Kemal Atatürk Samsun'a çıkarak Millî Mücadele'yi başlattı."
+      },
+      {
+        "date": "29.05",
+        "year": "1453",
+        "text": "Fatih Sultan Mehmet komutasındaki Osmanlı ordusu İstanbul'u fethetti."
+      },
+      {
+        "date": "30.08",
+        "year": "1922",
+        "text": "Başkomutanlık Meydan Muharebesi zaferle sonuçlandı."
+      },
+      {
+        "date": "29.10",
+        "year": "1923",
+        "text": "Türkiye Büyük Millet Meclisi'nde Cumhuriyet ilan edildi."
+      },
+      {
+        "date": "10.11",
+        "year": "1938",
+        "text": "Türkiye Cumhuriyeti'nin kurucusu Gazi Mustafa Kemal Atatürk ebediyete intikal etti."
+      },
+      {
+        "date": "24.11",
+        "year": "1928",
+        "text": "Millet Mektepleri açıldı ve Mustafa Kemal Atatürk'e Başöğretmen unvanı verildi."
+      }
+    ]
+  },
+  "birthdays": {
+    "position": "duty",
+    "list": []
+  },
+  "examTimer": {
+    "position": "ayethadis",
+    "name": "YKS",
+    "dateTime": "2027-06-19T10:00"
+  },
+  "customModule": {
+    "title": "Özel Modül",
+    "html": "<p>Bu modülü ayarlardan özelleştirebilirsiniz.</p><p style=\"margin-top:8px;\"><strong>Duyuru:</strong> <em>Tüm öğrencilerimize sınavlarında başarılar dileriz.</em></p>"
+  },
+  "activeTemplateId": "sablon-2",
+  "layout": {
+    "left": {
+      "visible": true,
+      "width": 24,
+      "rotating": false,
+      "pages": [
+        {
+          "slots": [
+            "duty",
+            "ayethadis",
+            "exam"
+          ]
+        }
+      ]
+    },
+    "center": {
+      "visible": true,
+      "rotating": true,
+      "orientation": "vertical",
+      "pages": [
+        {
+          "slots": [
+            "slider",
+            "none",
+            "none"
+          ]
+        },
+        {
+          "slots": [
+            "schedule",
+            "none",
+            "none"
+          ]
+        }
+      ]
+    },
+    "right": {
+      "visible": true,
+      "width": 24,
+      "rotating": false,
+      "pages": [
+        {
+          "slots": [
+            "weather",
+            "prayer",
+            "news"
+          ]
+        }
+      ]
+    },
+    "footer": {
+      "visible": true,
+      "height": 10
+    }
+  },
+  "templates": [
+    {
+      "id": "sablon-1",
+      "name": "Şablon 1 (Klasik LCD Pano)",
+      "builtIn": true,
+      "layout": {
+        "left": {
+          "visible": true,
+          "width": 21,
+          "rotating": true,
+          "pages": [
+            {
+              "slots": [
+                "duty",
+                "birthdays",
+                "none"
+              ]
+            },
+            {
+              "slots": [
+                "custom",
+                "exam",
+                "none"
+              ]
+            },
+            {
+              "slots": [
+                "ayethadis",
+                "none",
+                "none"
+              ]
+            }
+          ]
+        },
+        "center": {
+          "visible": true,
+          "rotating": false,
+          "orientation": "vertical",
+          "pages": [
+            {
+              "slots": [
+                "slider",
+                "none",
+                "none"
+              ]
+            }
+          ]
+        },
+        "right": {
+          "visible": true,
+          "width": 21,
+          "rotating": true,
+          "pages": [
+            {
+              "slots": [
+                "weatherNews",
+                "none",
+                "none"
+              ]
+            },
+            {
+              "slots": [
+                "schedule",
+                "none",
+                "none"
+              ]
+            },
+            {
+              "slots": [
+                "prayer",
+                "none",
+                "none"
+              ]
+            }
+          ]
+        },
+        "footer": {
+          "visible": true,
+          "height": 10.5
+        }
+      }
+    },
+    {
+      "id": "sablon-2",
+      "name": "Şablon 2 (3'lü Sabit + Dönerli Orta)",
+      "builtIn": true,
+      "layout": {
+        "left": {
+          "visible": true,
+          "width": 24,
+          "rotating": false,
+          "pages": [
+            {
+              "slots": [
+                "duty",
+                "ayethadis",
+                "exam"
+              ]
+            }
+          ]
+        },
+        "center": {
+          "visible": true,
+          "rotating": true,
+          "orientation": "vertical",
+          "pages": [
+            {
+              "slots": [
+                "slider",
+                "none",
+                "none"
+              ]
+            },
+            {
+              "slots": [
+                "schedule",
+                "none",
+                "none"
+              ]
+            }
+          ]
+        },
+        "right": {
+          "visible": true,
+          "width": 24,
+          "rotating": false,
+          "pages": [
+            {
+              "slots": [
+                "weather",
+                "prayer",
+                "news"
+              ]
+            }
+          ]
+        },
+        "footer": {
+          "visible": true,
+          "height": 10
+        }
+      }
+    }
+  ],
+  "cloud": {
+    "adminPin": "",
+    "rtdbUrl": "",
+    "ghOwner": "bilisimdersi-star",
+    "ghRepo": "okul-panosu",
+    "ghBranch": "main",
+    "ghFile": "pano-config.json"
+  },
+  "sim": {
+    "enabled": false,
+    "day": 1,
+    "time": "10:25"
+  },
+  "_updatedAt": 1797439222796
+}
