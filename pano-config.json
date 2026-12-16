@@ -1509,7 +1509,7 @@
     "title": "Özel Modül",
     "html": "<p>Bu modülü ayarlardan özelleştirebilirsiniz.</p><p style=\"margin-top:8px;\"><strong>Duyuru:</strong> <em>Tüm öğrencilerimize sınavlarında başarılar dileriz.</em></p>"
   },
-  "activeTemplateId": "sablon-2",
+  "activeTemplateId": "custom",
   "layout": {
     "left": {
       "visible": true,
@@ -1533,14 +1533,7 @@
         {
           "slots": [
             "slider",
-            "none",
-            "none"
-          ]
-        },
-        {
-          "slots": [
-            "schedule",
-            "none",
+            "todayHistory",
             "none"
           ]
         }
@@ -1721,5 +1714,5 @@
     "day": 1,
     "time": "10:25"
   },
-  "_updatedAt": 1797439222796
+  "_updatedAt": 1797440117228
 }
