@@ -1,6 +1,8 @@
 {
   "general": {
     "schoolName": "ISPARTA ANADOLU İMAM HATİP LİSESİ",
+    "headerTitleSize": 115,
+    "settingsMenuDir": "vertical",
     "logoMode": "emblem",
     "logoUrl": "",
     "theme": "kurumsal-lacivert",
@@ -19,6 +21,7 @@
     "autoFullscreenDelay": 5,
     "marqueeSpeed": 5,
     "marqueeSize": 4,
+    "marqueeColorMode": "theme",
     "marqueeColor": "#d8000c",
     "rotationSeconds": 10,
     "leftDuty": true,
@@ -41,9 +44,44 @@
   },
   "lessonTimes": {
     "mode": "normal",
-    "sameEveryDay": true,
+    "sameEveryDay": false,
+    "dayMode": "friday",
     "morning": {
       "ALL": [
+        {
+          "start": "08:30",
+          "end": "09:10"
+        },
+        {
+          "start": "09:25",
+          "end": "10:05"
+        },
+        {
+          "start": "10:15",
+          "end": "10:55"
+        },
+        {
+          "start": "11:05",
+          "end": "11:45"
+        },
+        {
+          "start": "11:55",
+          "end": "12:35"
+        },
+        {
+          "start": "13:30",
+          "end": "14:10"
+        },
+        {
+          "start": "14:20",
+          "end": "15:00"
+        },
+        {
+          "start": "15:10",
+          "end": "15:50"
+        }
+      ],
+      "CUM": [
         {
           "start": "08:30",
           "end": "09:10"
@@ -65,8 +103,8 @@
           "end": "12:30"
         },
         {
-          "start": "13:30",
-          "end": "14:10"
+          "start": "14:00",
+          "end": "14:40"
         },
         {
           "start": "14:50",
@@ -104,6 +142,32 @@
           "start": "17:10",
           "end": "17:50"
         }
+      ],
+      "CUM": [
+        {
+          "start": "14:00",
+          "end": "14:40"
+        },
+        {
+          "start": "14:50",
+          "end": "15:30"
+        },
+        {
+          "start": "15:40",
+          "end": "16:20"
+        },
+        {
+          "start": "16:30",
+          "end": "17:10"
+        },
+        {
+          "start": "17:20",
+          "end": "18:00"
+        },
+        {
+          "start": "18:10",
+          "end": "18:50"
+        }
       ]
     }
   },
@@ -129,974 +193,985 @@
   "schedule": {
     "9-A": {
       "PTS": [
-        "BMG",
-        "BMG",
-        "YDİL5",
-        "YDİL5",
-        "KİM",
-        "KİM",
-        "TDEB",
-        "TDEB"
+        "BMG/Y.BELKIS",
+        "BMG/Y.BELKIS",
+        "YDİL5/Z.ÖZKAN",
+        "YDİL5/Z.ÖZKAN",
+        "KİM/F.ÇIKRIK",
+        "KİM/F.ÇIKRIK",
+        "TDEB/T.OKTAR",
+        "TDEB/T.OKTAR"
       ],
       "SAL": [
-        "TDEB",
-        "SAĞB",
-        "ARP4",
-        "ARP4",
-        "KUR5",
-        "KUR5",
-        "MAT",
-        "MAT"
+        "TDEB/T.OKTAR",
+        "SAĞB/Y.BELKIS",
+        "ARP4/H.ÖZTÜRK",
+        "ARP4/H.ÖZTÜRK",
+        "KUR5/N.GÜÇER+A.BULUT",
+        "KUR5/N.GÜÇER+A.BULUT",
+        "MAT/M.İYİOL",
+        "MAT/M.İYİOL"
       ],
       "ÇAR": [
-        "FİZ",
-        "FİZ",
-        "ARP4",
-        "ARP4",
-        "MAT",
-        "MAT",
-        "BİY",
-        "BİY"
+        "FİZ/F.ÇİFTÇİ",
+        "FİZ/F.ÇİFTÇİ",
+        "ARP4/H.ÖZTÜRK",
+        "ARP4/H.ÖZTÜRK",
+        "MAT/M.İYİOL",
+        "MAT/M.İYİOL",
+        "BİY/H.AYDOĞD",
+        "BİY/H.AYDOĞD"
       ],
       "PER": [
-        "TDEB",
-        "TDEB",
-        "YDİL5",
-        "KUR5",
-        "MAT",
-        "MAT",
-        "TAR",
-        "TAR"
+        "TDEB/T.OKTAR",
+        "TDEB/T.OKTAR",
+        "YDİL5/Z.ÖZKAN",
+        "KUR5/N.GÜÇER+A.BULUT",
+        "MAT/M.İYİOL",
+        "MAT/M.İYİOL",
+        "TAR/A.GÖNÜLS",
+        "TAR/A.GÖNÜLS"
       ],
       "CUM": [
-        "YDİL5",
-        "YDİL5",
-        "COĞ",
-        "COĞ",
-        "TDB",
-        "REH",
-        "KUR5",
-        "KUR5"
-      ],
-      "CTS": [],
-      "PAZ": []
+        "YDİL5/Z.ÖZKAN",
+        "YDİL5/Z.ÖZKAN",
+        "COĞ/M.KÜÇÜKM",
+        "COĞ/M.KÜÇÜKM",
+        "TDB/N.GÜÇER",
+        "REH/A.BULUT",
+        "KUR5/N.GÜÇER+A.BULUT",
+        "KUR5/N.GÜÇER+A.BULUT"
+      ]
     },
     "9-B": {
       "PTS": [
-        "FİZ",
-        "FİZ",
-        "KUR5",
-        "KUR5",
-        "TDEB",
-        "TDEB",
-        "MAT",
-        "MAT"
+        "FİZ/F.ÇİFTÇİ",
+        "FİZ/F.ÇİFTÇİ",
+        "KUR5/M.KURT",
+        "KUR5/M.KURT",
+        "TDEB/F.ÇINAR",
+        "TDEB/F.ÇINAR",
+        "MAT/Ö.ÇADIRC",
+        "MAT/Ö.ÇADIRC"
       ],
       "SAL": [
-        "BİY",
-        "BİY",
-        "SAĞB",
-        "BMG",
-        "BMG",
-        "YDİL5",
-        "TDEB",
-        "TDEB"
+        "BİY/H.AYDOĞD",
+        "BİY/H.AYDOĞD",
+        "SAĞB/Y.BELKIS",
+        "BMG/N.ERTEKİ",
+        "BMG/N.ERTEKİ",
+        "YDİL5/K.CANKUR",
+        "TDEB/F.ÇINAR",
+        "TDEB/F.ÇINAR"
       ],
       "ÇAR": [
-        "MAT",
-        "MAT",
-        "KUR5",
-        "KUR5",
-        "ARP4",
-        "ARP4",
-        "YDİL5",
-        "YDİL5"
+        "MAT/Ö.ÇADIRC",
+        "MAT/Ö.ÇADIRC",
+        "KUR5/M.KURT",
+        "KUR5/M.KURT",
+        "ARP4/G.ÇİÇEK",
+        "ARP4/G.ÇİÇEK",
+        "YDİL5/K.CANKUR",
+        "YDİL5/K.CANKUR"
       ],
       "PER": [
-        "TAR",
-        "TAR",
-        "TDB",
-        "YDİL5",
-        "YDİL5",
-        "TDEB",
-        "MAT",
-        "MAT"
+        "TAR/A.GÖNÜLS",
+        "TAR/A.GÖNÜLS",
+        "TDB/A.KAYACA",
+        "YDİL5/K.CANKUR",
+        "YDİL5/K.CANKUR",
+        "TDEB/F.ÇINAR",
+        "MAT/Ö.ÇADIRC",
+        "MAT/Ö.ÇADIRC"
       ],
       "CUM": [
-        "COĞ",
-        "COĞ",
-        "ARP4",
-        "ARP4",
-        "KUR5",
-        "REH",
-        "KİM",
-        "KİM"
+        "COĞ/M.KÜÇÜKM",
+        "COĞ/M.KÜÇÜKM",
+        "ARP4/G.ÇİÇEK",
+        "ARP4/G.ÇİÇEK",
+        "KUR5/M.KURT",
+        "REH/M.KURT",
+        "KİM/F.ÇIKRIK",
+        "KİM/F.ÇIKRIK"
       ]
     },
     "9-C": {
       "PTS": [
-        "ARP4",
-        "ARP4",
-        "KUR5",
-        "KUR5",
-        "TDEB",
-        "TDEB",
-        "YDİL5",
-        "YDİL5"
+        "ARP4/G.ÇİÇEK",
+        "ARP4/G.ÇİÇEK",
+        "KUR5/A.KAYACA",
+        "KUR5/A.KAYACA",
+        "TDEB/A.ATEŞ",
+        "TDEB/A.ATEŞ",
+        "YDİL5/Z.ÖZKAN",
+        "YDİL5/Z.ÖZKAN"
       ],
       "SAL": [
-        "BMG",
-        "BMG",
-        "TAR",
-        "TAR",
-        "MAT",
-        "MAT",
-        "BİY",
-        "BİY"
+        "BMG/N.ERTEKİ",
+        "BMG/N.ERTEKİ",
+        "TAR/A.GÖNÜLS",
+        "TAR/A.GÖNÜLS",
+        "MAT/H.METİN",
+        "MAT/H.METİN",
+        "BİY/H.AYDOĞD",
+        "BİY/H.AYDOĞD"
       ],
       "ÇAR": [
-        "ARP4",
-        "ARP4",
-        "MAT",
-        "MAT",
-        "KİM",
-        "TDB",
-        "SAĞB",
-        "TDEB"
+        "ARP4/G.ÇİÇEK",
+        "ARP4/G.ÇİÇEK",
+        "MAT/H.METİN",
+        "MAT/H.METİN",
+        "KİM/F.ÇIKRIK",
+        "TDB/M.KURT",
+        "SAĞB/Y.BELKIS",
+        "TDEB/A.ATEŞ"
       ],
       "PER": [
-        "KUR5",
-        "KUR5",
-        "COĞ",
-        "COĞ",
-        "YDİL5",
-        "YDİL5",
-        "FİZ",
-        "FİZ"
+        "KUR5/A.KAYACA",
+        "KUR5/A.KAYACA",
+        "COĞ/M.KÜÇÜKM",
+        "COĞ/M.KÜÇÜKM",
+        "YDİL5/Z.ÖZKAN",
+        "YDİL5/Z.ÖZKAN",
+        "FİZ/F.ÇİFTÇİ",
+        "FİZ/F.ÇİFTÇİ"
       ],
       "CUM": [
-        "MAT",
-        "MAT",
-        "TDEB",
-        "TDEB",
-        "KİM",
-        "KUR5",
-        "REH",
-        "YDİL5"
+        "MAT/H.METİN",
+        "MAT/H.METİN",
+        "TDEB/A.ATEŞ",
+        "TDEB/A.ATEŞ",
+        "KİM/F.ÇIKRIK",
+        "KUR5/A.KAYACA",
+        "REH/A.ATEŞ",
+        "YDİL5/Z.ÖZKAN"
       ]
     },
     "9-D": {
       "PTS": [
-        "TDEB",
-        "TDEB",
-        "TDB",
-        "SAĞB",
-        "KUR5",
-        "YDİL5",
-        "ARP4",
-        "ARP4"
+        "TDEB/T.OKTAR",
+        "TDEB/T.OKTAR",
+        "TDB/R.YURT",
+        "SAĞB/Y.BELKIS",
+        "KUR5/H.ÖZTÜRK",
+        "YDİL5/Z.ÖZKAN",
+        "ARP4/R.YURT",
+        "ARP4/R.YURT"
       ],
       "SAL": [
-        "KİM",
-        "KİM",
-        "TDEB",
-        "TDEB",
-        "MAT",
-        "MAT",
-        "FİZ",
-        "FİZ"
+        "KİM/F.ÇIKRIK",
+        "KİM/F.ÇIKRIK",
+        "TDEB/T.OKTAR",
+        "TDEB/T.OKTAR",
+        "MAT/Ö.ÇADIRC",
+        "MAT/Ö.ÇADIRC",
+        "FİZ/F.ÇİFTÇİ",
+        "FİZ/F.ÇİFTÇİ"
       ],
       "ÇAR": [
-        "KUR5",
-        "KUR5",
-        "MAT",
-        "MAT",
-        "COĞ",
-        "COĞ",
-        "REH",
-        "TDEB"
+        "KUR5/H.ÖZTÜRK",
+        "KUR5/H.ÖZTÜRK",
+        "MAT/Ö.ÇADIRC",
+        "MAT/Ö.ÇADIRC",
+        "COĞ/M.KÜÇÜKM",
+        "COĞ/M.KÜÇÜKM",
+        "REH/M.KÜÇÜKM",
+        "TDEB/T.OKTAR"
       ],
       "PER": [
-        "YDİL5",
-        "YDİL5",
-        "BİY",
-        "BİY",
-        "MAT",
-        "MAT",
-        "ARP4",
-        "ARP4"
+        "YDİL5/Z.ÖZKAN",
+        "YDİL5/Z.ÖZKAN",
+        "BİY/H.AYDOĞD",
+        "BİY/H.AYDOĞD",
+        "MAT/Ö.ÇADIRC",
+        "MAT/Ö.ÇADIRC",
+        "ARP4/R.YURT",
+        "ARP4/R.YURT"
       ],
       "CUM": [
-        "TAR",
-        "TAR",
-        "KUR5",
-        "KUR5",
-        "YDİL5",
-        "YDİL5",
-        "BMG",
-        "BMG"
-      ],
-      "CTS": [],
-      "PAZ": []
+        "TAR/A.GÖNÜLS",
+        "TAR/A.GÖNÜLS",
+        "KUR5/H.ÖZTÜRK",
+        "KUR5/H.ÖZTÜRK",
+        "YDİL5/Z.ÖZKAN",
+        "YDİL5/Z.ÖZKAN",
+        "BMG/Y.BELKIS",
+        "BMG/Y.BELKIS"
+      ]
     },
     "9-E": {
       "PTS": [
-        "YDİL5",
-        "TDB",
-        "TDEB",
-        "TDEB",
-        "MAT",
-        "MAT",
-        "KİM",
-        "KİM"
+        "YDİL5/K.CANKUR",
+        "TDB/M.KURT",
+        "TDEB/A.ATEŞ",
+        "TDEB/A.ATEŞ",
+        "MAT/Ö.ÇADIRC",
+        "MAT/Ö.ÇADIRC",
+        "KİM/F.ÇIKRIK",
+        "KİM/F.ÇIKRIK"
       ],
       "SAL": [
-        "MAT",
-        "MAT",
-        "KUR5",
-        "SAĞB",
-        "FİZ",
-        "FİZ",
-        "YDİL5",
-        "YDİL5"
+        "MAT/Ö.ÇADIRC",
+        "MAT/Ö.ÇADIRC",
+        "KUR5/M.KURT",
+        "SAĞB/Y.BELKIS",
+        "FİZ/F.ÇİFTÇİ",
+        "FİZ/F.ÇİFTÇİ",
+        "YDİL5/K.CANKUR",
+        "YDİL5/K.CANKUR"
       ],
       "ÇAR": [
-        "KUR5",
-        "KUR5",
-        "BİY",
-        "BİY",
-        "BMG",
-        "BMG",
-        "MAT",
-        "MAT"
+        "KUR5/M.KURT",
+        "KUR5/M.KURT",
+        "BİY/H.AYDOĞD",
+        "BİY/H.AYDOĞD",
+        "BMG/K.KÖRBE",
+        "BMG/K.KÖRBE",
+        "MAT/Ö.ÇADIRC",
+        "MAT/Ö.ÇADIRC"
       ],
       "PER": [
-        "ARP4",
-        "ARP4",
-        "TDEB",
-        "TDEB",
-        "TAR",
-        "TAR",
-        "YDİL5",
-        "YDİL5"
+        "ARP4/G.ÇİÇEK",
+        "ARP4/G.ÇİÇEK",
+        "TDEB/A.ATEŞ",
+        "TDEB/A.ATEŞ",
+        "TAR/A.GÖNÜLS",
+        "TAR/A.GÖNÜLS",
+        "YDİL5/K.CANKUR",
+        "YDİL5/K.CANKUR"
       ],
       "CUM": [
-        "ARP4",
-        "ARP4",
-        "KUR5",
-        "KUR5",
-        "COĞ",
-        "COĞ",
-        "REH",
-        "TDEB"
+        "ARP4/G.ÇİÇEK",
+        "ARP4/G.ÇİÇEK",
+        "KUR5/M.KURT",
+        "KUR5/M.KURT",
+        "COĞ/M.KÜÇÜKM",
+        "COĞ/M.KÜÇÜKM",
+        "REH/G.ÇİÇEK",
+        "TDEB/A.ATEŞ"
       ]
     },
     "10-A": {
       "PTS": [
-        "MAT",
-        "MAT",
-        "FEL",
-        "FEL",
-        "TAR",
-        "TAR",
-        "YDİL2",
-        "YDİL2"
+        "MAT/B.GÜLER",
+        "MAT/B.GÜLER",
+        "FEL/A.KOÇAK",
+        "FEL/A.KOÇAK",
+        "TAR/A.GÖNÜLS",
+        "TAR/A.GÖNÜLS",
+        "YDİL2/K.CANKUR",
+        "YDİL2/K.CANKUR"
       ],
       "SAL": [
-        "HAD",
-        "HAD",
-        "COĞ",
-        "COĞ",
-        "ARP2",
-        "ARP2",
-        "SİY",
-        "SİY"
+        "HAD/H.ÖZTÜRK",
+        "HAD/H.ÖZTÜRK",
+        "COĞ/M.KÜÇÜKM",
+        "COĞ/M.KÜÇÜKM",
+        "ARP2/G.ÇİÇEK",
+        "ARP2/G.ÇİÇEK",
+        "SİY/M.AVŞAR",
+        "SİY/M.AVŞAR"
       ],
       "ÇAR": [
-        "KİM",
-        "KİM",
-        "S.BİLG",
-        "S.BİLG",
-        "TDEB",
-        "BMG1",
-        "MAT",
-        "MAT"
+        "KİM/F.ÇIKRIK",
+        "KİM/F.ÇIKRIK",
+        "S.BİLG/M.YILMAZ",
+        "S.BİLG/M.YILMAZ",
+        "TDEB/A.ATEŞ",
+        "BMG1/Y.BELKIS",
+        "MAT/B.GÜLER",
+        "MAT/B.GÜLER"
       ],
       "PER": [
-        "FİZ",
-        "FİZ",
-        "KUR4",
-        "KUR4",
-        "TDEB",
-        "TDEB",
-        "BİY",
-        "FIK"
+        "FİZ/F.ÇİFTÇİ",
+        "FİZ/F.ÇİFTÇİ",
+        "KUR4/H.ÖZTÜRK",
+        "KUR4/H.ÖZTÜRK",
+        "TDEB/A.ATEŞ",
+        "TDEB/A.ATEŞ",
+        "BİY/H.AYDOĞD",
+        "FIK/N.GÜÇER"
       ],
       "CUM": [
-        "KUR4",
-        "KUR4",
-        "BİY",
-        "FIK",
-        "TDEB",
-        "TDEB",
-        "MAT",
-        "MAT"
+        "KUR4/H.ÖZTÜRK",
+        "KUR4/H.ÖZTÜRK",
+        "BİY/H.AYDOĞD",
+        "FIK/N.GÜÇER",
+        "TDEB/A.ATEŞ",
+        "TDEB/A.ATEŞ",
+        "MAT/B.GÜLER",
+        "MAT/B.GÜLER"
       ]
     },
     "10-B": {
       "PTS": [
-        "TAR",
-        "TAR",
-        "YDİL2",
-        "YDİL2",
-        "TDEB",
-        "TDEB",
-        "MAT",
-        "MAT"
+        "TAR/A.GÖNÜLS",
+        "TAR/A.GÖNÜLS",
+        "YDİL2/K.CANKUR",
+        "YDİL2/K.CANKUR",
+        "TDEB/T.OKTAR",
+        "TDEB/T.OKTAR",
+        "MAT/B.GÜLER",
+        "MAT/B.GÜLER"
       ],
       "SAL": [
-        "MAT",
-        "MAT",
-        "FİZ",
-        "FİZ",
-        "HAD",
-        "FIK",
-        "TDEB",
-        "TDEB"
+        "MAT/B.GÜLER",
+        "MAT/B.GÜLER",
+        "FİZ/F.ÇİFTÇİ",
+        "FİZ/F.ÇİFTÇİ",
+        "HAD/H.ÖZTÜRK",
+        "FIK/H.TOKER",
+        "TDEB/T.OKTAR",
+        "TDEB/T.OKTAR"
       ],
       "ÇAR": [
-        "BMG1",
-        "TDEB",
-        "MAT",
-        "MAT",
-        "HAD",
-        "SİY",
-        "KUR4",
-        "KUR4"
+        "BMG1/K.KÖRBE",
+        "TDEB/T.OKTAR",
+        "MAT/B.GÜLER",
+        "MAT/B.GÜLER",
+        "HAD/H.ÖZTÜRK",
+        "SİY/M.AVŞAR",
+        "KUR4/A.BULUT",
+        "KUR4/A.BULUT"
       ],
       "PER": [
-        "KUR4",
-        "KUR4",
-        "KİM",
-        "KİM",
-        "COĞ",
-        "COĞ",
-        "FEL",
-        "FEL"
+        "KUR4/A.BULUT",
+        "KUR4/A.BULUT",
+        "KİM/F.ÇIKRIK",
+        "KİM/F.ÇIKRIK",
+        "COĞ/M.KÜÇÜKM",
+        "COĞ/M.KÜÇÜKM",
+        "FEL/A.KOÇAK",
+        "FEL/A.KOÇAK"
       ],
       "CUM": [
-        "BİY",
-        "BİY",
-        "SİY",
-        "FIK",
-        "ARP2",
-        "ARP2",
-        "S.BİLG",
-        "S.BİLG"
+        "BİY/H.AYDOĞD",
+        "BİY/H.AYDOĞD",
+        "SİY/M.AVŞAR",
+        "FIK/H.TOKER",
+        "ARP2/G.ÇİÇEK",
+        "ARP2/G.ÇİÇEK",
+        "S.BİLG/M.YILMAZ",
+        "S.BİLG/M.YILMAZ"
       ]
     },
     "10-C": {
       "PTS": [
-        "FEL",
-        "FEL",
-        "TDEB",
-        "TDEB",
-        "YDİL2",
-        "YDİL2",
-        "SİY",
-        "FIK"
+        "FEL/A.KOÇAK",
+        "FEL/A.KOÇAK",
+        "TDEB/T.OKTAR",
+        "TDEB/T.OKTAR",
+        "YDİL2/K.CANKUR",
+        "YDİL2/K.CANKUR",
+        "SİY/M.AVŞAR",
+        "FIK/N.GÜÇER"
       ],
       "SAL": [
-        "KUR4",
-        "KUR4",
-        "HAD",
-        "HAD",
-        "MAT",
-        "MAT",
-        "TAR",
-        "TAR"
+        "KUR4/A.KAYACA",
+        "KUR4/A.KAYACA",
+        "HAD/A.KAYACA",
+        "HAD/A.KAYACA",
+        "MAT/M.İYİOL",
+        "MAT/M.İYİOL",
+        "TAR/A.GÖNÜLS",
+        "TAR/A.GÖNÜLS"
       ],
       "ÇAR": [
-        "COĞ",
-        "COĞ",
-        "BMG1",
-        "SİY",
-        "TDEB",
-        "TDEB",
-        "FİZ",
-        "FİZ"
+        "COĞ/M.KÜÇÜKM",
+        "COĞ/M.KÜÇÜKM",
+        "BMG1/K.KÖRBE",
+        "SİY/M.AVŞAR",
+        "TDEB/T.OKTAR",
+        "TDEB/T.OKTAR",
+        "FİZ/F.ÇİFTÇİ",
+        "FİZ/F.ÇİFTÇİ"
       ],
       "PER": [
-        "BİY",
-        "BİY",
-        "TDEB",
-        "ARP2",
-        "ARP2",
-        "FIK",
-        "MAT",
-        "MAT"
+        "BİY/H.AYDOĞD",
+        "BİY/H.AYDOĞD",
+        "TDEB/T.OKTAR",
+        "ARP2/G.ÇİÇEK",
+        "ARP2/G.ÇİÇEK",
+        "FIK/N.GÜÇER",
+        "MAT/M.İYİOL",
+        "MAT/M.İYİOL"
       ],
       "CUM": [
-        "KİM",
-        "KİM",
-        "S.BİLG",
-        "S.BİLG",
-        "MAT",
-        "MAT",
-        "KUR4",
-        "KUR4"
+        "KİM/F.ÇIKRIK",
+        "KİM/F.ÇIKRIK",
+        "S.BİLG/M.YILMAZ",
+        "S.BİLG/M.YILMAZ",
+        "MAT/M.İYİOL",
+        "MAT/M.İYİOL",
+        "KUR4/A.KAYACA",
+        "KUR4/A.KAYACA"
       ]
     },
     "10-D": {
       "PTS": [
-        "HAD",
-        "HAD",
-        "KİM",
-        "KİM",
-        "ARP3",
-        "SİY",
-        "TDEB",
-        "TDEB"
+        "HAD/H.ÖZTÜRK",
+        "HAD/H.ÖZTÜRK",
+        "KİM/F.ÇIKRIK",
+        "KİM/F.ÇIKRIK",
+        "ARP3/G.ÇİÇEK",
+        "SİY/M.AVŞAR",
+        "TDEB/A.ATEŞ",
+        "TDEB/A.ATEŞ"
       ],
       "SAL": [
-        "MAT",
-        "MAT",
-        "ARP3",
-        "ARP3",
-        "FIK",
-        "FEL",
-        "FEL",
-        "OSMT"
+        "MAT/M.İYİOL",
+        "MAT/M.İYİOL",
+        "ARP3/G.ÇİÇEK",
+        "ARP3/G.ÇİÇEK",
+        "FIK/H.TOKER",
+        "FEL/A.KOÇAK",
+        "FEL/A.KOÇAK",
+        "OSMT/R.YURT"
       ],
       "ÇAR": [
-        "KUR4",
-        "KUR4",
-        "FIK",
-        "TDEB",
-        "YDİL2",
-        "YDİL2",
-        "SİY",
-        "BMG1"
+        "KUR4/E.KARAOS",
+        "KUR4/E.KARAOS",
+        "FIK/H.TOKER",
+        "TDEB/A.ATEŞ",
+        "YDİL2/K.CANKUR",
+        "YDİL2/K.CANKUR",
+        "SİY/M.AVŞAR",
+        "BMG1/Y.BELKIS"
       ],
       "PER": [
-        "MAT",
-        "MAT",
-        "TAR",
-        "TAR",
-        "FİZ",
-        "FİZ",
-        "TDEB",
-        "TDEB"
+        "MAT/M.İYİOL",
+        "MAT/M.İYİOL",
+        "TAR/A.GÖNÜLS",
+        "TAR/A.GÖNÜLS",
+        "FİZ/F.ÇİFTÇİ",
+        "FİZ/F.ÇİFTÇİ",
+        "TDEB/A.ATEŞ",
+        "TDEB/A.ATEŞ"
       ],
       "CUM": [
-        "KUR4",
-        "KUR4",
-        "MAT",
-        "MAT",
-        "BİY",
-        "BİY",
-        "COĞ",
-        "COĞ"
+        "KUR4/E.KARAOS",
+        "KUR4/E.KARAOS",
+        "MAT/M.İYİOL",
+        "MAT/M.İYİOL",
+        "BİY/H.AYDOĞD",
+        "BİY/H.AYDOĞD",
+        "COĞ/M.KÜÇÜKM",
+        "COĞ/M.KÜÇÜKM"
       ]
     },
     "11-A": {
       "PTS": [
-        "KUR3",
-        "TAR",
-        "TAR",
-        "MARP2",
-        "MARP2",
-        "YDİL2",
-        "YDİL2",
-        "TDEB"
+        "KUR3/M.AVŞAR",
+        "TAR/G.KÖSE",
+        "TAR/G.KÖSE",
+        "MARP2/R.YURT",
+        "MARP2/R.YURT",
+        "YDİL2/H.DÖNMEZ",
+        "YDİL2/H.DÖNMEZ",
+        "TDEB/F.ÇINAR"
       ],
       "SAL": [
-        "S.FİZ",
-        "S.FİZ",
-        "S.KİM3",
-        "S.KİM3",
-        "TDEB",
-        "TDEB",
-        "S.MAT6",
-        "S.MAT6"
+        "S.FİZ/F.ÇİFTÇİ",
+        "S.FİZ/F.ÇİFTÇİ",
+        "S.KİM3/F.ÇIKRIK",
+        "S.KİM3/F.ÇIKRIK",
+        "TDEB/F.ÇINAR",
+        "TDEB/F.ÇINAR",
+        "S.MAT6/B.GÜLER",
+        "S.MAT6/B.GÜLER"
       ],
       "ÇAR": [
-        "KUR3",
-        "KUR3",
-        "TDEB",
-        "TDEB",
-        "S.BİY3",
-        "S.BİY3",
-        "S.BİLG",
-        "S.BİLG"
+        "KUR3/M.AVŞAR",
+        "KUR3/M.AVŞAR",
+        "TDEB/F.ÇINAR",
+        "TDEB/F.ÇINAR",
+        "S.BİY3/H.AYDOĞD",
+        "S.BİY3/H.AYDOĞD",
+        "S.BİLG/M.YILMAZ",
+        "S.BİLG/M.YILMAZ"
       ],
       "PER": [
-        "S.KİM3",
-        "TEFS",
-        "S.FİZ",
-        "S.FİZ",
-        "AKAİ",
-        "S.MAT6",
-        "S.MAT6",
-        "S.BİY3"
+        "S.KİM3/F.ÇIKRIK",
+        "TEFS/E.KARAOS",
+        "S.FİZ/F.ÇİFTÇİ",
+        "S.FİZ/F.ÇİFTÇİ",
+        "AKAİ/H.ÖZTÜRK",
+        "S.MAT6/B.GÜLER",
+        "S.MAT6/B.GÜLER",
+        "S.BİY3/H.AYDOĞD"
       ],
       "CUM": [
-        "HİT",
-        "HİT",
-        "S.MAT6",
-        "S.MAT6",
-        "TEFS",
-        "BMG1",
-        "FEL",
-        "FEL"
+        "HİT/M.AVŞAR",
+        "HİT/M.AVŞAR",
+        "S.MAT6/B.GÜLER",
+        "S.MAT6/B.GÜLER",
+        "TEFS/E.KARAOS",
+        "BMG1/Y.BELKIS",
+        "FEL/A.KOÇAK",
+        "FEL/A.KOÇAK"
       ]
     },
     "11-B": {
       "PTS": [
-        "KUR3",
-        "SFIKOK",
-        "SFIKOK",
-        "S.MAT6",
-        "S.MAT6",
-        "MARP2",
-        "TDEB",
-        "TEFS"
+        "KUR3/A.KAYACA",
+        "SFIKOK/N.GÜÇER",
+        "SFIKOK/N.GÜÇER",
+        "S.MAT6/H.METİN",
+        "S.MAT6/H.METİN",
+        "MARP2/R.YURT",
+        "TDEB/F.ÇINAR",
+        "TEFS/E.KARAOS"
       ],
       "SAL": [
-        "S.MAT6",
-        "S.MAT6",
-        "TDEB",
-        "TDEB",
-        "S.COĞ4",
-        "S.COĞ4",
-        "S.BİLG",
-        "S.BİLG"
+        "S.MAT6/H.METİN",
+        "S.MAT6/H.METİN",
+        "TDEB/F.ÇINAR",
+        "TDEB/F.ÇINAR",
+        "S.COĞ4/M.KÜÇÜKM",
+        "S.COĞ4/M.KÜÇÜKM",
+        "S.BİLG/M.YILMAZ",
+        "S.BİLG/M.YILMAZ"
       ],
       "ÇAR": [
-        "KUR3",
-        "KUR3",
-        "YDİL2",
-        "YDİL2",
-        "BMG1",
-        "MARP2",
-        "TDEB",
-        "TDEB"
+        "KUR3/A.KAYACA",
+        "KUR3/A.KAYACA",
+        "YDİL2/H.DÖNMEZ",
+        "YDİL2/H.DÖNMEZ",
+        "BMG1/Y.BELKIS",
+        "MARP2/R.YURT",
+        "TDEB/F.ÇINAR",
+        "TDEB/F.ÇINAR"
       ],
       "PER": [
-        "FEL",
-        "FEL",
-        "AKAİ",
-        "S.MAT6",
-        "S.MAT6",
-        "TEFS",
-        "S.COĞ4",
-        "S.COĞ4"
+        "FEL/A.KOÇAK",
+        "FEL/A.KOÇAK",
+        "AKAİ/E.KARAOS",
+        "S.MAT6/H.METİN",
+        "S.MAT6/H.METİN",
+        "TEFS/E.KARAOS",
+        "S.COĞ4/M.KÜÇÜKM",
+        "S.COĞ4/M.KÜÇÜKM"
       ],
       "CUM": [
-        "HİT",
-        "HİT",
-        "TAR",
-        "TAR",
-        "S.PSİ",
-        "S.PSİ",
-        "S.TKMT",
-        "S.TKMT"
+        "HİT/A.KAYACA",
+        "HİT/A.KAYACA",
+        "TAR/G.KÖSE",
+        "TAR/G.KÖSE",
+        "S.PSİ/A.KOÇAK",
+        "S.PSİ/A.KOÇAK",
+        "S.TKMT/G.KÖSE",
+        "S.TKMT/G.KÖSE"
       ]
     },
     "11-C": {
       "PTS": [
-        "TDEB",
-        "TDEB",
-        "S.COĞ4",
-        "S.COĞ4",
-        "S.TKMT",
-        "S.TKMT",
-        "S.BİLG",
-        "S.BİLG"
+        "TDEB/F.ÇINAR",
+        "TDEB/F.ÇINAR",
+        "S.COĞ4/M.ALPER",
+        "S.COĞ4/M.ALPER",
+        "S.TKMT/G.KÖSE",
+        "S.TKMT/G.KÖSE",
+        "S.BİLG/M.YILMAZ",
+        "S.BİLG/M.YILMAZ"
       ],
       "SAL": [
-        "HİT",
-        "KUR3",
-        "MARP2",
-        "MARP2",
-        "TAR",
-        "TAR",
-        "SFIKOK",
-        "S.PSİ"
+        "HİT/R.YURT",
+        "KUR3/R.YURT",
+        "MARP2/A.BULUT",
+        "MARP2/A.BULUT",
+        "TAR/G.KÖSE",
+        "TAR/G.KÖSE",
+        "SFIKOK/N.GÜÇER",
+        "S.PSİ/A.KOÇAK"
       ],
       "ÇAR": [
-        "HİT",
-        "BMG1",
-        "SSPOR",
-        "SSPOR",
-        "TDEB",
-        "TDEB",
-        "SDİNM2",
-        "SDİNM2"
+        "HİT/R.YURT",
+        "BMG1/Y.BELKIS",
+        "SSPOR/Y.BELKIS",
+        "SSPOR/Y.BELKIS",
+        "TDEB/F.ÇINAR",
+        "TDEB/F.ÇINAR",
+        "SDİNM2/K.KÖRBE",
+        "SDİNM2/K.KÖRBE"
       ],
       "PER": [
-        "KUR3",
-        "KUR3",
-        "SFIKOK",
-        "S.PSİ",
-        "FEL",
-        "FEL",
-        "TEFS",
-        "TDEB"
+        "KUR3/R.YURT",
+        "KUR3/R.YURT",
+        "SFIKOK/N.GÜÇER",
+        "S.PSİ/A.KOÇAK",
+        "FEL/A.KOÇAK",
+        "FEL/A.KOÇAK",
+        "TEFS/A.BULUT",
+        "TDEB/F.ÇINAR"
       ],
       "CUM": [
-        "S.TMAT",
-        "S.TMAT",
-        "YDİL2",
-        "YDİL2",
-        "TEFS",
-        "S.COĞ4",
-        "S.COĞ4",
-        "AKAİ"
+        "S.TMAT/B.GÜLER",
+        "S.TMAT/B.GÜLER",
+        "YDİL2/Z.ÖZKAN",
+        "YDİL2/Z.ÖZKAN",
+        "TEFS/A.BULUT",
+        "S.COĞ4/M.ALPER",
+        "S.COĞ4/M.ALPER",
+        "AKAİ/E.KARAOS"
       ]
     },
     "11-D": {
       "PTS": [
-        "YDİL2",
-        "YDİL2",
-        "TDEB",
-        "TDEB",
-        "SSPOR",
-        "SSPOR",
-        "S.TKMT",
-        "S.TKMT"
+        "YDİL2/Z.ÖZKAN",
+        "YDİL2/Z.ÖZKAN",
+        "TDEB/F.ÇINAR",
+        "TDEB/F.ÇINAR",
+        "SSPOR/Y.BELKIS",
+        "SSPOR/Y.BELKIS",
+        "S.TKMT/G.KÖSE",
+        "S.TKMT/G.KÖSE"
       ],
       "SAL": [
-        "HİT",
-        "S.PSİ",
-        "S.PSİ",
-        "FEL",
-        "FEL",
-        "S.COĞ4",
-        "S.COĞ4",
-        "BMG1"
+        "HİT/H.TOKER",
+        "S.PSİ/A.KOÇAK",
+        "S.PSİ/A.KOÇAK",
+        "FEL/A.KOÇAK",
+        "FEL/A.KOÇAK",
+        "S.COĞ4/M.ALPER",
+        "S.COĞ4/M.ALPER",
+        "BMG1/N.ERTEKİ"
       ],
       "ÇAR": [
-        "HİT",
-        "TDEB",
-        "S.COĞ4",
-        "S.COĞ4",
-        "MARP3",
-        "MARP3",
-        "S.TMAT",
-        "S.TMAT"
+        "HİT/H.TOKER",
+        "TDEB/F.ÇINAR",
+        "S.COĞ4/M.ALPER",
+        "S.COĞ4/M.ALPER",
+        "MARP3/A.BULUT",
+        "MARP3/A.BULUT",
+        "S.TMAT/M.İYİOL",
+        "S.TMAT/M.İYİOL"
       ],
       "PER": [
-        "KUR4",
-        "KUR4",
-        "TDEB",
-        "TDEB",
-        "TEFS",
-        "TEFS",
-        "S.BİLG",
-        "S.BİLG"
+        "KUR4/H.TOKER",
+        "KUR4/H.TOKER",
+        "TDEB/F.ÇINAR",
+        "TDEB/F.ÇINAR",
+        "TEFS/A.BULUT",
+        "TEFS/A.BULUT",
+        "S.BİLG/M.YILMAZ",
+        "S.BİLG/M.YILMAZ"
       ],
       "CUM": [
-        "MARP3",
-        "SFIKOK",
-        "SFIKOK",
-        "AKAİ",
-        "TAR",
-        "TAR",
-        "KUR4",
-        "KUR4"
+        "MARP3/A.BULUT",
+        "SFIKOK/N.GÜÇER",
+        "SFIKOK/N.GÜÇER",
+        "AKAİ/E.KARAOS",
+        "TAR/G.KÖSE",
+        "TAR/G.KÖSE",
+        "KUR4/H.TOKER",
+        "KUR4/H.TOKER"
       ]
     },
     "12-A": {
       "PTS": [
-        "S.KİM4",
-        "S.KİM4",
-        "S.MAT6",
-        "KEL",
-        "KUR3",
-        "TDEB",
-        "S.FİZ",
-        "S.FİZ"
+        "S.KİM4/F.ÇIKRIK",
+        "S.KİM4/F.ÇIKRIK",
+        "S.MAT6/H.METİN",
+        "KEL/N.GÜÇER",
+        "KUR3/M.AVŞAR",
+        "TDEB/E.DOĞAN",
+        "S.FİZ/F.ÇİFTÇİ",
+        "S.FİZ/F.ÇİFTÇİ"
       ],
       "SAL": [
-        "TDEB",
-        "TDEB",
-        "YDİL2",
-        "YDİL2",
-        "KUR3",
-        "KUR3",
-        "MARP2",
-        "MARP2"
+        "TDEB/E.DOĞAN",
+        "TDEB/E.DOĞAN",
+        "YDİL2/H.DÖNMEZ",
+        "YDİL2/H.DÖNMEZ",
+        "KUR3/M.AVŞAR",
+        "KUR3/M.AVŞAR",
+        "MARP2/H.TOKER",
+        "MARP2/H.TOKER"
       ],
       "ÇAR": [
-        "S.MAT6",
-        "S.MAT6",
-        "S.KİM4",
-        "S.KİM4",
-        "S.FİZ",
-        "S.FİZ",
-        "İKMT",
-        "İKMT"
+        "S.MAT6/H.METİN",
+        "S.MAT6/H.METİN",
+        "S.KİM4/F.ÇIKRIK",
+        "S.KİM4/F.ÇIKRIK",
+        "S.FİZ/F.ÇİFTÇİ",
+        "S.FİZ/F.ÇİFTÇİ",
+        "İKMT/M.GÖZEL",
+        "İKMT/M.GÖZEL"
       ],
       "PER": [
-        "HDT3",
-        "HDT3",
-        "S.MAT6",
-        "DİNT1",
-        "S.BİY4",
-        "S.BİY4",
-        "TDEB",
-        "TDEB"
+        "HDT3/H.METİN",
+        "HDT3/H.METİN",
+        "S.MAT6/H.METİN",
+        "DİNT1/A.KAYACA",
+        "S.BİY4/H.AYDOĞD",
+        "S.BİY4/H.AYDOĞD",
+        "TDEB/E.DOĞAN",
+        "TDEB/E.DOĞAN"
       ],
       "CUM": [
-        "TCİNK",
-        "TCİNK",
-        "S.MAT6",
-        "S.MAT6",
-        "HDT3",
-        "KEL",
-        "S.BİY4",
-        "S.BİY4"
+        "TCİNK/G.KÖSE",
+        "TCİNK/G.KÖSE",
+        "S.MAT6/H.METİN",
+        "S.MAT6/H.METİN",
+        "HDT3/H.METİN",
+        "KEL/N.GÜÇER",
+        "S.BİY4/H.AYDOĞD",
+        "S.BİY4/H.AYDOĞD"
       ]
     },
     "12-B": {
       "PTS": [
-        "KEL",
-        "S.MAT6",
-        "S.MAT6",
-        "HTD1",
-        "KUR3",
-        "S.SOS",
-        "S.SOS",
-        "S.TEFO"
+        "KEL/M.KURT",
+        "S.MAT6/Ö.ÇADIRC",
+        "S.MAT6/Ö.ÇADIRC",
+        "HTD1/Ö.ÇADIRC",
+        "KUR3/M.KURT",
+        "S.SOS/A.KOÇAK",
+        "S.SOS/A.KOÇAK",
+        "S.TEFO/R.KARATA"
       ],
       "SAL": [
-        "KEL",
-        "TCİNK",
-        "S.TMAT",
-        "S.TMAT",
-        "KUR3",
-        "KUR3",
-        "TDEB",
-        "TDEB"
+        "KEL/M.KURT",
+        "TCİNK/A.GÖNÜLS",
+        "S.TMAT/M.İYİOL",
+        "S.TMAT/M.İYİOL",
+        "KUR3/M.KURT",
+        "KUR3/M.KURT",
+        "TDEB/E.DOĞAN",
+        "TDEB/E.DOĞAN"
       ],
       "ÇAR": [
-        "S.COĞ4",
-        "S.COĞ4",
-        "İKMT",
-        "İKMT",
-        "S.MAT6",
-        "S.MAT6",
-        "TDEB",
-        "TDEB"
+        "S.COĞ4/M.ALPER",
+        "S.COĞ4/M.ALPER",
+        "İKMT/A.KAYACA",
+        "İKMT/A.KAYACA",
+        "S.MAT6/Ö.ÇADIRC",
+        "S.MAT6/Ö.ÇADIRC",
+        "TDEB/E.DOĞAN",
+        "TDEB/E.DOĞAN"
       ],
       "PER": [
-        "S.MAT6",
-        "S.MAT6",
-        "TDEB",
-        "S.TEFO",
-        "HTD2",
-        "HTD2",
-        "S.ÇAĞT",
-        "S.ÇAĞT"
+        "S.MAT6/Ö.ÇADIRC",
+        "S.MAT6/Ö.ÇADIRC",
+        "TDEB/E.DOĞAN",
+        "S.TEFO/R.KARATA",
+        "HTD2/E.DOĞAN",
+        "HTD2/E.DOĞAN",
+        "S.ÇAĞT/G.KÖSE",
+        "S.ÇAĞT/G.KÖSE"
       ],
       "CUM": [
-        "S.COĞ4",
-        "S.COĞ4",
-        "TCİNK",
-        "DİNT1",
-        "MARP2",
-        "MARP2",
-        "YDİL2",
-        "YDİL2"
+        "S.COĞ4/M.ALPER",
+        "S.COĞ4/M.ALPER",
+        "TCİNK/A.GÖNÜLS",
+        "DİNT1/A.BULUT",
+        "MARP2/H.TOKER",
+        "MARP2/H.TOKER",
+        "YDİL2/G.DÖNMEZ",
+        "YDİL2/G.DÖNMEZ"
       ]
     },
     "12-C": {
       "PTS": [
-        "S.COĞ4",
-        "S.COĞ4",
-        "S.MAN",
-        "S.MAN",
-        "TDEB",
-        "KEL",
-        "İKMT",
-        "İKMT"
+        "S.COĞ4/M.ALPER",
+        "S.COĞ4/M.ALPER",
+        "S.MAN/E.KARAOS",
+        "S.MAN/E.KARAOS",
+        "TDEB/E.DOĞAN",
+        "KEL/M.KURT",
+        "İKMT/M.GÖZEL",
+        "İKMT/M.GÖZEL"
       ],
       "SAL": [
-        "TCİNK",
-        "SMUYG",
-        "TDEB",
-        "TDEB",
-        "HTD2",
-        "HTD2",
-        "SSPOR",
-        "SSPOR"
+        "TCİNK/A.GÖNÜLS",
+        "SMUYG/M.AVŞAR",
+        "TDEB/E.DOĞAN",
+        "TDEB/E.DOĞAN",
+        "HTD2/E.DOĞAN",
+        "HTD2/E.DOĞAN",
+        "SSPOR/Y.BELKIS",
+        "SSPOR/Y.BELKIS"
       ],
       "ÇAR": [
-        "S.TMAT",
-        "S.TMAT",
-        "SMUYG",
-        "KUR3",
-        "KEL",
-        "S.COĞ4",
-        "S.COĞ4",
-        "S.TEFO"
+        "S.TMAT/M.İYİOL",
+        "S.TMAT/M.İYİOL",
+        "SMUYG/M.AVŞAR",
+        "KUR3/R.YURT",
+        "KEL/M.KURT",
+        "S.COĞ4/M.ALPER",
+        "S.COĞ4/M.ALPER",
+        "S.TEFO/H.TOKER"
       ],
       "PER": [
-        "TDEB",
-        "TDEB",
-        "S.ÇAĞT",
-        "S.ÇAĞT",
-        "KUR3",
-        "KUR3",
-        "MARP2",
-        "MARP2"
+        "TDEB/E.DOĞAN",
+        "TDEB/E.DOĞAN",
+        "S.ÇAĞT/G.KÖSE",
+        "S.ÇAĞT/G.KÖSE",
+        "KUR3/R.YURT",
+        "KUR3/R.YURT",
+        "MARP2/E.KARAOS",
+        "MARP2/E.KARAOS"
       ],
       "CUM": [
-        "DİNT1",
-        "S.TEFO",
-        "S.SOS",
-        "S.SOS",
-        "YDİL2",
-        "YDİL2",
-        "TCİNK",
-        "HTD1"
+        "DİNT1/H.TOKER",
+        "S.TEFO/H.TOKER",
+        "S.SOS/A.KOÇAK",
+        "S.SOS/A.KOÇAK",
+        "YDİL2/G.DÖNMEZ",
+        "YDİL2/G.DÖNMEZ",
+        "TCİNK/A.GÖNÜLS",
+        "HTD1/M.İYİOL"
       ]
     },
     "12-D": {
       "PTS": [
-        "S.TEFO",
-        "TDEB",
-        "TDEB",
-        "TCİNK",
-        "KEL",
-        "KEL",
-        "YDİL2",
-        "YDİL2"
+        "S.TEFO/R.YURT",
+        "TDEB/E.DOĞAN",
+        "TDEB/E.DOĞAN",
+        "TCİNK/A.GÖNÜLS",
+        "KEL/N.GÜÇER",
+        "KEL/N.GÜÇER",
+        "YDİL2/G.DÖNMEZ",
+        "YDİL2/G.DÖNMEZ"
       ],
       "SAL": [
-        "S.COĞ4",
-        "S.COĞ4",
-        "SMUYG",
-        "HTD1",
-        "SSPOR",
-        "SSPOR",
-        "S.ÇAĞT",
-        "S.ÇAĞT"
+        "S.COĞ4/M.ALPER",
+        "S.COĞ4/M.ALPER",
+        "SMUYG/M.AVŞAR",
+        "HTD1/B.GÜLER",
+        "SSPOR/Y.BELKIS",
+        "SSPOR/Y.BELKIS",
+        "S.ÇAĞT/G.KÖSE",
+        "S.ÇAĞT/G.KÖSE"
       ],
       "ÇAR": [
-        "HTD2",
-        "HTD2",
-        "S.TEFO",
-        "KUR3",
-        "TDEB",
-        "TDEB",
-        "S.MAN",
-        "S.MAN"
+        "HTD2/E.DOĞAN",
+        "HTD2/E.DOĞAN",
+        "S.TEFO/R.YURT",
+        "KUR3/H.TOKER",
+        "TDEB/E.DOĞAN",
+        "TDEB/E.DOĞAN",
+        "S.MAN/E.KARAOS",
+        "S.MAN/E.KARAOS"
       ],
       "PER": [
-        "DİNT1",
-        "S.TMAT",
-        "S.TMAT",
-        "TDEB",
-        "KUR3",
-        "KUR3",
-        "İKMT",
-        "İKMT"
+        "DİNT1/E.KARAOS",
+        "S.TMAT/B.GÜLER",
+        "S.TMAT/B.GÜLER",
+        "TDEB/E.DOĞAN",
+        "KUR3/H.TOKER",
+        "KUR3/H.TOKER",
+        "İKMT/M.GÖZEL",
+        "İKMT/M.GÖZEL"
       ],
       "CUM": [
-        "S.SOS",
-        "S.SOS",
-        "S.COĞ4",
-        "S.COĞ4",
-        "SMUYG",
-        "MARP2",
-        "MARP2",
-        "TCİNK"
+        "S.SOS/A.KOÇAK",
+        "S.SOS/A.KOÇAK",
+        "S.COĞ4/M.ALPER",
+        "S.COĞ4/M.ALPER",
+        "SMUYG/M.AVŞAR",
+        "MARP2/E.KARAOS",
+        "MARP2/E.KARAOS",
+        "TCİNK/A.GÖNÜLS"
       ]
     }
   },
   "duty": [
     {
-      "location": "MÜDÜR YRD.",
-      "locked": true,
+      "location": "NÖBETÇİ MÜDÜR YRD.",
+      "locked": false,
       "days": {
-        "PTS": "Ahmet Yılmaz",
-        "SAL": "Öğretmen 14",
-        "ÇAR": "Öğretmen 19",
-        "PER": "Mustafa Burak Kalkan",
-        "CUM": "Ahmet Yılmaz",
-        "CTS": "Mehmet Kaya",
-        "PAZ": "Mustafa Burak Kalkan"
+        "PTS": "GÜLİZAR YAĞMUR DÖNMEZ",
+        "SAL": "HİLMİ DÖNMEZ",
+        "ÇAR": "MUSTAFA KEMAL GÖZEL",
+        "PER": "GÜLİZAR YAĞMUR DÖNMEZ",
+        "CUM": "HİLMİ DÖNMEZ",
+        "CTS": "",
+        "PAZ": ""
       }
     },
     {
-      "location": "BAHÇE",
+      "location": "BODRUM",
       "locked": false,
       "days": {
-        "PTS": "Öğretmen 16",
-        "SAL": "Öğretmen 4",
-        "ÇAR": "Öğretmen 7",
-        "PER": "Öğretmen 15",
-        "CUM": "Öğretmen 1",
-        "CTS": "Öğretmen 6",
-        "PAZ": "Öğretmen 11"
+        "PTS": "FERHAT ÇİFTÇİ",
+        "SAL": "MEHMET KÜÇÜKMUTLU",
+        "ÇAR": "HÜLYA TOKER",
+        "PER": "ZEKİYE ÖZKAN",
+        "CUM": "MÜNTEHA KURT",
+        "CTS": "",
+        "PAZ": ""
       }
     },
     {
       "location": "ZEMİN",
       "locked": false,
       "days": {
-        "PTS": "Öğretmen 2",
-        "SAL": "Öğretmen 7",
-        "ÇAR": "Öğretmen 12",
-        "PER": "Öğretmen 17",
-        "CUM": "Öğretmen 5",
-        "CTS": "Öğretmen 2",
-        "PAZ": "Öğretmen 4"
+        "PTS": "MUSTAFA AVŞAR",
+        "SAL": "ÖZLEM ÇADIRCI",
+        "ÇAR": "ARZU ATEŞ",
+        "PER": "FATMA ÇINAR",
+        "CUM": "ALİYE KAYACAN",
+        "CTS": "",
+        "PAZ": ""
       }
     },
     {
       "location": "1. KAT",
       "locked": false,
       "days": {
-        "PTS": "Öğretmen 3",
-        "SAL": "Öğretmen 8",
-        "ÇAR": "Öğretmen 13",
-        "PER": "Öğretmen 18",
-        "CUM": "Öğretmen 6",
-        "CTS": "Öğretmen 6",
-        "PAZ": "Öğretmen 8"
+        "PTS": "HALİL ÖZTÜRK",
+        "SAL": "HASAN METİN",
+        "ÇAR": "EMİN KARAOSMAN",
+        "PER": "BEKİR GÜLER",
+        "CUM": "MESUT İYİOL",
+        "CTS": "",
+        "PAZ": ""
       }
     },
     {
       "location": "2. KAT",
       "locked": false,
       "days": {
-        "PTS": "Öğretmen 4",
-        "SAL": "Öğretmen 9",
-        "ÇAR": "Öğretmen 14",
-        "PER": "Öğretmen 19",
-        "CUM": "Öğretmen 7",
-        "CTS": "Öğretmen 6",
-        "PAZ": "Öğretmen 1"
+        "PTS": "AHMET KOÇAK",
+        "SAL": "MUHAMMED ALPER",
+        "ÇAR": "RAMAZAN YURT",
+        "PER": "KEZİBAN CANKURT",
+        "CUM": "FATMA ÇIKRIKÇIOĞLU",
+        "CTS": "",
+        "PAZ": ""
       }
     },
     {
-      "location": "3. KAT",
+      "location": "BAHÇE ÖN KAPI / PANSİYON ARKASI",
       "locked": false,
       "days": {
-        "PTS": "Öğretmen 5",
-        "SAL": "Öğretmen 10",
-        "ÇAR": "Öğretmen 15",
-        "PER": "Öğretmen 20",
-        "CUM": "Öğretmen 8",
-        "CTS": "Öğretmen 5",
-        "PAZ": "Öğretmen 7"
+        "PTS": "EMRAH DOĞAN",
+        "SAL": "AHMET BULUT",
+        "ÇAR": "TUBA OKTAR",
+        "PER": "GÖKHAN KÖSE",
+        "CUM": "",
+        "CTS": "",
+        "PAZ": ""
+      }
+    },
+    {
+      "location": "BAHÇE ORTASI / TOP SAHASI-KANTİN",
+      "locked": false,
+      "days": {
+        "PTS": "YAVUZ BELKIS",
+        "SAL": "HÜLYA AYDOĞDU",
+        "ÇAR": "GÜLAY ÇİÇEK",
+        "PER": "NASUH GÜÇER",
+        "CUM": "AYŞE GÖNÜLSEVEN",
+        "CTS": "",
+        "PAZ": ""
       }
     }
   ],
   "slider": {
+    "id": "slider",
+    "name": "Slayt Alanı 1",
     "source": "youtube",
     "speed": 6,
     "animation": "cube",
@@ -1107,6 +1182,21 @@
     "youtubeMuted": true,
     "youtubeNoCookie": false
   },
+  "sliders": [
+    {
+      "id": "slider",
+      "name": "Slayt Alanı 1",
+      "source": "youtube",
+      "speed": 6,
+      "animation": "cube",
+      "fit": "fill",
+      "webUrls": [],
+      "iframeUrl": "",
+      "youtubeUrl": "6aB39cVyZ0M",
+      "youtubeMuted": true,
+      "youtubeNoCookie": false
+    }
+  ],
   "ayetHadis": {
     "enabled": true,
     "displayMode": "both",
@@ -1507,13 +1597,39 @@
   "examTimer": {
     "position": "ayethadis",
     "name": "YKS",
-    "dateTime": "2027-06-19T10:00"
+    "dateTime": "2027-06-19T10:00",
+    "color": "yellow",
+    "id": "exam"
   },
+  "examTimers": [
+    {
+      "id": "exam",
+      "name": "YKS",
+      "dateTime": "2027-06-19T10:00",
+      "color": "yellow"
+    },
+    {
+      "id": "exam_2",
+      "name": "RAMAZAN",
+      "dateTime": "2027-01-08T10:00",
+      "color": "blue"
+    }
+  ],
   "customModule": {
+    "id": "custom",
     "title": "Özel Modül",
-    "html": "<p>Bu modülü ayarlardan özelleştirebilirsiniz.</p><p style=\"margin-top:8px;\"><strong>Duyuru:</strong> <em>Tüm öğrencilerimize sınavlarında başarılar dileriz.</em></p>"
+    "html": "<p>Bu modülü ayarlardan özelleştirebilirsiniz.</p><p style=\"margin-top:8px;\"><strong>Duyuru:</strong> <em>Tüm öğrencilerimize sınavlarında başarılar dileriz.</em></p>",
+    "color": "purple"
   },
-  "activeTemplateId": "custom",
+  "customModules": [
+    {
+      "id": "custom",
+      "title": "Özel Modül",
+      "html": "<p>Bu modülü ayarlardan özelleştirebilirsiniz.</p><p style=\"margin-top:8px;\"><strong>Duyuru:</strong> <em>Tüm öğrencilerimize sınavlarında başarılar dileriz.</em></p>",
+      "color": "purple"
+    }
+  ],
+  "activeTemplateId": "tpl-1797509582815",
   "layout": {
     "left": {
       "visible": true,
@@ -1546,13 +1662,20 @@
     "right": {
       "visible": true,
       "width": 24,
-      "rotating": false,
+      "rotating": true,
       "pages": [
         {
           "slots": [
-            "weather",
+            "ayethadis",
             "prayer",
-            "news"
+            "none"
+          ]
+        },
+        {
+          "slots": [
+            "duty",
+            "none",
+            "none"
           ]
         }
       ]
@@ -1564,32 +1687,18 @@
   },
   "templates": [
     {
-      "id": "sablon-1",
-      "name": "Şablon 1 (Klasik LCD Pano)",
-      "builtIn": true,
+      "id": "tpl-1797509582815",
+      "name": "V1",
+      "builtIn": false,
       "layout": {
         "left": {
           "visible": true,
-          "width": 21,
-          "rotating": true,
+          "width": 15,
+          "rotating": false,
           "pages": [
             {
               "slots": [
-                "duty",
-                "birthdays",
-                "none"
-              ]
-            },
-            {
-              "slots": [
-                "custom",
-                "exam",
-                "none"
-              ]
-            },
-            {
-              "slots": [
-                "ayethadis",
+                "schedule",
                 "none",
                 "none"
               ]
@@ -1598,7 +1707,7 @@
         },
         "center": {
           "visible": true,
-          "rotating": false,
+          "rotating": true,
           "orientation": "vertical",
           "pages": [
             {
@@ -1612,26 +1721,19 @@
         },
         "right": {
           "visible": true,
-          "width": 21,
+          "width": 24,
           "rotating": true,
           "pages": [
             {
               "slots": [
-                "weatherNews",
-                "none",
-                "none"
-              ]
-            },
-            {
-              "slots": [
-                "schedule",
-                "none",
-                "none"
-              ]
-            },
-            {
-              "slots": [
+                "ayethadis",
                 "prayer",
+                "none"
+              ]
+            },
+            {
+              "slots": [
+                "duty",
                 "none",
                 "none"
               ]
@@ -1640,25 +1742,29 @@
         },
         "footer": {
           "visible": true,
-          "height": 10.5
+          "height": 10
         }
-      }
-    },
+      },
+      "theme": "kurumsal-lacivert",
+      "headerTitleSize": 115
+    }
+  ],
+  "recentTemplates": [
     {
-      "id": "sablon-2",
-      "name": "Şablon 2 (3'lü Sabit + Dönerli Orta)",
-      "builtIn": true,
+      "id": "rec-1797509522255",
+      "savedAt": "17.12 15:12",
+      "themeName": "Kurumsal Lacivert",
       "layout": {
         "left": {
           "visible": true,
-          "width": 24,
+          "width": 15,
           "rotating": false,
           "pages": [
             {
               "slots": [
-                "duty",
-                "ayethadis",
-                "exam"
+                "schedule",
+                "none",
+                "none"
               ]
             }
           ]
@@ -1674,10 +1780,65 @@
                 "none",
                 "none"
               ]
+            }
+          ]
+        },
+        "right": {
+          "visible": true,
+          "width": 24,
+          "rotating": true,
+          "pages": [
+            {
+              "slots": [
+                "ayethadis",
+                "prayer",
+                "none"
+              ]
             },
             {
               "slots": [
+                "duty",
+                "none",
+                "none"
+              ]
+            }
+          ]
+        },
+        "footer": {
+          "visible": true,
+          "height": 10
+        }
+      },
+      "theme": "kurumsal-lacivert",
+      "headerTitleSize": 115
+    },
+    {
+      "id": "rec-1797509386848",
+      "savedAt": "17.12 15:09",
+      "themeName": "Kurumsal Lacivert",
+      "layout": {
+        "left": {
+          "visible": true,
+          "width": 15,
+          "rotating": false,
+          "pages": [
+            {
+              "slots": [
                 "schedule",
+                "none",
+                "none"
+              ]
+            }
+          ]
+        },
+        "center": {
+          "visible": true,
+          "rotating": true,
+          "orientation": "vertical",
+          "pages": [
+            {
+              "slots": [
+                "slider",
                 "none",
                 "none"
               ]
@@ -1702,7 +1863,9 @@
           "visible": true,
           "height": 10
         }
-      }
+      },
+      "theme": "kurumsal-lacivert",
+      "headerTitleSize": 115
     }
   ],
   "cloud": {
@@ -1718,5 +1881,6 @@
     "day": 1,
     "time": "10:25"
   },
-  "_updatedAt": 1797441197062
+  "_updatedAt": 1797511131288,
+  "_templatesExplicit": true
 }
