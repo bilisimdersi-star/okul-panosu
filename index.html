@@ -1654,6 +1654,84 @@
     }
     .theme-card-title { font-size: 0.83rem; font-weight: 800; color: #1e293b; }
     .theme-card-desc { font-size: 0.72rem; color: #64748b; }
+    .theme-card-actions {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      margin-top: 2px;
+      padding-top: 6px;
+      border-top: 1px dashed #e2e8f0;
+    }
+    .theme-prev-btn {
+      padding: 3px 9px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      border-radius: 5px;
+      border: 1px solid #94a3b8;
+      background: #f8fafc;
+      color: #0f172a;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .theme-prev-btn:hover {
+      background: #0d6efd;
+      border-color: #0d6efd;
+      color: #ffffff;
+    }
+
+    /* CANLI TEMA ÖNİZLEME ÇUBUĞU */
+    #theme-preview-bar {
+      position: fixed;
+      left: 50%;
+      bottom: 18px;
+      transform: translateX(-50%);
+      z-index: 260;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      max-width: 96vw;
+      padding: 10px 14px;
+      background: rgba(15, 23, 42, 0.94);
+      color: #f8fafc;
+      border: 2px solid #38bdf8;
+      border-radius: 12px;
+      box-shadow: 0 12px 34px rgba(0, 0, 0, 0.6);
+      backdrop-filter: blur(8px);
+    }
+    #theme-preview-bar.open { display: flex; }
+    .tpb-title {
+      font-size: 0.86rem;
+      font-weight: 800;
+      color: #fde047;
+      white-space: nowrap;
+      margin-right: 4px;
+    }
+    .tpb-themes {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+    .tpb-pill {
+      padding: 4px 10px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,0.28);
+      background: rgba(255,255,255,0.1);
+      color: #e2e8f0;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .tpb-pill:hover { background: rgba(255,255,255,0.22); color: #fff; }
+    .tpb-pill.active {
+      background: #38bdf8;
+      border-color: #38bdf8;
+      color: #0f172a;
+    }
 
     /* TEMA 2: MODERN KOYU (GECE / OLED TV — 3B ÜST MENÜ) */
     #pano-view[data-theme="modern-dark"],
@@ -1679,7 +1757,26 @@
       background: linear-gradient(180deg, #334155 0%, #0f172a 52%, #020617 53%, #0f172a 100%);
       box-shadow: inset 0 1px 0 rgba(255,255,255,0.25), inset 0 -2px 4px rgba(0,0,0,0.6);
     }
-    #pano-view[data-theme="modern-dark"] .hdr-clock-box, #pano-view[data-theme="modern-dark"] .hdr-date-box { border-color: #020617; }
+    #pano-view[data-theme="modern-dark"] .hdr-clock-box { border-color: #020617; border-bottom: 2px solid #38bdf8; }
+    #pano-view[data-theme="modern-dark"] .hdr-date-box { border-color: #020617; border-bottom: 2px solid #22c55e; }
+    #pano-view[data-theme="modern-dark"] .hdr-school-name {
+      color: #f0f9ff;
+      letter-spacing: 0.9px;
+      text-shadow: 0 0 14px rgba(56,189,248,0.55), 0 2px 4px rgba(0,0,0,0.9);
+    }
+    #pano-view[data-theme="modern-dark"] .hdr-clock {
+      color: #38bdf8;
+      font-family: 'Consolas', 'Segoe UI', monospace;
+      text-shadow: 0 0 16px rgba(56,189,248,0.65), 0 2px 4px rgba(0,0,0,0.92);
+    }
+    #pano-view[data-theme="modern-dark"] .hdr-date {
+      color: #86efac;
+      text-shadow: 0 0 10px rgba(34,197,94,0.35), 0 2px 4px rgba(0,0,0,0.9);
+    }
+    #pano-view[data-theme="modern-dark"] .hdr-hijri-date {
+      color: #fbbf24;
+      text-shadow: 0 0 10px rgba(251,191,36,0.35), 0 2px 4px rgba(0,0,0,0.9);
+    }
     #pano-view[data-theme="modern-dark"] .pano-col,
     #pano-view[data-theme="modern-dark"] .region-slot {
       background: linear-gradient(180deg, #0f172a 0%, #111c33 100%);
@@ -1761,6 +1858,25 @@
       box-shadow: inset 0 1px 0 rgba(255,255,255,0.3), inset 0 -2px 4px rgba(0,0,0,0.55);
     }
     #pano-view[data-theme="kurumsal-lacivert"] .hdr-clock-box, #pano-view[data-theme="kurumsal-lacivert"] .hdr-date-box { border-color: #c89b3c; }
+    #pano-view[data-theme="kurumsal-lacivert"] .hdr-school-name {
+      color: #fef3c7;
+      font-family: Georgia, 'Times New Roman', serif;
+      letter-spacing: 0.9px;
+      text-shadow: 0 2px 5px rgba(0,0,0,0.92), 0 0 10px rgba(212,166,68,0.38);
+    }
+    #pano-view[data-theme="kurumsal-lacivert"] .hdr-clock {
+      color: #fbbf24;
+      text-shadow: 0 2px 5px rgba(0,0,0,0.92), 0 0 10px rgba(251,191,36,0.3);
+    }
+    #pano-view[data-theme="kurumsal-lacivert"] .hdr-date {
+      color: #ffffff;
+      text-shadow: 0 2px 4px rgba(0,0,0,0.88);
+    }
+    #pano-view[data-theme="kurumsal-lacivert"] .hdr-hijri-date {
+      color: #fde68a;
+      font-style: italic;
+      text-shadow: 0 2px 4px rgba(0,0,0,0.88);
+    }
     #pano-view[data-theme="kurumsal-lacivert"] .mod-header {
       background: linear-gradient(90deg, #0f2952 0%, #1d4482 100%) !important;
       border-bottom: 2px solid #d4a644 !important;
@@ -1794,6 +1910,23 @@
       box-shadow: inset 0 1px 0 rgba(255,255,255,0.3), inset 0 -2px 4px rgba(0,0,0,0.5);
     }
     #pano-view[data-theme="zumrut-yesil"] .hdr-clock-box, #pano-view[data-theme="zumrut-yesil"] .hdr-date-box { border-color: #d97706; }
+    #pano-view[data-theme="zumrut-yesil"] .hdr-school-name {
+      color: #fffbeb;
+      letter-spacing: 0.65px;
+      text-shadow: 0 2px 5px rgba(3,51,38,0.95), 0 0 8px rgba(251,191,36,0.28);
+    }
+    #pano-view[data-theme="zumrut-yesil"] .hdr-clock {
+      color: #fde047;
+      text-shadow: 0 2px 5px rgba(3,51,38,0.95);
+    }
+    #pano-view[data-theme="zumrut-yesil"] .hdr-date {
+      color: #ecfdf5;
+      text-shadow: 0 2px 4px rgba(3,51,38,0.92);
+    }
+    #pano-view[data-theme="zumrut-yesil"] .hdr-hijri-date {
+      color: #fcd34d;
+      text-shadow: 0 2px 4px rgba(3,51,38,0.92);
+    }
     #pano-view[data-theme="zumrut-yesil"] .region-slot { background: #fffdf7; border-radius: 6px; }
     #pano-view[data-theme="zumrut-yesil"] .mod-header.red,
     #pano-view[data-theme="zumrut-yesil"] .mod-header.purple,
@@ -1830,6 +1963,23 @@
       box-shadow: inset 0 1px 0 rgba(255,255,255,0.28), inset 0 -2px 4px rgba(0,0,0,0.55);
     }
     #pano-view[data-theme="bordo-turkuaz"] .hdr-clock-box, #pano-view[data-theme="bordo-turkuaz"] .hdr-date-box { border-color: #3b0a18; }
+    #pano-view[data-theme="bordo-turkuaz"] .hdr-school-name {
+      color: #fff1f2;
+      letter-spacing: 0.7px;
+      text-shadow: 0 2px 5px rgba(59,10,24,0.95), 0 0 10px rgba(251,113,133,0.32);
+    }
+    #pano-view[data-theme="bordo-turkuaz"] .hdr-clock {
+      color: #fef08a;
+      text-shadow: 0 2px 5px rgba(8,51,68,0.92);
+    }
+    #pano-view[data-theme="bordo-turkuaz"] .hdr-date {
+      color: #ffffff;
+      text-shadow: 0 2px 4px rgba(8,51,68,0.92);
+    }
+    #pano-view[data-theme="bordo-turkuaz"] .hdr-hijri-date {
+      color: #cffafe;
+      text-shadow: 0 2px 4px rgba(8,51,68,0.92);
+    }
     #pano-view[data-theme="bordo-turkuaz"] .region-slot { border-radius: 6px; background: #ffffff; }
     #pano-view[data-theme="bordo-turkuaz"] .pano-table tr:nth-child(even) { background: #fff1f2; }
     #pano-view[data-theme="bordo-turkuaz"] .pano-table td.col-key { color: #881337; }
@@ -1856,7 +2006,7 @@
     }
     #pano-view[data-theme="minimal-aydinlik"] .hdr-date { color: #1e293b; text-shadow: 0 1px 0 rgba(255,255,255,0.9); }
     #pano-view[data-theme="minimal-aydinlik"] .hdr-hijri-date { color: #0f766e; text-shadow: 0 1px 0 rgba(255,255,255,0.9); }
-    #pano-view[data-theme="minimal-aydinlik"] .hdr-clock { color: #0369a1; text-shadow: 0 1px 0 rgba(255,255,255,0.95), 0 2px 3px rgba(2,132,199,0.18); }
+    #pano-view[data-theme="minimal-aydinlik"] .hdr-clock { color: #0284c7; letter-spacing: 0.5px; text-shadow: 0 1px 0 rgba(255,255,255,0.95), 0 2px 3px rgba(2,132,199,0.2); }
     #pano-view[data-theme="minimal-aydinlik"] .hdr-logo-box {
       background: linear-gradient(180deg, #ffffff 0%, #e2e8f0 52%, #cbd5e1 53%, #e2e8f0 100%);
       border-color: #94a3b8;
@@ -1886,6 +2036,14 @@
 
   <!-- TOAST KONTEYNERİ -->
   <div id="toast-wrap"></div>
+
+  <!-- CANLI TEMA ÖNİZLEME ÇUBUĞU -->
+  <div id="theme-preview-bar" role="region" aria-label="Tema Önizleme Kontrol Çubuğu">
+    <span id="tpb-title" class="tpb-title">👁 Tema Önizleme</span>
+    <div id="tpb-themes" class="tpb-themes"></div>
+    <button type="button" class="btn btn-success btn-sm" onclick="applyPreviewedTheme()">✔ Bu Temayı Seç</button>
+    <button type="button" class="btn btn-danger btn-sm" onclick="closeThemePreview()">✖ Ayarlara Dön</button>
+  </div>
 
   <!-- ========================================================================
        1. PANO EKRANI (ANA DİJİTAL GÖSTERİM)
@@ -1950,10 +2108,7 @@
         <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"></rect><line x1="9" y1="3" x2="9" y2="21"></line><line x1="15" y1="3" x2="15" y2="21"></line></svg>
         <span>Düzen & Şablonlar</span>
       </button>
-      <button class="ctx-item" role="menuitem" onclick="ctxLoadTemplate1()">
-        <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
-        <span>Şablon 1'e Dön</span>
-      </button>
+
       <button class="ctx-item" role="menuitem" onclick="ctxCycleTheme()">
         <svg viewBox="0 0 24 24"><circle cx="13.5" cy="6.5" r=".5"></circle><circle cx="17.5" cy="10.5" r=".5"></circle><circle cx="8.5" cy="7.5" r=".5"></circle><circle cx="6.5" cy="12.5" r=".5"></circle><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"></path></svg>
         <span id="ctx-theme-label">Tema Değiştir</span>
@@ -2021,7 +2176,13 @@
           </div>
           <div class="form-row">
             <label class="form-label">🎨 Pano Teması</label>
-            <div id="gen-theme-grid" class="theme-grid"></div>
+            <div style="display:flex;flex-direction:column;gap:8px;">
+              <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;">
+                <span style="font-size:0.78rem;color:#64748b;">Bir temayı seçebilir veya <strong>👁 Önizleme</strong> ile canlı pano üzerinde görebilirsiniz.</span>
+                <button type="button" class="btn btn-primary btn-sm" onclick="openThemePreview()">👁 Seçili Temayı Canlı Önizle</button>
+              </div>
+              <div id="gen-theme-grid" class="theme-grid"></div>
+            </div>
           </div>
           <div class="form-row">
             <label class="form-label">📐 Otomatik Doldur & Yazı Ölçeği</label>
@@ -2276,7 +2437,7 @@
           </div>
 
           <div style="margin-bottom:12px;">
-            <div style="font-size:0.8rem;font-weight:700;color:#0d47a1;margin-bottom:6px;">📌 İsim Verip Kaydettiğim Şablonlar:</div>
+            <div style="font-size:0.82rem;font-weight:700;color:#0d47a1;margin-bottom:6px;">📌 İsim Verip Kaydettiğim Şablonlar <span style="font-weight:500;color:#64748b;">(Siz silmeden kalıcı olarak korunur)</span>:</div>
             <div id="tpl-user-chips-wrap" style="display:flex;gap:8px;flex-wrap:wrap;"></div>
           </div>
 
@@ -2285,13 +2446,11 @@
             <div id="tpl-recent-chips-wrap" style="display:flex;gap:8px;flex-wrap:wrap;"></div>
           </div>
 
-          <div style="border-top:1px solid #eef0f2;padding-top:10px;margin-bottom:12px;">
-            <div style="font-size:0.78rem;font-weight:700;color:#64748b;margin-bottom:6px;">⭐ Hazır Başlangıç Şablonları:</div>
-            <div id="tpl-chips-wrap" style="display:flex;gap:8px;flex-wrap:wrap;"></div>
-          </div>
-
           <div style="border-top:1px solid #eef0f2;padding-top:10px;">
-            <div style="font-size:0.82rem;font-weight:700;color:#334155;margin-bottom:8px;">🎨 Aktif Tema Seçimi:</div>
+            <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:8px;">
+              <div style="font-size:0.82rem;font-weight:700;color:#334155;">🎨 Aktif Tema Seçimi:</div>
+              <button type="button" class="btn btn-primary btn-sm" onclick="openThemePreview()">👁 Seçili Temayı Canlı Önizle</button>
+            </div>
             <div id="ly-theme-grid" class="theme-grid"></div>
           </div>
         </div>
@@ -3371,10 +3530,25 @@
     }
 
     function getDefaultTemplates() {
-      return [
-        { id: 'sablon-1', name: 'Şablon 1 (Klasik LCD Pano)', builtIn: true, layout: getTemplate1Layout() },
-        { id: 'sablon-2', name: 'Şablon 2 (3\'lü Sabit + Dönerli Orta)', builtIn: true, layout: getTemplate2Layout() }
-      ];
+      return [];
+    }
+
+    function saveUserTemplatesSafeguard(userTpls) {
+      try {
+        const clean = Array.isArray(userTpls) ? userTpls.filter(t => t && !t.builtIn) : [];
+        localStorage.setItem(`lcdPanoUserTemplates_${currentPanoCode}`, JSON.stringify(clean));
+      } catch (e) {}
+    }
+
+    function loadUserTemplatesSafeguard() {
+      try {
+        const raw = localStorage.getItem(`lcdPanoUserTemplates_${currentPanoCode}`);
+        if (!raw) return [];
+        const parsed = JSON.parse(raw);
+        return Array.isArray(parsed) ? parsed.filter(t => t && !t.builtIn) : [];
+      } catch (e) {
+        return [];
+      }
     }
 
     // ========================================================================
@@ -3521,9 +3695,9 @@
         examTimers: [makeDefaultExamTimerItem('exam', 'YKS', '2027-06-19T10:00')],
         customModule: makeDefaultCustomModuleItem('custom', 'Özel Modül'),
         customModules: [makeDefaultCustomModuleItem('custom', 'Özel Modül')],
-        activeTemplateId: 'sablon-1',
+        activeTemplateId: '',
         layout: getTemplate1Layout(),
-        templates: getDefaultTemplates(),
+        templates: [],
         recentTemplates: [],
         cloud: {
           adminPin: '',
@@ -3690,6 +3864,9 @@
     };
     let rotationPaused = false;
     let forceYoutubeEmbedOnFile = false;
+    let themePreviewActive = false;
+    let themePreviewSelectedId = 'classic';
+    let themePreviewBackupConfig = null;
 
     // ========================================================================
     // BULUT SENKRONİZASYON (FIREBASE FIRESTORE / RTDB) & YEREL DEPOLAMA
@@ -3832,10 +4009,17 @@
       }
       merged.customModule = { ...merged.customModules[0] };
 
-      // Yerleşik şablonları koru ve son 5 kaydedilen şablonu taşı
-      const baseTpls = getDefaultTemplates();
-      const userTpls = Array.isArray(saved.templates) ? saved.templates.filter(t => !t.builtIn) : [];
-      merged.templates = [...baseTpls, ...userTpls];
+      // Yalnızca kullanıcının isim verip kaydettiği şablonları koru (silinmedikçe kaybolmaz)
+      const savedUserTpls = Array.isArray(saved.templates) ? saved.templates.filter(t => t && !t.builtIn) : [];
+      const localSafeTpls = loadUserTemplatesSafeguard();
+      if (savedUserTpls.length) {
+        merged.templates = savedUserTpls;
+        saveUserTemplatesSafeguard(savedUserTpls);
+      } else if (Array.isArray(saved.templates) && saved._templatesExplicit) {
+        merged.templates = [];
+      } else {
+        merged.templates = localSafeTpls;
+      }
       merged.recentTemplates = Array.isArray(saved.recentTemplates) ? saved.recentTemplates.slice(0, 5) : [];
 
       // GitHub Pages üzerindeysek ve depo bilgisi boşsa otomatik doldur
@@ -4044,7 +4228,7 @@
       const doc = new DOMParser().parseFromString(INITIAL_HTML_SNAPSHOT, 'text/html');
       // Önizleme ortamı veya tarayıcı eklentilerinin eklediği harici etiketleri temizle
       doc.querySelectorAll('script:not([data-pano-core]), style:not([data-pano-core]), link:not([data-pano-core])').forEach(el => el.remove());
-      const allowedIds = new Set(['toast-wrap', 'pano-view', 'settings-view', 'pin-modal', 'excel-modal']);
+      const allowedIds = new Set(['toast-wrap', 'theme-preview-bar', 'pano-view', 'settings-view', 'pin-modal', 'excel-modal']);
       Array.from(doc.body.children).forEach(el => {
         if (!el.hasAttribute('data-pano-core') && !allowedIds.has(el.id)) el.remove();
       });
@@ -5849,6 +6033,7 @@
     async function saveAndExitSettings() {
       collectSettingsFromForms();
       config = JSON.parse(JSON.stringify(draft));
+      saveUserTemplatesSafeguard(config.templates);
       recordRecentTemplate(config);
       draft = null;
       document.getElementById('settings-view').classList.remove('active');
@@ -6672,6 +6857,10 @@
           </div>
           <div class="theme-card-title">${esc(t.name)}</div>
           <div class="theme-card-desc">${esc(t.desc)}</div>
+          <div class="theme-card-actions">
+            <span style="font-size:0.72rem;font-weight:700;color:${t.id === activeId ? '#0d6efd' : '#64748b'};">${t.id === activeId ? '✔ Seçili' : 'Seçmek için tıkla'}</span>
+            <button type="button" class="theme-prev-btn" onclick="event.stopPropagation();window.openThemePreview('${t.id}')">👁 Önizleme</button>
+          </div>
         </div>
       `).join('');
       const g1 = document.getElementById('gen-theme-grid');
@@ -6680,11 +6869,77 @@
       if (g2) g2.innerHTML = html;
     }
 
+    function renderThemePreviewBar() {
+      const bar = document.getElementById('theme-preview-bar');
+      const titleEl = document.getElementById('tpb-title');
+      const pillsEl = document.getElementById('tpb-themes');
+      if (!bar || !titleEl || !pillsEl) return;
+      const tObj = THEMES.find(t => t.id === themePreviewSelectedId) || THEMES[0];
+      titleEl.textContent = `👁 Önizleme: ${tObj.name}`;
+      pillsEl.innerHTML = THEMES.map(t => `
+        <button type="button" class="tpb-pill ${t.id === themePreviewSelectedId ? 'active' : ''}" onclick="window.switchThemePreview('${t.id}')">${esc(t.name)}</button>
+      `).join('');
+    }
+
+    function openThemePreview(themeId) {
+      if (draft) collectSettingsFromForms();
+      const chosenId = themeId || (draft && draft.general.theme) || config.general.theme || 'classic';
+      if (!themePreviewActive) {
+        themePreviewBackupConfig = JSON.parse(JSON.stringify(config));
+      }
+      themePreviewActive = true;
+      themePreviewSelectedId = chosenId;
+
+      const previewCfg = JSON.parse(JSON.stringify(draft || config));
+      previewCfg.general.theme = chosenId;
+      config = previewCfg;
+
+      document.getElementById('settings-view').classList.remove('active');
+      document.getElementById('pano-view').style.display = 'flex';
+      renderEntirePano();
+      renderThemePreviewBar();
+      const bar = document.getElementById('theme-preview-bar');
+      if (bar) bar.classList.add('open');
+    }
+
+    function switchThemePreview(themeId) {
+      if (!themePreviewActive) return;
+      themePreviewSelectedId = themeId;
+      config.general.theme = themeId;
+      applyTheme();
+      renderMarquee();
+      scheduleAutoFit();
+      renderThemePreviewBar();
+    }
+
+    function closeThemePreview() {
+      if (!themePreviewActive) return;
+      themePreviewActive = false;
+      if (themePreviewBackupConfig) {
+        config = themePreviewBackupConfig;
+        themePreviewBackupConfig = null;
+      }
+      const bar = document.getElementById('theme-preview-bar');
+      if (bar) bar.classList.remove('open');
+      document.getElementById('pano-view').style.display = 'none';
+      document.getElementById('settings-view').classList.add('active');
+    }
+
+    function applyPreviewedTheme() {
+      const chosenId = themePreviewSelectedId || 'classic';
+      const tObj = THEMES.find(t => t.id === chosenId) || THEMES[0];
+      if (draft && draft.general) {
+        draft.general.theme = chosenId;
+      }
+      closeThemePreview();
+      renderThemeGrids();
+      onMarqueeColorModeChange();
+      showToast(`"${tObj.name}" teması seçildi! Kalıcı yapmak için Kaydet'e basın.`, 'success');
+    }
+
     function renderTemplateChips() {
       if (!draft) return;
-      const tpls = draft.templates || getDefaultTemplates();
-      const userTpls = tpls.filter(t => !t.builtIn);
-      const builtInTpls = tpls.filter(t => t.builtIn);
+      const userTpls = Array.isArray(draft.templates) ? draft.templates.filter(t => t && !t.builtIn) : [];
       const recentTpls = Array.isArray(draft.recentTemplates) ? draft.recentTemplates.slice(0, 5) : [];
 
       const userWrap = document.getElementById('tpl-user-chips-wrap');
@@ -6713,15 +6968,6 @@
         } else {
           recentWrap.innerHTML = `<span style="font-size:0.8rem;color:#6c757d;">Değişiklik yapıp <strong>💾 Kaydet</strong> butonuna bastıkça son 5 şablonunuz burada otomatik listelenir.</span>`;
         }
-      }
-
-      const builtInWrap = document.getElementById('tpl-chips-wrap');
-      if (builtInWrap) {
-        builtInWrap.innerHTML = builtInTpls.map(t => `
-          <div class="tpl-chip ${draft.activeTemplateId === t.id ? 'active-tpl' : ''}" onclick="window.applyTemplateById('${esc(t.id)}')">
-            <span>⭐ ${esc(t.name)}</span>
-          </div>
-        `).join('');
       }
     }
 
@@ -7111,7 +7357,7 @@
       if (!autoFsPendingGesture) return;
       // Ayarlar ekranı açıksa veya sağ tık/ayar butonuna basıldıysa tetikleme
       if (document.getElementById('settings-view').classList.contains('active')) return;
-      if (e && e.target && (e.target.closest('#pano-context-menu') || e.target.closest('#mobile-fab') || e.target.closest('.hdr-logo-box'))) return;
+      if (e && e.target && (e.target.closest('#pano-context-menu') || e.target.closest('#mobile-fab') || e.target.closest('.hdr-logo-box') || e.target.closest('#theme-preview-bar'))) return;
       if (e && e.type === 'pointerdown' && e.button === 2) return;
 
       cancelAutoFullscreen();
@@ -7188,6 +7434,10 @@
 
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape') {
+        if (themePreviewActive) {
+          closeThemePreview();
+          return;
+        }
         hideContextMenu();
         return;
       }
@@ -7290,16 +7540,7 @@
       ctxOpenSettings: () => { hideContextMenu(); requestOpenSettings('general'); },
       ctxOpenLayout: () => { hideContextMenu(); requestOpenSettings('layout'); },
       toggleSettingsMenuDir,
-      ctxLoadTemplate1: () => {
-        hideContextMenu();
-        config.layout = getTemplate1Layout();
-        config.activeTemplateId = 'sablon-1';
-        regionPageIdx = { left: 0, center: 0, right: 0 };
-        recordRecentTemplate(config);
-        renderEntirePano();
-        pushConfigToCloud(config);
-        showToast('Şablon 1 (Klasik LCD Pano) yüklendi!', 'success');
-      },
+      openThemePreview, switchThemePreview, closeThemePreview, applyPreviewedTheme,
       ctxCycleTheme: () => {
         hideContextMenu();
         const curIdx = THEMES.findIndex(t => t.id === (config.general.theme || 'classic'));
@@ -7403,8 +7644,9 @@
         const name = prompt('Bu son kaydı hangi isimle Kayıtlı Şablonlarınıza eklemek istersiniz?', `Şablon (${r.savedAt})`);
         if (!name || !name.trim()) return;
         const cleanName = name.trim();
-        if (!draft.templates) draft.templates = getDefaultTemplates();
-        const existing = draft.templates.find(t => !t.builtIn && t.name.toLowerCase() === cleanName.toLowerCase());
+        if (!Array.isArray(draft.templates)) draft.templates = [];
+        draft.templates = draft.templates.filter(t => t && !t.builtIn);
+        const existing = draft.templates.find(t => t.name.toLowerCase() === cleanName.toLowerCase());
         const payload = {
           layout: JSON.parse(JSON.stringify(r.layout)),
           theme: r.theme || draft.general.theme || 'classic',
@@ -7418,8 +7660,13 @@
           draft.templates.push({ id: nid, name: cleanName, builtIn: false, ...payload });
           draft.activeTemplateId = nid;
         }
+        draft._templatesExplicit = true;
+        saveUserTemplatesSafeguard(draft.templates);
+        config.templates = JSON.parse(JSON.stringify(draft.templates));
+        config._templatesExplicit = true;
+        pushConfigToCloud(config);
         renderTemplateChips();
-        showToast(`"${cleanName}" kayıtlı şablonlara eklendi!`, 'success');
+        showToast(`"${cleanName}" kalıcı şablonlara kaydedildi!`, 'success');
       },
       saveCurrentAsTemplate: () => {
         const inp = document.getElementById('tpl-new-name');
@@ -7429,7 +7676,8 @@
           inp.focus();
           return;
         }
-        if (!draft.templates) draft.templates = getDefaultTemplates();
+        if (!Array.isArray(draft.templates)) draft.templates = [];
+        draft.templates = draft.templates.filter(t => t && !t.builtIn);
         const htsEl = document.getElementById('s-headerTitleSize');
         const htsVal = htsEl ? Number(htsEl.value) : (Number(draft.general.headerTitleSize) || 115);
         const payload = {
@@ -7437,25 +7685,38 @@
           theme: draft.general.theme || 'classic',
           headerTitleSize: htsVal
         };
-        const existing = draft.templates.find(t => !t.builtIn && t.name.toLowerCase() === name.toLowerCase());
+        const existing = draft.templates.find(t => t.name.toLowerCase() === name.toLowerCase());
         if (existing) {
           Object.assign(existing, payload);
           draft.activeTemplateId = existing.id;
-          showToast(`"${name}" şablonu güncellendi!`, 'success');
+          showToast(`"${name}" şablonu güncellendi ve kalıcı kaydedildi!`, 'success');
         } else {
           const id = 'tpl-' + Date.now();
           draft.templates.push({ id, name, builtIn: false, ...payload });
           draft.activeTemplateId = id;
-          showToast(`"${name}" kayıtlı şablonlara eklendi!`, 'success');
+          showToast(`"${name}" kalıcı şablonlara eklendi!`, 'success');
         }
+        draft._templatesExplicit = true;
+        saveUserTemplatesSafeguard(draft.templates);
+        config.templates = JSON.parse(JSON.stringify(draft.templates));
+        config._templatesExplicit = true;
+        pushConfigToCloud(config);
         inp.value = '';
         renderTemplateChips();
       },
       deleteTemplateById: (id) => {
-        draft.templates = (draft.templates || []).filter(t => t.id !== id || t.builtIn);
+        const target = (draft.templates || []).find(t => t && t.id === id);
+        if (!target) return;
+        if (!confirm(`"${target.name}" şablonunu kalıcı olarak silmek istediğinize emin misiniz?`)) return;
+        draft.templates = (draft.templates || []).filter(t => t && !t.builtIn && t.id !== id);
+        draft._templatesExplicit = true;
         if (draft.activeTemplateId === id) draft.activeTemplateId = 'custom';
+        saveUserTemplatesSafeguard(draft.templates);
+        config.templates = JSON.parse(JSON.stringify(draft.templates));
+        config._templatesExplicit = true;
+        pushConfigToCloud(config);
         renderTemplateChips();
-        showToast('Şablon silindi.', 'info');
+        showToast(`"${target.name}" şablonu silindi.`, 'info');
       },
       onLessonModeChange: () => {
         if (draft) {
@@ -7885,7 +8146,7 @@
 
       // GitHub Pages / RTDB arka plan canlı senkronizasyonu (25 sn'de bir)
       setInterval(() => {
-        if (document.getElementById('settings-view').classList.contains('active')) return;
+        if (document.getElementById('settings-view').classList.contains('active') || themePreviewActive) return;
         const cl = config.cloud || {};
         if ((cl.ghOwner && cl.ghRepo) || cl.rtdbUrl || detectGitHubPagesRepo().isGhPages) {
           pullConfigFromCloud(true);
