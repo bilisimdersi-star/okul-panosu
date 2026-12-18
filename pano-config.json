@@ -23,6 +23,8 @@
     "marqueeIncludeTodayHistory": true,
     "autoFullscreen": false,
     "autoFullscreenDelay": 5,
+    "autoUpdateReload": true,
+    "autoUpdateMinutes": 3,
     "marqueeSpeed": 1,
     "marqueeSize": 7,
     "marqueeColorMode": "theme",
@@ -3197,7 +3199,7 @@
     "title": "Özel Modül",
     "html": "<p style=\"text-align: center; \"><b style=\"color: rgb(203, 11, 11);\"><span style=\"font-size: 14px;\"><span style=\"font-size: 20px;\"><span style=\"font-size: 46px;\"><span style=\"font-size: 30px;\"><span style=\"font-size: 38px;\">İSTİKLÂL MARŞI</span></span></span></span></span></b></p><p style=\"text-align: center; \">&nbsp;</p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\"></span></p><span style=\"font-size: 24px;\"><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\">Korkma, sönmez bu şafaklarda yüzen al sancak;&nbsp;</span></p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\">Sönmeden yurdumun üstünde tüten en son ocak.&nbsp;</span></p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\">O benim milletimin yıldızıdır, parlayacak;&nbsp;</span></p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\">O benimdir, o benim milletimindir ancak.&nbsp;</span></p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\"><br></span></p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\">Çatma, kurban olayım çehreni ey nazlı hilâl!&nbsp;</span></p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\">Kahraman ırkıma bir gül… ne bu şiddet bu celâl?&nbsp;</span></p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\">Sana olmaz dökülen kanlarımız sonra helâl,&nbsp;</span></p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\">Hakkıdır, Hakk’a tapan, milletimin istiklâl.&nbsp;</span></p></span><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\"></span></p>",
     "color": "purple",
-    "textColor": "",
+    "textColor": "#1e293b",
     "fontSize": 100
   },
   "customModules": [
@@ -3206,7 +3208,7 @@
       "title": "Özel Modül",
       "html": "<p style=\"text-align: center; \"><b style=\"color: rgb(203, 11, 11);\"><span style=\"font-size: 14px;\"><span style=\"font-size: 20px;\"><span style=\"font-size: 46px;\"><span style=\"font-size: 30px;\"><span style=\"font-size: 38px;\">İSTİKLÂL MARŞI</span></span></span></span></span></b></p><p style=\"text-align: center; \">&nbsp;</p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\"></span></p><span style=\"font-size: 24px;\"><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\">Korkma, sönmez bu şafaklarda yüzen al sancak;&nbsp;</span></p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\">Sönmeden yurdumun üstünde tüten en son ocak.&nbsp;</span></p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\">O benim milletimin yıldızıdır, parlayacak;&nbsp;</span></p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\">O benimdir, o benim milletimindir ancak.&nbsp;</span></p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\"><br></span></p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\">Çatma, kurban olayım çehreni ey nazlı hilâl!&nbsp;</span></p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\">Kahraman ırkıma bir gül… ne bu şiddet bu celâl?&nbsp;</span></p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\">Sana olmaz dökülen kanlarımız sonra helâl,&nbsp;</span></p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\">Hakkıdır, Hakk’a tapan, milletimin istiklâl.&nbsp;</span></p></span><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\"></span></p>",
       "color": "purple",
-      "textColor": "",
+      "textColor": "#1e293b",
       "fontSize": 100
     }
   ],
@@ -3835,6 +3837,6 @@
     "day": 1,
     "time": "10:25"
   },
-  "_updatedAt": 1797618844765,
+  "_updatedAt": 1797620508103,
   "_templatesExplicit": true
 }
