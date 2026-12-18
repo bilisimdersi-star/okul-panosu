@@ -1,7 +1,7 @@
 {
   "general": {
     "schoolName": "ISPARTA ANADOLU İMAM HATİP LİSESİ",
-    "headerTitleSize": 115,
+    "headerTitleSize": 150,
     "settingsMenuDir": "vertical",
     "logoMode": "emblem",
     "logoUrl": "",
@@ -20,7 +20,7 @@
     "autoFullscreen": true,
     "autoFullscreenDelay": 5,
     "marqueeSpeed": 1,
-    "marqueeSize": 4,
+    "marqueeSize": 8,
     "marqueeColorMode": "theme",
     "marqueeColor": "#d8000c",
     "rotationSeconds": 10,
@@ -1795,6 +1795,82 @@
   ],
   "recentTemplates": [
     {
+      "id": "rec-1797583697711",
+      "savedAt": "18.12 11:48",
+      "themeName": "Kurumsal Lacivert",
+      "layout": {
+        "left": {
+          "visible": true,
+          "width": 15,
+          "rotating": true,
+          "pages": [
+            {
+              "slots": [
+                "schedule",
+                "none",
+                "none"
+              ]
+            },
+            {
+              "slots": [
+                "exam_2",
+                "exam",
+                "exam_3"
+              ]
+            }
+          ]
+        },
+        "center": {
+          "visible": true,
+          "rotating": true,
+          "orientation": "vertical",
+          "pages": [
+            {
+              "slots": [
+                "custom",
+                "none",
+                "none"
+              ]
+            }
+          ]
+        },
+        "right": {
+          "visible": true,
+          "width": 24,
+          "rotating": true,
+          "pages": [
+            {
+              "slots": [
+                "ayethadis",
+                "prayer",
+                "none"
+              ]
+            },
+            {
+              "slots": [
+                "duty",
+                "none",
+                "none"
+              ]
+            },
+            {
+              "slots": [
+                "weather",
+                "news",
+                "none"
+              ]
+            }
+          ]
+        },
+        "footer": {
+          "visible": true,
+          "height": 10
+        }
+      },
+      "theme": "kurumsal-lacivert",
+      "headerTitleSize": 150
+    },
+    {
       "id": "rec-1797574542243",
       "savedAt": "18.12 09:15",
       "themeName": "Kurumsal Lacivert",
@@ -2083,68 +2159,6 @@
       },
       "theme": "kurumsal-lacivert",
       "headerTitleSize": 115
-    },
-    {
-      "id": "rec-1797509522255",
-      "savedAt": "17.12 15:12",
-      "themeName": "Kurumsal Lacivert",
-      "layout": {
-        "left": {
-          "visible": true,
-          "width": 15,
-          "rotating": false,
-          "pages": [
-            {
-              "slots": [
-                "schedule",
-                "none",
-                "none"
-              ]
-            }
-          ]
-        },
-        "center": {
-          "visible": true,
-          "rotating": true,
-          "orientation": "vertical",
-          "pages": [
-            {
-              "slots": [
-                "slider",
-                "none",
-                "none"
-              ]
-            }
-          ]
-        },
-        "right": {
-          "visible": true,
-          "width": 24,
-          "rotating": true,
-          "pages": [
-            {
-              "slots": [
-                "ayethadis",
-                "prayer",
-                "none"
-              ]
-            },
-            {
-              "slots": [
-                "duty",
-                "none",
-                "none"
-              ]
-            }
-          ]
-        },
-        "footer": {
-          "visible": true,
-          "height": 10
-        }
-      },
-      "theme": "kurumsal-lacivert",
-      "headerTitleSize": 115
     }
   ],
   "cloud": {
@@ -2160,6 +2174,6 @@
     "day": 1,
     "time": "10:25"
   },
-  "_updatedAt": 1797583628825,
+  "_updatedAt": 1797583697712,
   "_templatesExplicit": true
 }
