@@ -3187,7 +3187,7 @@
     {
       "id": "exam_3",
       "name": "2.Yazılı Sınavlar",
-      "dateTime": "2027-01-05T10:00",
+      "dateTime": "2027-01-04T10:00",
       "color": "emerald"
     }
   ],
@@ -3803,6 +3803,6 @@
     "day": 1,
     "time": "10:25"
   },
-  "_updatedAt": 1797585399338,
+  "_updatedAt": 1797585467760,
   "_templatesExplicit": true
 }
