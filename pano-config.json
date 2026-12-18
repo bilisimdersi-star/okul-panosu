@@ -3151,12 +3151,6 @@
         "photo": ""
       },
       {
-        "name": "A**** K***",
-        "date": "18.12.1980",
-        "message": "Doğum günün kutlu olsun!",
-        "photo": ""
-      },
-      {
         "name": "İ*** O*** R***",
         "date": "18.12.1970",
         "message": "Doğum günün kutlu olsun!",
@@ -3803,6 +3797,6 @@
     "day": 1,
     "time": "10:25"
   },
-  "_updatedAt": 1797586716937,
+  "_updatedAt": 1797586870858,
   "_templatesExplicit": true
 }
