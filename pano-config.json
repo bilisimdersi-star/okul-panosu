@@ -1572,21 +1572,21 @@
     {
       "id": "exam_3",
       "name": "2.Yazılı Sınavlar",
-      "dateTime": "2027-06-19T10:00",
+      "dateTime": "2027-02-05T10:00",
       "color": "emerald"
     }
   ],
   "customModule": {
     "id": "custom",
     "title": "Özel Modül",
-    "html": "<p style=\"text-align: center;\"><b style=\"font-size: 0.95rem;\">Korkma, sönmez bu şafaklarda yüzen al sancak;&nbsp;</b><br><b style=\"font-size: 0.95rem;\">Sönmeden yurdumun üstünde tüten en son ocak.&nbsp;</b><br><b style=\"font-size: 0.95rem;\">O benim milletimin yıldızıdır, parlayacak;&nbsp;</b><br><b style=\"font-size: 0.95rem;\">O benimdir, o benim milletimindir ancak.</b></p>",
+    "html": "<p style=\"\">Korkma, sönmez bu şafaklarda yüzen al sancak;&nbsp;<br>Sönmeden yurdumun üstünde tüten en son ocak.&nbsp;<br>O benim milletimin yıldızıdır, parlayacak;&nbsp;<br>O benimdir, o benim milletimindir ancak.</p>",
     "color": "purple"
   },
   "customModules": [
     {
       "id": "custom",
       "title": "Özel Modül",
-      "html": "<p style=\"text-align: center;\"><b style=\"font-size: 0.95rem;\">Korkma, sönmez bu şafaklarda yüzen al sancak;&nbsp;</b><br><b style=\"font-size: 0.95rem;\">Sönmeden yurdumun üstünde tüten en son ocak.&nbsp;</b><br><b style=\"font-size: 0.95rem;\">O benim milletimin yıldızıdır, parlayacak;&nbsp;</b><br><b style=\"font-size: 0.95rem;\">O benimdir, o benim milletimindir ancak.</b></p>",
+      "html": "<p style=\"\">Korkma, sönmez bu şafaklarda yüzen al sancak;&nbsp;<br>Sönmeden yurdumun üstünde tüten en son ocak.&nbsp;<br>O benim milletimin yıldızıdır, parlayacak;&nbsp;<br>O benimdir, o benim milletimindir ancak.</p>",
       "color": "purple"
     }
   ],
@@ -1987,6 +1987,6 @@
     "day": 1,
     "time": "10:25"
   },
-  "_updatedAt": 1797574084229,
+  "_updatedAt": 1797574166685,
   "_templatesExplicit": true
 }
