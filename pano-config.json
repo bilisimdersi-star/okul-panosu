@@ -2,7 +2,7 @@
   "general": {
     "schoolName": "ISPARTA ANADOLU İMAM HATİP LİSESİ",
     "headerTitleSize": 115,
-    "settingsMenuDir": "vertical",
+    "settingsMenuDir": "horizontal",
     "logoMode": "emblem",
     "logoUrl": "",
     "theme": "kurumsal-lacivert",
@@ -1566,7 +1566,7 @@
     {
       "id": "exam_2",
       "name": "RAMAZAN",
-      "dateTime": "2027-01-08T10:00",
+      "dateTime": "2027-02-08T10:00",
       "color": "blue"
     },
     {
@@ -2160,6 +2160,6 @@
     "day": 1,
     "time": "10:25"
   },
-  "_updatedAt": 1797574616571,
+  "_updatedAt": 1797576980645,
   "_templatesExplicit": true
 }
