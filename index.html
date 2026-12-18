@@ -2885,6 +2885,7 @@
       <div class="set-brand">
         <div class="set-mini-logo"><span>LCD</span><span style="color:#c62828;">PANO</span></div>
         <span>LCD Pano</span>
+        <span style="font-size:0.68rem;font-weight:800;padding:2px 7px;border-radius:999px;background:#7c3aed;color:#fff;letter-spacing:0.3px;">v23 • Akıllı İHL</span>
       </div>
 
       <div class="set-tabs">
@@ -3043,6 +3044,7 @@
                 <input id="s-globalFontScale" type="range" min="70" max="170" step="5" oninput="document.getElementById('v-globalFontScale').textContent='%'+this.value" />
                 <span id="v-globalFontScale" class="range-val">%100</span>
               </div>
+              <span style="font-size:0.75rem;color:#64748b;">💡 Her menünün kendi yazı boyutu ve görünüm ayarları (Ders Programı, Nöbet, Özel Modül, Doğum Günleri, Ayet/Hadis vb.) ilgili sekmenin içinde yer alır.</span>
             </div>
           </div>
           <div class="form-row">
@@ -3170,85 +3172,7 @@
               <span id="v-rotationSeconds" class="range-val">10 sn</span>
             </div>
           </div>
-          <div class="form-row">
-            <label class="form-label">Sol Bölüm Aktif Modüller</label>
-            <div style="display:flex;gap:18px;flex-wrap:wrap;font-size:0.88rem;">
-              <label style="display:flex;align-items:center;gap:6px;cursor:pointer;"><input id="s-leftDuty" type="checkbox" /> Nöbetçi Personel</label>
-              <label style="display:flex;align-items:center;gap:6px;cursor:pointer;"><input id="s-leftCustom" type="checkbox" /> Özel Modül</label>
-              <label style="display:flex;align-items:center;gap:6px;cursor:pointer;color:#047857;font-weight:700;"><input id="s-leftAyetHadis" type="checkbox" /> ☪ Ayet / Hadis</label>
-            </div>
-          </div>
-          <div class="form-row">
-            <label class="form-label">Sağ Bölüm Aktif Modüller</label>
-            <div style="display:flex;gap:18px;flex-wrap:wrap;font-size:0.88rem;">
-              <label style="display:flex;align-items:center;gap:6px;cursor:pointer;"><input id="s-rightWeatherNews" type="checkbox" /> Hava Durumu & TRT Haber</label>
-              <label style="display:flex;align-items:center;gap:6px;cursor:pointer;"><input id="s-rightSchedule" type="checkbox" /> Ders Programı</label>
-              <label style="display:flex;align-items:center;gap:6px;cursor:pointer;color:#0f766e;font-weight:700;"><input id="s-rightPrayer" type="checkbox" /> 🕌 Namaz Vakitleri</label>
-            </div>
-          </div>
-          <div class="form-row">
-            <label class="form-label">Derse/Zile Kalan Süre Yazı Boyutu</label>
-            <div class="range-wrap">
-              <input id="s-bellFontSize" type="range" min="1" max="6" oninput="document.getElementById('v-bellFontSize').textContent=this.value" />
-              <span id="v-bellFontSize" class="range-val">2</span>
-            </div>
-          </div>
-          <div class="form-row">
-            <label class="form-label">Nöbetçi Personel Tablosu Yazı Boyutu</label>
-            <div class="range-wrap">
-              <input id="s-dutyFontSize" type="range" min="1" max="5" oninput="document.getElementById('v-dutyFontSize').textContent=this.value" />
-              <span id="v-dutyFontSize" class="range-val">2</span>
-            </div>
-          </div>
-          <div class="form-row">
-            <label class="form-label">Ders Programı Tablosu Yazı Boyutu</label>
-            <div class="range-wrap">
-              <input id="s-scheduleFontSize" type="range" min="1" max="5" oninput="document.getElementById('v-scheduleFontSize').textContent=this.value" />
-              <span id="v-scheduleFontSize" class="range-val">2</span>
-            </div>
-          </div>
-          <div class="form-row">
-            <label class="form-label">Ayet / Hadis Yazı Boyutu</label>
-            <div class="range-wrap">
-              <input id="s-ayetHadisFontSize" type="range" min="1" max="5" oninput="document.getElementById('v-ayetHadisFontSize').textContent=this.value" />
-              <span id="v-ayetHadisFontSize" class="range-val">2</span>
-            </div>
-          </div>
-          <div class="form-row">
-            <label class="form-label">Özel Modül Yazı Boyutu</label>
-            <div class="range-wrap">
-              <input id="s-customFontSize" type="range" min="1" max="5" oninput="document.getElementById('v-customFontSize').textContent=this.value" />
-              <span id="v-customFontSize" class="range-val">2</span>
-            </div>
-          </div>
-          <div class="form-row">
-            <label class="form-label">Sınav Sayacı Yazı Boyutu</label>
-            <div class="range-wrap">
-              <input id="s-examFontSize" type="range" min="1" max="5" oninput="document.getElementById('v-examFontSize').textContent=this.value" />
-              <span id="v-examFontSize" class="range-val">2</span>
-            </div>
-          </div>
-          <div class="form-row">
-            <label class="form-label">Belirli Günler Yazı Boyutu</label>
-            <div class="range-wrap">
-              <input id="s-specialDaysFontSize" type="range" min="1" max="5" oninput="document.getElementById('v-specialDaysFontSize').textContent=this.value" />
-              <span id="v-specialDaysFontSize" class="range-val">2</span>
-            </div>
-          </div>
-          <div class="form-row">
-            <label class="form-label">Tarihte Bugün Yazı Boyutu</label>
-            <div class="range-wrap">
-              <input id="s-todayHistoryFontSize" type="range" min="1" max="5" oninput="document.getElementById('v-todayHistoryFontSize').textContent=this.value" />
-              <span id="v-todayHistoryFontSize" class="range-val">2</span>
-            </div>
-          </div>
-          <div class="form-row">
-            <label class="form-label">🎂 Doğum Günleri Yazı Boyutu</label>
-            <div class="range-wrap">
-              <input id="s-birthdaysFontSize" type="range" min="1" max="6" oninput="syncBirthdayFontSizeInputs(this.value)" />
-              <span id="v-birthdaysFontSize" class="range-val">2</span>
-            </div>
-          </div>
+
           <div class="form-row">
             <label class="form-label">TRT Haber Kategorisi</label>
             <select id="s-trtCategory" class="form-select">
@@ -3436,6 +3360,24 @@
 
       <!-- SEKME 3: DERS PROGRAMI -->
       <div id="panel-lesson-program" class="set-panel">
+        <div class="form-card" style="margin-bottom:14px;padding:12px 16px;">
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;align-items:center;">
+            <div>
+              <label class="form-label" style="display:block;font-size:0.84rem;margin-bottom:5px;color:#065f46;">🔔 Derse / Zile Kalan Süre Yazı Boyutu (1–6)</label>
+              <div class="range-wrap">
+                <input id="s-bellFontSize" type="range" min="1" max="6" oninput="document.getElementById('v-bellFontSize').textContent=this.value" />
+                <span id="v-bellFontSize" class="range-val">2</span>
+              </div>
+            </div>
+            <div>
+              <label class="form-label" style="display:block;font-size:0.84rem;margin-bottom:5px;color:#1e3a8a;">📅 Ders Programı Tablosu Yazı Boyutu (1–5)</label>
+              <div class="range-wrap">
+                <input id="s-scheduleFontSize" type="range" min="1" max="5" oninput="document.getElementById('v-scheduleFontSize').textContent=this.value" />
+                <span id="v-scheduleFontSize" class="range-val">2</span>
+              </div>
+            </div>
+          </div>
+        </div>
         <div class="sched-layout">
           <div>
             <div id="lp-class-list" class="class-list"></div>
@@ -3461,6 +3403,16 @@
 
       <!-- SEKME 4: NÖBET PROGRAMI -->
       <div id="panel-monitoring-tasks" class="set-panel">
+        <div class="form-card" style="margin-bottom:14px;padding:10px 16px;">
+          <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+            <strong style="font-size:0.86rem;color:#b91c1c;">🔠 Nöbetçi Personel Tablosu Yazı Boyutu:</strong>
+            <div class="range-wrap" style="flex:1;min-width:180px;max-width:340px;">
+              <input id="s-dutyFontSize" type="range" min="1" max="5" oninput="document.getElementById('v-dutyFontSize').textContent=this.value" />
+              <span id="v-dutyFontSize" class="range-val">2</span>
+            </div>
+            <span style="font-size:0.78rem;color:#6c757d;">(1 = Küçük · 2 = Normal · 5 = Büyük)</span>
+          </div>
+        </div>
         <div class="form-card" style="overflow-x:auto;">
           <div id="mt-table-wrap"></div>
           <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;">
@@ -3609,6 +3561,13 @@
               <option value="fixed">Listenin İlk Kaydını Sabit Göster</option>
             </select>
           </div>
+          <div class="form-row">
+            <label class="form-label">🔠 Ayet / Hadis Yazı Boyutu</label>
+            <div class="range-wrap">
+              <input id="s-ayetHadisFontSize" type="range" min="1" max="5" oninput="document.getElementById('v-ayetHadisFontSize').textContent=this.value" />
+              <span id="v-ayetHadisFontSize" class="range-val">2</span>
+            </div>
+          </div>
         </div>
         <div class="form-card" style="overflow-x:auto;">
           <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;flex-wrap:wrap;gap:8px;">
@@ -3708,6 +3667,13 @@
               </div>
             </div>
           </div>
+          <div class="form-row">
+            <label class="form-label">🔠 Belirli Günler Yazı Boyutu</label>
+            <div class="range-wrap">
+              <input id="s-specialDaysFontSize" type="range" min="1" max="5" oninput="document.getElementById('v-specialDaysFontSize').textContent=this.value" />
+              <span id="v-specialDaysFontSize" class="range-val">2</span>
+            </div>
+          </div>
         </div>
         <div class="form-card" style="overflow-x:auto;">
           <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;flex-wrap:wrap;gap:8px;">
@@ -3735,6 +3701,13 @@
             </div>
           </div>
           <div id="th-live-status" style="font-size:0.8rem;color:#6c757d;padding-top:6px;"></div>
+          <div class="form-row" style="margin-top:6px;">
+            <label class="form-label">🔠 Tarihte Bugün Yazı Boyutu</label>
+            <div class="range-wrap">
+              <input id="s-todayHistoryFontSize" type="range" min="1" max="5" oninput="document.getElementById('v-todayHistoryFontSize').textContent=this.value" />
+              <span id="v-todayHistoryFontSize" class="range-val">2</span>
+            </div>
+          </div>
         </div>
         <div class="form-card" style="overflow-x:auto;">
           <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;flex-wrap:wrap;gap:8px;">
@@ -3797,6 +3770,16 @@
             <button type="button" class="btn btn-success btn-sm" onclick="addExamTimerInstance()">+ Yeni Sınav Sayacı</button>
           </div>
         </div>
+        <div class="form-card" style="margin-bottom:14px;padding:10px 16px;">
+          <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+            <strong style="font-size:0.86rem;color:#b45309;">🔠 Sınav Sayacı Yazı Boyutu:</strong>
+            <div class="range-wrap" style="flex:1;min-width:180px;max-width:340px;">
+              <input id="s-examFontSize" type="range" min="1" max="5" oninput="document.getElementById('v-examFontSize').textContent=this.value" />
+              <span id="v-examFontSize" class="range-val">2</span>
+            </div>
+            <span style="font-size:0.78rem;color:#6c757d;">(1 = Küçük · 2 = Normal · 5 = Büyük)</span>
+          </div>
+        </div>
         <div id="ex-cards-wrap" class="exam-cards-grid"></div>
       </div>
 
@@ -3818,6 +3801,16 @@
           </div>
         </div>
         <div id="cm-instance-pills" class="multi-pill-bar"></div>
+        <div class="form-card" style="margin-bottom:12px;padding:10px 16px;">
+          <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+            <strong style="font-size:0.85rem;color:#6a1b9a;">🔠 Tüm Özel Menüler Temel Yazı Boyutu:</strong>
+            <div class="range-wrap" style="flex:1;min-width:180px;max-width:320px;">
+              <input id="s-customFontSize" type="range" min="1" max="5" oninput="document.getElementById('v-customFontSize').textContent=this.value" />
+              <span id="v-customFontSize" class="range-val">2</span>
+            </div>
+            <span style="font-size:0.76rem;color:#6c757d;">(Aşağıdan her özel menü için ayrıca %60–%220 boyut ve renk ayarı yapabilirsiniz.)</span>
+          </div>
+        </div>
         <div class="form-card">
           <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-bottom:12px;">
             <div>
@@ -7811,12 +7804,7 @@ function getHijriNumericParts(date, offsetDays = 0) {
       onMarqueeColorModeChange();
       document.getElementById('s-rotationSeconds').value = g.rotationSeconds;
       document.getElementById('v-rotationSeconds').textContent = g.rotationSeconds + ' sn';
-      document.getElementById('s-leftDuty').checked = !!g.leftDuty;
-      document.getElementById('s-leftCustom').checked = !!g.leftCustom;
-      document.getElementById('s-leftAyetHadis').checked = !!g.leftAyetHadis;
-      document.getElementById('s-rightWeatherNews').checked = !!g.rightWeatherNews;
-      document.getElementById('s-rightSchedule').checked = !!g.rightSchedule;
-      document.getElementById('s-rightPrayer').checked = g.rightPrayer !== false;
+      // (Modül yerleşimi artık tamamen Düzen & Şablonlar sekmesinden yönetilir)
       document.getElementById('s-bellFontSize').value = g.bellFontSize;
       document.getElementById('v-bellFontSize').textContent = g.bellFontSize;
       document.getElementById('s-dutyFontSize').value = g.dutyFontSize;
@@ -7923,12 +7911,7 @@ function getHijriNumericParts(date, offsetDays = 0) {
       g.marqueeColorMode = checkedMqMode ? checkedMqMode.value : 'theme';
       g.marqueeColor = document.getElementById('s-marqueeColor').value;
       g.rotationSeconds = Number(document.getElementById('s-rotationSeconds').value);
-      g.leftDuty = document.getElementById('s-leftDuty').checked;
-      g.leftCustom = document.getElementById('s-leftCustom').checked;
-      g.leftAyetHadis = document.getElementById('s-leftAyetHadis').checked;
-      g.rightWeatherNews = document.getElementById('s-rightWeatherNews').checked;
-      g.rightSchedule = document.getElementById('s-rightSchedule').checked;
-      g.rightPrayer = document.getElementById('s-rightPrayer').checked;
+      // (Modül yerleşimi artık tamamen Düzen & Şablonlar sekmesinden yönetilir)
       g.bellFontSize = Number(document.getElementById('s-bellFontSize').value);
       g.dutyFontSize = Number(document.getElementById('s-dutyFontSize').value);
       g.scheduleFontSize = Number(document.getElementById('s-scheduleFontSize').value);
@@ -7937,7 +7920,7 @@ function getHijriNumericParts(date, offsetDays = 0) {
       g.examFontSize = Number(document.getElementById('s-examFontSize').value);
       g.specialDaysFontSize = Number(document.getElementById('s-specialDaysFontSize').value);
       g.todayHistoryFontSize = Number(document.getElementById('s-todayHistoryFontSize').value);
-      g.birthdaysFontSize = Number(document.getElementById('s-birthdaysFontSize')?.value || document.getElementById('bd-fontSize')?.value || 2);
+      g.birthdaysFontSize = Number(document.getElementById('bd-fontSize')?.value || 2);
       g.trtCategory = document.getElementById('s-trtCategory').value;
       g.weatherProvince = document.getElementById('s-weatherProvince').value;
       g.weatherDisplay = document.getElementById('s-weatherDisplay').value;
@@ -8445,12 +8428,8 @@ function getHijriNumericParts(date, offsetDays = 0) {
 
     function syncBirthdayFontSizeInputs(val) {
       const v = Number(val) || 2;
-      const gInp = document.getElementById('s-birthdaysFontSize');
-      const gLbl = document.getElementById('v-birthdaysFontSize');
       const bInp = document.getElementById('bd-fontSize');
       const bLbl = document.getElementById('v-bd-fontSize');
-      if (gInp) gInp.value = v;
-      if (gLbl) gLbl.textContent = v;
       if (bInp) bInp.value = v;
       if (bLbl) bLbl.textContent = v;
       if (draft && draft.general) draft.general.birthdaysFontSize = v;
@@ -9606,6 +9585,11 @@ function getHijriNumericParts(date, offsetDays = 0) {
         if (!draft) return;
         draft.general.theme = themeId;
         renderThemeGrids();
+        const sBox = document.getElementById('smart-theme-settings-box');
+        if (sBox) {
+          sBox.style.display = (themeId === 'auto-smart') ? 'flex' : 'none';
+          if (themeId === 'auto-smart') renderSmartThemeSettingsUI();
+        }
         onMarqueeColorModeChange();
         renderHeaderFontPreview();
       },
