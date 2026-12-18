@@ -36,7 +36,7 @@
     "rightPrayer": true,
     "bellFontSize": 2,
     "dutyFontSize": 2,
-    "scheduleFontSize": 4,
+    "scheduleFontSize": 3,
     "ayetHadisFontSize": 2,
     "customFontSize": 2,
     "examFontSize": 2,
@@ -246,7 +246,9 @@
         "REH/A.BULUT",
         "KUR5/N.GÜÇER+A.BULUT",
         "KUR5/N.GÜÇER+A.BULUT"
-      ]
+      ],
+      "CTS": [],
+      "PAZ": []
     },
     "9-B": {
       "PTS": [
@@ -3830,6 +3832,6 @@
     "day": 1,
     "time": "10:25"
   },
-  "_updatedAt": 1797615896005,
+  "_updatedAt": 1797615955806,
   "_templatesExplicit": true
 }
