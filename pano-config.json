@@ -1579,14 +1579,14 @@
   "customModule": {
     "id": "custom",
     "title": "Özel Modül",
-    "html": "<p>Bu modülü ayarlardan özelleştirebilirsiniz.</p><p style=\"margin-top:8px;\"><strong>Duyuru:</strong> <em>Tüm öğrencilerimize sınavlarında başarılar dileriz.</em></p>",
+    "html": "<p>Korkma, sönmez bu şafaklarda yüzen al sancak;&nbsp;</p><p>Sönmeden yurdumun üstünde tüten en son ocak.&nbsp;</p><p>O benim milletimin yıldızıdır, parlayacak;&nbsp;</p><p>O benimdir, o benim milletimindir ancak.</p>",
     "color": "purple"
   },
   "customModules": [
     {
       "id": "custom",
       "title": "Özel Modül",
-      "html": "<p>Bu modülü ayarlardan özelleştirebilirsiniz.</p><p style=\"margin-top:8px;\"><strong>Duyuru:</strong> <em>Tüm öğrencilerimize sınavlarında başarılar dileriz.</em></p>",
+      "html": "<p>Korkma, sönmez bu şafaklarda yüzen al sancak;&nbsp;</p><p>Sönmeden yurdumun üstünde tüten en son ocak.&nbsp;</p><p>O benim milletimin yıldızıdır, parlayacak;&nbsp;</p><p>O benimdir, o benim milletimindir ancak.</p>",
       "color": "purple"
     }
   ],
@@ -1620,7 +1620,7 @@
       "pages": [
         {
           "slots": [
-            "slider",
+            "custom",
             "none",
             "none"
           ]
@@ -1718,6 +1718,75 @@
     }
   ],
   "recentTemplates": [
+    {
+      "id": "rec-1797573999940",
+      "savedAt": "18.12 09:06",
+      "themeName": "Kurumsal Lacivert",
+      "layout": {
+        "left": {
+          "visible": true,
+          "width": 15,
+          "rotating": true,
+          "pages": [
+            {
+              "slots": [
+                "schedule",
+                "none",
+                "none"
+              ]
+            },
+            {
+              "slots": [
+                "exam_2",
+                "exam",
+                "exam_3"
+              ]
+            }
+          ]
+        },
+        "center": {
+          "visible": true,
+          "rotating": true,
+          "orientation": "vertical",
+          "pages": [
+            {
+              "slots": [
+                "custom",
+                "none",
+                "none"
+              ]
+            }
+          ]
+        },
+        "right": {
+          "visible": true,
+          "width": 24,
+          "rotating": true,
+          "pages": [
+            {
+              "slots": [
+                "ayethadis",
+                "prayer",
+                "none"
+              ]
+            },
+            {
+              "slots": [
+                "duty",
+                "none",
+                "none"
+              ]
+            }
+          ]
+        },
+        "footer": {
+          "visible": true,
+          "height": 10
+        }
+      },
+      "theme": "kurumsal-lacivert",
+      "headerTitleSize": 115
+    },
     {
       "id": "rec-1797572620262",
       "savedAt": "18.12 08:43",
@@ -1918,6 +1987,6 @@
     "day": 1,
     "time": "10:25"
   },
-  "_updatedAt": 1797573766110,
+  "_updatedAt": 1797573999941,
   "_templatesExplicit": true
 }
