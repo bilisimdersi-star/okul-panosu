@@ -1579,14 +1579,14 @@
   "customModule": {
     "id": "custom",
     "title": "Özel Modül",
-    "html": "<p>Korkma, sönmez bu şafaklarda yüzen al sancak;&nbsp;</p><p>Sönmeden yurdumun üstünde tüten en son ocak.&nbsp;</p><p>O benim milletimin yıldızıdır, parlayacak;&nbsp;</p><p>O benimdir, o benim milletimindir ancak.</p>",
+    "html": "<p style=\"text-align: center;\"><b style=\"font-size: 0.95rem;\">Korkma, sönmez bu şafaklarda yüzen al sancak;&nbsp;</b><br><b style=\"font-size: 0.95rem;\">Sönmeden yurdumun üstünde tüten en son ocak.&nbsp;</b><br><b style=\"font-size: 0.95rem;\">O benim milletimin yıldızıdır, parlayacak;&nbsp;</b><br><b style=\"font-size: 0.95rem;\">O benimdir, o benim milletimindir ancak.</b></p>",
     "color": "purple"
   },
   "customModules": [
     {
       "id": "custom",
       "title": "Özel Modül",
-      "html": "<p>Korkma, sönmez bu şafaklarda yüzen al sancak;&nbsp;</p><p>Sönmeden yurdumun üstünde tüten en son ocak.&nbsp;</p><p>O benim milletimin yıldızıdır, parlayacak;&nbsp;</p><p>O benimdir, o benim milletimindir ancak.</p>",
+      "html": "<p style=\"text-align: center;\"><b style=\"font-size: 0.95rem;\">Korkma, sönmez bu şafaklarda yüzen al sancak;&nbsp;</b><br><b style=\"font-size: 0.95rem;\">Sönmeden yurdumun üstünde tüten en son ocak.&nbsp;</b><br><b style=\"font-size: 0.95rem;\">O benim milletimin yıldızıdır, parlayacak;&nbsp;</b><br><b style=\"font-size: 0.95rem;\">O benimdir, o benim milletimindir ancak.</b></p>",
       "color": "purple"
     }
   ],
@@ -1719,8 +1719,8 @@
   ],
   "recentTemplates": [
     {
-      "id": "rec-1797573999940",
-      "savedAt": "18.12 09:06",
+      "id": "rec-1797574045980",
+      "savedAt": "18.12 09:07",
       "themeName": "Kurumsal Lacivert",
       "layout": {
         "left": {
@@ -1987,6 +1987,6 @@
     "day": 1,
     "time": "10:25"
   },
-  "_updatedAt": 1797573999941,
+  "_updatedAt": 1797574084229,
   "_templatesExplicit": true
 }
