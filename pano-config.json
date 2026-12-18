@@ -38,7 +38,7 @@
     "dutyFontSize": 2,
     "scheduleFontSize": 3,
     "ayetHadisFontSize": 2,
-    "customFontSize": 2,
+    "customFontSize": 5,
     "examFontSize": 2,
     "specialDaysFontSize": 2,
     "todayHistoryFontSize": 2,
@@ -1179,7 +1179,7 @@
   "slider": {
     "id": "slider",
     "name": "Slayt Alanı 1",
-    "source": "media",
+    "source": "youtube",
     "speed": 6,
     "animation": "cube",
     "fit": "fill",
@@ -1193,7 +1193,7 @@
     {
       "id": "slider",
       "name": "Slayt Alanı 1",
-      "source": "media",
+      "source": "youtube",
       "speed": 6,
       "animation": "cube",
       "fit": "fill",
@@ -3208,6 +3208,14 @@
       "color": "purple",
       "textColor": "",
       "fontSize": 100
+    },
+    {
+      "id": "custom_2",
+      "title": "Özel Menü 2",
+      "html": "<p><strong>Özel Menü 2</strong> içeriğini buradan düzenleyebilirsiniz.</p>",
+      "color": "blue",
+      "textColor": "",
+      "fontSize": 100
     }
   ],
   "activeTemplateId": "custom",
@@ -3832,6 +3840,6 @@
     "day": 1,
     "time": "10:25"
   },
-  "_updatedAt": 1797615955806,
+  "_updatedAt": 1797616173838,
   "_templatesExplicit": true
 }
