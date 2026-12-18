@@ -2,6 +2,9 @@
   "general": {
     "schoolName": "ISPARTA ANADOLU İMAM HATİP LİSESİ",
     "headerTitleSize": 115,
+    "headerTitleFont": "theme",
+    "headerClockFont": "theme",
+    "headerDateFont": "theme",
     "settingsMenuDir": "vertical",
     "logoMode": "emblem",
     "logoUrl": "",
@@ -12,6 +15,7 @@
     "timeFormat": "LT",
     "showHeaderHijri": true,
     "hijriOffset": 0,
+    "autoInternetTime": true,
     "marqueeText": "ISPARTA ANADOLU İMAM HATİP LİSESİ — Başarılı ve verimli bir eğitim günü dileriz. ******************************  CUMANIZ MÜBAREK OLSUN **************************",
     "marqueeIncludeCustom": true,
     "marqueeIncludeAyetHadis": true,
@@ -38,6 +42,7 @@
     "examFontSize": 2,
     "specialDaysFontSize": 2,
     "todayHistoryFontSize": 2,
+    "birthdaysFontSize": 2,
     "trtCategory": "egitim",
     "weatherProvince": "32",
     "weatherDisplay": "ISPARTA"
@@ -3189,14 +3194,18 @@
     "id": "custom",
     "title": "Özel Modül",
     "html": "<p style=\"text-align: center; \"><b>İSTİKLÂL MARŞI</b></p><p style=\"text-align: center; \">&nbsp;</p><p style=\"text-align: center; \">Korkma, sönmez bu şafaklarda yüzen al sancak;&nbsp;</p><p style=\"text-align: center; \">Sönmeden yurdumun üstünde tüten en son ocak.&nbsp;</p><p style=\"text-align: center; \">O benim milletimin yıldızıdır, parlayacak;&nbsp;</p><p style=\"text-align: center; \">O benimdir, o benim milletimindir ancak.&nbsp;</p><p style=\"text-align: center; \"><br></p><p style=\"text-align: center; \">Çatma, kurban olayım çehreni ey nazlı hilâl!&nbsp;</p><p style=\"text-align: center; \">Kahraman ırkıma bir gül… ne bu şiddet bu celâl?&nbsp;</p><p style=\"text-align: center; \">Sana olmaz dökülen kanlarımız sonra helâl,&nbsp;</p><p style=\"text-align: center; \">Hakkıdır, Hakk’a tapan, milletimin istiklâl.&nbsp;</p>",
-    "color": "purple"
+    "color": "purple",
+    "textColor": "",
+    "fontSize": 100
   },
   "customModules": [
     {
       "id": "custom",
       "title": "Özel Modül",
       "html": "<p style=\"text-align: center; \"><b>İSTİKLÂL MARŞI</b></p><p style=\"text-align: center; \">&nbsp;</p><p style=\"text-align: center; \">Korkma, sönmez bu şafaklarda yüzen al sancak;&nbsp;</p><p style=\"text-align: center; \">Sönmeden yurdumun üstünde tüten en son ocak.&nbsp;</p><p style=\"text-align: center; \">O benim milletimin yıldızıdır, parlayacak;&nbsp;</p><p style=\"text-align: center; \">O benimdir, o benim milletimindir ancak.&nbsp;</p><p style=\"text-align: center; \"><br></p><p style=\"text-align: center; \">Çatma, kurban olayım çehreni ey nazlı hilâl!&nbsp;</p><p style=\"text-align: center; \">Kahraman ırkıma bir gül… ne bu şiddet bu celâl?&nbsp;</p><p style=\"text-align: center; \">Sana olmaz dökülen kanlarımız sonra helâl,&nbsp;</p><p style=\"text-align: center; \">Hakkıdır, Hakk’a tapan, milletimin istiklâl.&nbsp;</p>",
-      "color": "purple"
+      "color": "purple",
+      "textColor": "",
+      "fontSize": 100
     }
   ],
   "activeTemplateId": "custom",
@@ -3784,6 +3793,27 @@
       "headerTitleSize": 115
     }
   ],
+  "smartTheme": {
+    "timeOfDay": true,
+    "dayOfWeek": true,
+    "fridaySpecial": true,
+    "recessAndPrayer": true,
+    "hijriSpecial": true,
+    "nationalDays": true,
+    "weatherReact": true,
+    "showMoodBadge": true,
+    "motionLevel": "balanced",
+    "baseStaticTheme": "classic",
+    "dayOverrides": {
+      "PTS": "auto",
+      "SAL": "auto",
+      "ÇAR": "auto",
+      "PER": "auto",
+      "CUM": "auto",
+      "CTS": "auto",
+      "PAZ": "auto"
+    }
+  },
   "cloud": {
     "adminPin": "",
     "rtdbUrl": "",
@@ -3797,6 +3827,6 @@
     "day": 1,
     "time": "10:25"
   },
-  "_updatedAt": 1797611920836,
+  "_updatedAt": 1797613909364,
   "_templatesExplicit": true
 }
