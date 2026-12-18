@@ -3818,7 +3818,7 @@
     "nationalDays": true,
     "weatherReact": true,
     "showMoodBadge": true,
-    "motionLevel": "vivid3d",
+    "motionLevel": "balanced",
     "baseStaticTheme": "classic",
     "dayOverrides": {
       "PTS": "auto",
@@ -3843,6 +3843,6 @@
     "day": 1,
     "time": "10:25"
   },
-  "_updatedAt": 1797616355577,
+  "_updatedAt": 1797616511935,
   "_templatesExplicit": true
 }
