@@ -1546,8 +1546,15 @@
     ]
   },
   "birthdays": {
-    "position": "disabled",
-    "list": []
+    "position": "duty",
+    "list": [
+      {
+        "name": "",
+        "date": "",
+        "message": "Doğum günün kutlu olsun!",
+        "photo": ""
+      }
+    ]
   },
   "examTimer": {
     "position": "ayethadis",
@@ -2188,6 +2195,6 @@
     "day": 1,
     "time": "10:25"
   },
-  "_updatedAt": 1797583802177,
+  "_updatedAt": 1797584652682,
   "_templatesExplicit": true
 }
