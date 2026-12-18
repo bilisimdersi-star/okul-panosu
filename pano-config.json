@@ -3181,7 +3181,7 @@
     {
       "id": "exam_2",
       "name": "RAMAZAN",
-      "dateTime": "2027-02-08T10:00",
+      "dateTime": "2027-02-08T01:00",
       "color": "blue"
     },
     {
@@ -3803,6 +3803,6 @@
     "day": 1,
     "time": "10:25"
   },
-  "_updatedAt": 1797586648495,
+  "_updatedAt": 1797586716937,
   "_templatesExplicit": true
 }
