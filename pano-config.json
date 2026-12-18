@@ -1579,14 +1579,14 @@
   "customModule": {
     "id": "custom",
     "title": "Özel Modül",
-    "html": "<p style=\"\">Korkma, sönmez bu şafaklarda yüzen al sancak;&nbsp;<br>Sönmeden yurdumun üstünde tüten en son ocak.&nbsp;<br>O benim milletimin yıldızıdır, parlayacak;&nbsp;<br>O benimdir, o benim milletimindir ancak.</p>",
+    "html": "<p style=\"text-align: center; \">İSTİKLÂL MARŞI</p><p style=\"text-align: center; \">&nbsp;</p><p style=\"text-align: center; \">Korkma, sönmez bu şafaklarda yüzen al sancak;&nbsp;</p><p style=\"text-align: center; \">Sönmeden yurdumun üstünde tüten en son ocak.&nbsp;</p><p style=\"text-align: center; \">O benim milletimin yıldızıdır, parlayacak;&nbsp;</p><p style=\"text-align: center; \">O benimdir, o benim milletimindir ancak.&nbsp;</p><p style=\"text-align: center; \"><br></p><p style=\"text-align: center; \">Çatma, kurban olayım çehreni ey nazlı hilâl!&nbsp;</p><p style=\"text-align: center; \">Kahraman ırkıma bir gül… ne bu şiddet bu celâl?&nbsp;</p><p style=\"text-align: center; \">Sana olmaz dökülen kanlarımız sonra helâl,&nbsp;</p><p style=\"text-align: center; \">Hakkıdır, Hakk’a tapan, milletimin istiklâl.&nbsp;</p>",
     "color": "purple"
   },
   "customModules": [
     {
       "id": "custom",
       "title": "Özel Modül",
-      "html": "<p style=\"\">Korkma, sönmez bu şafaklarda yüzen al sancak;&nbsp;<br>Sönmeden yurdumun üstünde tüten en son ocak.&nbsp;<br>O benim milletimin yıldızıdır, parlayacak;&nbsp;<br>O benimdir, o benim milletimindir ancak.</p>",
+      "html": "<p style=\"text-align: center; \">İSTİKLÂL MARŞI</p><p style=\"text-align: center; \">&nbsp;</p><p style=\"text-align: center; \">Korkma, sönmez bu şafaklarda yüzen al sancak;&nbsp;</p><p style=\"text-align: center; \">Sönmeden yurdumun üstünde tüten en son ocak.&nbsp;</p><p style=\"text-align: center; \">O benim milletimin yıldızıdır, parlayacak;&nbsp;</p><p style=\"text-align: center; \">O benimdir, o benim milletimindir ancak.&nbsp;</p><p style=\"text-align: center; \"><br></p><p style=\"text-align: center; \">Çatma, kurban olayım çehreni ey nazlı hilâl!&nbsp;</p><p style=\"text-align: center; \">Kahraman ırkıma bir gül… ne bu şiddet bu celâl?&nbsp;</p><p style=\"text-align: center; \">Sana olmaz dökülen kanlarımız sonra helâl,&nbsp;</p><p style=\"text-align: center; \">Hakkıdır, Hakk’a tapan, milletimin istiklâl.&nbsp;</p>",
       "color": "purple"
     }
   ],
@@ -1987,6 +1987,6 @@
     "day": 1,
     "time": "10:25"
   },
-  "_updatedAt": 1797574243965,
+  "_updatedAt": 1797574319445,
   "_templatesExplicit": true
 }
