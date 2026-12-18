@@ -12,9 +12,9 @@
     "timeFormat": "LT",
     "showHeaderHijri": true,
     "hijriOffset": 0,
-    "marqueeText": "ISPARTA ANADOLU İMAM HATİP LİSESİ — Başarılı ve verimli bir eğitim günü dileriz.",
+    "marqueeText": "ISPARTA ANADOLU İMAM HATİP LİSESİ — Başarılı ve verimli bir eğitim günü dileriz. ******************************  CUMANIZ MÜBAREK OLSUN **************************",
     "marqueeIncludeCustom": true,
-    "marqueeIncludeAyetHadis": false,
+    "marqueeIncludeAyetHadis": true,
     "marqueeIncludeSpecialDays": true,
     "marqueeIncludeTodayHistory": true,
     "autoFullscreen": true,
@@ -1143,7 +1143,7 @@
       }
     },
     {
-      "location": "BAHÇE ÖN KAPI / PANSİYON ARKASI",
+      "location": "BAHÇE ÖN KAPI",
       "locked": false,
       "days": {
         "PTS": "EMRAH DOĞAN",
@@ -1156,7 +1156,7 @@
       }
     },
     {
-      "location": "BAHÇE ORTASI / TOP SAHASI-KANTİN",
+      "location": "BAHÇE ORTASI",
       "locked": false,
       "days": {
         "PTS": "YAVUZ BELKIS",
@@ -1172,7 +1172,7 @@
   "slider": {
     "id": "slider",
     "name": "Slayt Alanı 1",
-    "source": "youtube",
+    "source": "media",
     "speed": 6,
     "animation": "cube",
     "fit": "fill",
@@ -1186,7 +1186,7 @@
     {
       "id": "slider",
       "name": "Slayt Alanı 1",
-      "source": "youtube",
+      "source": "media",
       "speed": 6,
       "animation": "cube",
       "fit": "fill",
@@ -1496,7 +1496,7 @@
     ]
   },
   "todayHistory": {
-    "useLiveWiki": true,
+    "useLiveWiki": false,
     "list": [
       {
         "date": "05.12",
@@ -1510,23 +1510,8 @@
       },
       {
         "date": "05.12",
-        "year": "1920",
-        "text": "TBMM'de \"Anadolu ve Rumeli Müdafaa-i Hukuk Grubu\" kuruldu."
-      },
-      {
-        "date": "05.12",
         "year": "1985",
         "text": "Birleşmiş Milletler tarafından 5 Aralık \"Dünya Gönüllüler Günü\" ilan edildi."
-      },
-      {
-        "date": "06.12",
-        "year": "1922",
-        "text": "Mustafa Kemal Paşa, Halk Fırkası'nı kuracağını açıkladı."
-      },
-      {
-        "date": "06.12",
-        "year": "1938",
-        "text": "Fransa ve Almanya arasında dostluk antlaşması imzalandı."
       },
       {
         "date": "07.12",
@@ -1534,34 +1519,14 @@
         "text": "Resmî Gazete'nin öncüsü Ceride-i Resmiye düzenli yayınına devam etti."
       },
       {
-        "date": "08.12",
-        "year": "1987",
-        "text": "ABD ve SSCB arasında Orta Menzilli Nükleer Kuvvetler Antlaşması imzalandı."
-      },
-      {
         "date": "10.12",
         "year": "1948",
         "text": "Birleşmiş Milletler İnsan Hakları Evrensel Beyannamesi kabul edildi."
       },
       {
-        "date": "12.12",
-        "year": "1929",
-        "text": "Başbakan İsmet İnönü, yerli malı kullanımını teşvik eden konuşmasını yaptı."
-      },
-      {
         "date": "18.03",
         "year": "1915",
         "text": "Çanakkale Deniz Zaferi kazanıldı."
-      },
-      {
-        "date": "23.04",
-        "year": "1920",
-        "text": "Türkiye Büyük Millet Meclisi Ankara'da açıldı."
-      },
-      {
-        "date": "19.05",
-        "year": "1919",
-        "text": "Gazi Mustafa Kemal Atatürk Samsun'a çıkarak Millî Mücadele'yi başlattı."
       },
       {
         "date": "29.05",
@@ -1577,16 +1542,6 @@
         "date": "29.10",
         "year": "1923",
         "text": "Türkiye Büyük Millet Meclisi'nde Cumhuriyet ilan edildi."
-      },
-      {
-        "date": "10.11",
-        "year": "1938",
-        "text": "Türkiye Cumhuriyeti'nin kurucusu Gazi Mustafa Kemal Atatürk ebediyete intikal etti."
-      },
-      {
-        "date": "24.11",
-        "year": "1928",
-        "text": "Millet Mektepleri açıldı ve Mustafa Kemal Atatürk'e Başöğretmen unvanı verildi."
       }
     ]
   },
@@ -1613,6 +1568,12 @@
       "name": "RAMAZAN",
       "dateTime": "2027-01-08T10:00",
       "color": "blue"
+    },
+    {
+      "id": "exam_3",
+      "name": "2.Yazılı Sınavlar",
+      "dateTime": "2027-06-19T10:00",
+      "color": "emerald"
     }
   ],
   "customModule": {
@@ -1629,18 +1590,25 @@
       "color": "purple"
     }
   ],
-  "activeTemplateId": "tpl-1797509582815",
+  "activeTemplateId": "custom",
   "layout": {
     "left": {
       "visible": true,
       "width": 15,
-      "rotating": false,
+      "rotating": true,
       "pages": [
         {
           "slots": [
             "schedule",
             "none",
             "none"
+          ]
+        },
+        {
+          "slots": [
+            "exam_2",
+            "exam",
+            "exam_3"
           ]
         }
       ]
@@ -1750,6 +1718,75 @@
     }
   ],
   "recentTemplates": [
+    {
+      "id": "rec-1797572620262",
+      "savedAt": "18.12 08:43",
+      "themeName": "Kurumsal Lacivert",
+      "layout": {
+        "left": {
+          "visible": true,
+          "width": 15,
+          "rotating": true,
+          "pages": [
+            {
+              "slots": [
+                "schedule",
+                "none",
+                "none"
+              ]
+            },
+            {
+              "slots": [
+                "exam_2",
+                "exam",
+                "exam_3"
+              ]
+            }
+          ]
+        },
+        "center": {
+          "visible": true,
+          "rotating": true,
+          "orientation": "vertical",
+          "pages": [
+            {
+              "slots": [
+                "slider",
+                "none",
+                "none"
+              ]
+            }
+          ]
+        },
+        "right": {
+          "visible": true,
+          "width": 24,
+          "rotating": true,
+          "pages": [
+            {
+              "slots": [
+                "ayethadis",
+                "prayer",
+                "none"
+              ]
+            },
+            {
+              "slots": [
+                "duty",
+                "none",
+                "none"
+              ]
+            }
+          ]
+        },
+        "footer": {
+          "visible": true,
+          "height": 10
+        }
+      },
+      "theme": "kurumsal-lacivert",
+      "headerTitleSize": 115
+    },
     {
       "id": "rec-1797509522255",
       "savedAt": "17.12 15:12",
@@ -1881,6 +1918,6 @@
     "day": 1,
     "time": "10:25"
   },
-  "_updatedAt": 1797511131288,
+  "_updatedAt": 1797573691093,
   "_templatesExplicit": true
 }
