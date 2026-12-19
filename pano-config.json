@@ -3215,8 +3215,8 @@
   "activeTemplateId": "custom",
   "layout": {
     "left": {
-      "visible": true,
-      "width": 18,
+      "visible": false,
+      "width": 20,
       "rotating": true,
       "pages": [
         {
@@ -3242,7 +3242,7 @@
       "pages": [
         {
           "slots": [
-            "custom",
+            "slider",
             "none",
             "none"
           ]
@@ -3250,7 +3250,7 @@
       ]
     },
     "right": {
-      "visible": true,
+      "visible": false,
       "width": 24,
       "rotating": true,
       "pages": [
@@ -3278,7 +3278,7 @@
       ]
     },
     "footer": {
-      "visible": true,
+      "visible": false,
       "height": 10
     }
   },
@@ -3416,6 +3416,164 @@
     }
   ],
   "recentTemplates": [
+    {
+      "id": "rec-1797663396900",
+      "savedAt": "19.12 09:56",
+      "themeName": "Kurumsal Lacivert",
+      "layout": {
+        "left": {
+          "visible": false,
+          "width": 20,
+          "rotating": true,
+          "pages": [
+            {
+              "slots": [
+                "schedule",
+                "none",
+                "none"
+              ]
+            },
+            {
+              "slots": [
+                "exam_2",
+                "exam",
+                "exam_3"
+              ]
+            }
+          ]
+        },
+        "center": {
+          "visible": true,
+          "rotating": true,
+          "orientation": "vertical",
+          "pages": [
+            {
+              "slots": [
+                "slider",
+                "none",
+                "none"
+              ]
+            }
+          ]
+        },
+        "right": {
+          "visible": false,
+          "width": 24,
+          "rotating": true,
+          "pages": [
+            {
+              "slots": [
+                "ayethadis",
+                "prayer",
+                "none"
+              ]
+            },
+            {
+              "slots": [
+                "duty",
+                "birthdays",
+                "none"
+              ]
+            },
+            {
+              "slots": [
+                "weather",
+                "news",
+                "none"
+              ]
+            }
+          ]
+        },
+        "footer": {
+          "visible": false,
+          "height": 10
+        }
+      },
+      "theme": "kurumsal-lacivert",
+      "headerTitleSize": 115,
+      "headerTitleFont": "theme",
+      "headerClockFont": "theme",
+      "headerDateFont": "theme"
+    },
+    {
+      "id": "rec-1797663224018",
+      "savedAt": "19.12 09:53",
+      "themeName": "Kurumsal Lacivert",
+      "layout": {
+        "left": {
+          "visible": true,
+          "width": 18,
+          "rotating": true,
+          "pages": [
+            {
+              "slots": [
+                "schedule",
+                "none",
+                "none"
+              ]
+            },
+            {
+              "slots": [
+                "exam_2",
+                "exam",
+                "exam_3"
+              ]
+            }
+          ]
+        },
+        "center": {
+          "visible": true,
+          "rotating": true,
+          "orientation": "vertical",
+          "pages": [
+            {
+              "slots": [
+                "slider",
+                "none",
+                "none"
+              ]
+            }
+          ]
+        },
+        "right": {
+          "visible": true,
+          "width": 24,
+          "rotating": true,
+          "pages": [
+            {
+              "slots": [
+                "ayethadis",
+                "prayer",
+                "none"
+              ]
+            },
+            {
+              "slots": [
+                "duty",
+                "birthdays",
+                "none"
+              ]
+            },
+            {
+              "slots": [
+                "weather",
+                "news",
+                "none"
+              ]
+            }
+          ]
+        },
+        "footer": {
+          "visible": true,
+          "height": 10
+        }
+      },
+      "theme": "kurumsal-lacivert",
+      "headerTitleSize": 115,
+      "headerTitleFont": "theme",
+      "headerClockFont": "theme",
+      "headerDateFont": "theme"
+    },
     {
       "id": "rec-1797663023683",
       "savedAt": "19.12 09:50",
@@ -3652,164 +3810,6 @@
       "headerTitleFont": "theme",
       "headerClockFont": "theme",
       "headerDateFont": "theme"
-    },
-    {
-      "id": "rec-1797616355575",
-      "savedAt": "18.12 20:52",
-      "themeName": "✨ Akıllı İHL (Otomatik)",
-      "layout": {
-        "left": {
-          "visible": true,
-          "width": 18,
-          "rotating": true,
-          "pages": [
-            {
-              "slots": [
-                "schedule",
-                "none",
-                "none"
-              ]
-            },
-            {
-              "slots": [
-                "exam_2",
-                "exam",
-                "exam_3"
-              ]
-            }
-          ]
-        },
-        "center": {
-          "visible": true,
-          "rotating": true,
-          "orientation": "vertical",
-          "pages": [
-            {
-              "slots": [
-                "custom",
-                "none",
-                "none"
-              ]
-            }
-          ]
-        },
-        "right": {
-          "visible": true,
-          "width": 24,
-          "rotating": true,
-          "pages": [
-            {
-              "slots": [
-                "ayethadis",
-                "prayer",
-                "none"
-              ]
-            },
-            {
-              "slots": [
-                "duty",
-                "birthdays",
-                "none"
-              ]
-            },
-            {
-              "slots": [
-                "weather",
-                "news",
-                "none"
-              ]
-            }
-          ]
-        },
-        "footer": {
-          "visible": true,
-          "height": 10
-        }
-      },
-      "theme": "auto-smart",
-      "headerTitleSize": 115,
-      "headerTitleFont": "theme",
-      "headerClockFont": "theme",
-      "headerDateFont": "theme"
-    },
-    {
-      "id": "rec-1797615896005",
-      "savedAt": "18.12 20:44",
-      "themeName": "Klasik LCD Pano",
-      "layout": {
-        "left": {
-          "visible": true,
-          "width": 18,
-          "rotating": true,
-          "pages": [
-            {
-              "slots": [
-                "schedule",
-                "none",
-                "none"
-              ]
-            },
-            {
-              "slots": [
-                "exam_2",
-                "exam",
-                "exam_3"
-              ]
-            }
-          ]
-        },
-        "center": {
-          "visible": true,
-          "rotating": true,
-          "orientation": "vertical",
-          "pages": [
-            {
-              "slots": [
-                "custom",
-                "none",
-                "none"
-              ]
-            }
-          ]
-        },
-        "right": {
-          "visible": true,
-          "width": 24,
-          "rotating": true,
-          "pages": [
-            {
-              "slots": [
-                "ayethadis",
-                "prayer",
-                "none"
-              ]
-            },
-            {
-              "slots": [
-                "duty",
-                "birthdays",
-                "none"
-              ]
-            },
-            {
-              "slots": [
-                "weather",
-                "news",
-                "none"
-              ]
-            }
-          ]
-        },
-        "footer": {
-          "visible": true,
-          "height": 10
-        }
-      },
-      "theme": "classic",
-      "headerTitleSize": 115,
-      "headerTitleFont": "theme",
-      "headerClockFont": "theme",
-      "headerDateFont": "theme"
     }
   ],
   "smartTheme": {
@@ -3846,6 +3846,6 @@
     "day": 1,
     "time": "10:25"
   },
-  "_updatedAt": 1797663207695,
+  "_updatedAt": 1797663396900,
   "_templatesExplicit": true
 }
