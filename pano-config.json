@@ -1204,6 +1204,19 @@
       "youtubeUrl": "yhNR8lBuSJQ",
       "youtubeMuted": true,
       "youtubeNoCookie": false
+    },
+    {
+      "id": "slider_2",
+      "name": "Slayt Alanı 2",
+      "source": "media",
+      "speed": 5,
+      "animation": "cube",
+      "fit": "fill",
+      "webUrls": [],
+      "iframeUrl": "",
+      "youtubeUrl": "",
+      "youtubeMuted": true,
+      "youtubeNoCookie": false
     }
   ],
   "ayetHadis": {
@@ -3860,6 +3873,6 @@
     "day": 1,
     "time": "10:25"
   },
-  "_updatedAt": 1797663459442,
+  "_updatedAt": 1797663581664,
   "_templatesExplicit": true
 }
