@@ -2,9 +2,6 @@
   "general": {
     "schoolName": "ISPARTA ANADOLU İMAM HATİP LİSESİ",
     "headerTitleSize": 115,
-    "headerTitleFont": "theme",
-    "headerClockFont": "theme",
-    "headerDateFont": "theme",
     "settingsMenuDir": "vertical",
     "logoMode": "emblem",
     "logoUrl": "",
@@ -15,7 +12,6 @@
     "timeFormat": "LT",
     "showHeaderHijri": true,
     "hijriOffset": 0,
-    "autoInternetTime": true,
     "marqueeText": "ISPARTA ANADOLU İMAM HATİP LİSESİ — Başarılı ve verimli bir eğitim günü dileriz.",
     "marqueeIncludeCustom": true,
     "marqueeIncludeAyetHadis": true,
@@ -23,9 +19,7 @@
     "marqueeIncludeTodayHistory": true,
     "autoFullscreen": false,
     "autoFullscreenDelay": 5,
-    "autoUpdateReload": true,
-    "autoUpdateMinutes": 3,
-    "marqueeSpeed": 1,
+    "marqueeSpeed": 10,
     "marqueeSize": 7,
     "marqueeColorMode": "theme",
     "marqueeColor": "#d8000c",
@@ -44,10 +38,16 @@
     "examFontSize": 2,
     "specialDaysFontSize": 2,
     "todayHistoryFontSize": 2,
-    "birthdaysFontSize": 3,
     "trtCategory": "egitim",
     "weatherProvince": "32",
-    "weatherDisplay": "ISPARTA"
+    "weatherDisplay": "ISPARTA",
+    "headerTitleFont": "theme",
+    "headerClockFont": "theme",
+    "headerDateFont": "theme",
+    "autoInternetTime": true,
+    "autoUpdateReload": true,
+    "autoUpdateMinutes": 3,
+    "birthdaysFontSize": 3
   },
   "lessonTimes": {
     "mode": "normal",
@@ -3844,6 +3844,19 @@
       "headerDateFont": "theme"
     }
   ],
+  "cloud": {
+    "adminPin": "",
+    "rtdbUrl": "",
+    "ghOwner": "bilisimdersi-star",
+    "ghRepo": "okul-panosu",
+    "ghBranch": "main",
+    "ghFile": "pano-config.json"
+  },
+  "sim": {
+    "enabled": false,
+    "day": 1,
+    "time": "10:25"
+  },
   "smartTheme": {
     "timeOfDay": true,
     "dayOfWeek": true,
@@ -3865,19 +3878,6 @@
       "PAZ": "auto"
     }
   },
-  "cloud": {
-    "adminPin": "",
-    "rtdbUrl": "",
-    "ghOwner": "bilisimdersi-star",
-    "ghRepo": "okul-panosu",
-    "ghBranch": "main",
-    "ghFile": "pano-config.json"
-  },
-  "sim": {
-    "enabled": false,
-    "day": 1,
-    "time": "10:25"
-  },
-  "_updatedAt": 1797676313151,
+  "_updatedAt": 1797680687425,
   "_templatesExplicit": true
 }
