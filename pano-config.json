@@ -3474,7 +3474,7 @@
   "customModule": {
     "id": "custom",
     "title": "Özel Modül",
-    "html": "<p style=\"text-align: center; \"><b style=\"color: rgb(203, 11, 11);\"><span style=\"font-size: 14px;\"><span style=\"font-size: 20px;\"><span style=\"font-size: 46px;\"><span style=\"font-size: 30px;\"><span style=\"font-size: 38px;\"></span></span></span></span></span></b></p><span style=\"font-size: 16px;\"><span style=\"font-size: 20px;\"><span style=\"font-size: 12px;\"><p style=\"text-align: center; \"><b style=\"color: rgb(203, 11, 11);\"><span style=\"font-size: 14px;\"><span style=\"font-size: 20px;\"><span style=\"font-size: 46px;\"><span style=\"font-size: 30px;\"><span style=\"font-size: 38px;\">İSTİKLÂL MARŞI</span></span></span></span></span></b></p><p style=\"text-align: center; \"></p><span style=\"font-size: 12px;\"><p style=\"text-align: center; \">&nbsp;<span style=\"color: rgb(16, 15, 15); font-weight: bold; font-size: 24px;\">Korkma, sönmez bu şafaklarda yüzen al sancak;&nbsp;</span></p><span style=\"font-size: 24px;\"><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\">Sönmeden yurdumun üstünde tüten en son ocak.&nbsp;</span></p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\">O benim milletimin yıldızıdır, parlayacak;&nbsp;</span></p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\">O benimdir, o benim milletimindir ancak.&nbsp;</span></p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\"><br></span></p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\">Çatma, kurban olayım çehreni ey nazlı hilâl!&nbsp;</span></p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\">Kahraman ırkıma bir gül… ne bu şiddet bu celâl?&nbsp;</span></p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\">Sana olmaz dökülen kanlarımız sonra helâl,&nbsp;</span></p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\">Hakkıdır, Hakk’a tapan, milletimin istiklâl.&nbsp;</span></p></span></span><span style=\"font-size: 24px;\"><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\"></span></p></span></span></span></span><span style=\"font-size: 24px;\"><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\"></span></p></span><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\"></span></p>",
+    "html": "<p style=\"text-align: center; \"><b style=\"color: rgb(203, 11, 11);\"><span style=\"font-size: 14px;\"><span style=\"font-size: 20px;\"><span style=\"font-size: 46px;\"><span style=\"font-size: 30px;\"><span style=\"font-size: 38px;\"></span></span></span></span></span></b></p><span style=\"font-size: 16px;\"><span style=\"font-size: 20px;\"><span style=\"font-size: 12px;\"><p style=\"text-align: center; \"><b style=\"color: rgb(203, 11, 11);\"><span style=\"font-size: 14px;\"><span style=\"font-size: 20px;\"><span style=\"font-size: 46px;\"><span style=\"font-size: 30px;\"><span style=\"font-size: 38px;\">İSTİKLÂL MARŞI</span></span></span></span></span></b></p><p style=\"text-align: center; \"></p><span style=\"font-size: 12px;\"><b><p style=\"text-align: center; \">&nbsp;<span style=\"color: rgb(16, 15, 15); font-size: 24px;\">Korkma, sönmez bu şafaklarda yüzen al sancak;&nbsp;</span></p><span style=\"font-size: 24px;\"><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15);\">Sönmeden yurdumun üstünde tüten en son ocak.&nbsp;</span></p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15);\">O benim milletimin yıldızıdır, parlayacak;&nbsp;</span></p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15);\">O benimdir, o benim milletimindir ancak.&nbsp;</span></p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15);\"><br></span></p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15);\">Çatma, kurban olayım çehreni ey nazlı hilâl!&nbsp;</span></p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15);\">Kahraman ırkıma bir gül… ne bu şiddet bu celâl?&nbsp;</span></p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15);\">Sana olmaz dökülen kanlarımız sonra helâl,&nbsp;</span></p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15);\">Hakkıdır, Hakk’a tapan, milletimin istiklâl.&nbsp;</span></p></span></b></span><span style=\"font-size: 24px;\"><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\"></span></p></span></span></span></span><span style=\"font-size: 24px;\"><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\"></span></p></span><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\"></span></p>",
     "color": "purple",
     "textColor": "",
     "fontSize": 60,
@@ -3484,7 +3484,7 @@
     {
       "id": "custom",
       "title": "Özel Modül",
-      "html": "<p style=\"text-align: center; \"><b style=\"color: rgb(203, 11, 11);\"><span style=\"font-size: 14px;\"><span style=\"font-size: 20px;\"><span style=\"font-size: 46px;\"><span style=\"font-size: 30px;\"><span style=\"font-size: 38px;\"></span></span></span></span></span></b></p><span style=\"font-size: 16px;\"><span style=\"font-size: 20px;\"><span style=\"font-size: 12px;\"><p style=\"text-align: center; \"><b style=\"color: rgb(203, 11, 11);\"><span style=\"font-size: 14px;\"><span style=\"font-size: 20px;\"><span style=\"font-size: 46px;\"><span style=\"font-size: 30px;\"><span style=\"font-size: 38px;\">İSTİKLÂL MARŞI</span></span></span></span></span></b></p><p style=\"text-align: center; \"></p><span style=\"font-size: 12px;\"><p style=\"text-align: center; \">&nbsp;<span style=\"color: rgb(16, 15, 15); font-weight: bold; font-size: 24px;\">Korkma, sönmez bu şafaklarda yüzen al sancak;&nbsp;</span></p><span style=\"font-size: 24px;\"><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\">Sönmeden yurdumun üstünde tüten en son ocak.&nbsp;</span></p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\">O benim milletimin yıldızıdır, parlayacak;&nbsp;</span></p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\">O benimdir, o benim milletimindir ancak.&nbsp;</span></p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\"><br></span></p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\">Çatma, kurban olayım çehreni ey nazlı hilâl!&nbsp;</span></p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\">Kahraman ırkıma bir gül… ne bu şiddet bu celâl?&nbsp;</span></p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\">Sana olmaz dökülen kanlarımız sonra helâl,&nbsp;</span></p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\">Hakkıdır, Hakk’a tapan, milletimin istiklâl.&nbsp;</span></p></span></span><span style=\"font-size: 24px;\"><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\"></span></p></span></span></span></span><span style=\"font-size: 24px;\"><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\"></span></p></span><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\"></span></p>",
+      "html": "<p style=\"text-align: center; \"><b style=\"color: rgb(203, 11, 11);\"><span style=\"font-size: 14px;\"><span style=\"font-size: 20px;\"><span style=\"font-size: 46px;\"><span style=\"font-size: 30px;\"><span style=\"font-size: 38px;\"></span></span></span></span></span></b></p><span style=\"font-size: 16px;\"><span style=\"font-size: 20px;\"><span style=\"font-size: 12px;\"><p style=\"text-align: center; \"><b style=\"color: rgb(203, 11, 11);\"><span style=\"font-size: 14px;\"><span style=\"font-size: 20px;\"><span style=\"font-size: 46px;\"><span style=\"font-size: 30px;\"><span style=\"font-size: 38px;\">İSTİKLÂL MARŞI</span></span></span></span></span></b></p><p style=\"text-align: center; \"></p><span style=\"font-size: 12px;\"><b><p style=\"text-align: center; \">&nbsp;<span style=\"color: rgb(16, 15, 15); font-size: 24px;\">Korkma, sönmez bu şafaklarda yüzen al sancak;&nbsp;</span></p><span style=\"font-size: 24px;\"><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15);\">Sönmeden yurdumun üstünde tüten en son ocak.&nbsp;</span></p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15);\">O benim milletimin yıldızıdır, parlayacak;&nbsp;</span></p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15);\">O benimdir, o benim milletimindir ancak.&nbsp;</span></p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15);\"><br></span></p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15);\">Çatma, kurban olayım çehreni ey nazlı hilâl!&nbsp;</span></p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15);\">Kahraman ırkıma bir gül… ne bu şiddet bu celâl?&nbsp;</span></p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15);\">Sana olmaz dökülen kanlarımız sonra helâl,&nbsp;</span></p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15);\">Hakkıdır, Hakk’a tapan, milletimin istiklâl.&nbsp;</span></p></span></b></span><span style=\"font-size: 24px;\"><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\"></span></p></span></span></span></span><span style=\"font-size: 24px;\"><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\"></span></p></span><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\"></span></p>",
       "color": "purple",
       "textColor": "",
       "fontSize": 60,
@@ -3495,7 +3495,7 @@
   "layout": {
     "left": {
       "visible": true,
-      "width": 24,
+      "width": 18,
       "rotating": true,
       "pages": [
         {
@@ -3538,7 +3538,7 @@
     },
     "right": {
       "visible": true,
-      "width": 24,
+      "width": 20,
       "rotating": true,
       "pages": [
         {
@@ -3703,6 +3703,93 @@
     }
   ],
   "recentTemplates": [
+    {
+      "id": "rec-1797718416615",
+      "savedAt": "20.12 01:13",
+      "themeName": "Kurumsal Lacivert",
+      "layout": {
+        "left": {
+          "visible": true,
+          "width": 18,
+          "rotating": true,
+          "pages": [
+            {
+              "slots": [
+                "schedule",
+                "none",
+                "none"
+              ]
+            },
+            {
+              "slots": [
+                "exam_2",
+                "exam_2",
+                "exam_3"
+              ]
+            },
+            {
+              "slots": [
+                "birthdays_week",
+                "custom",
+                "none"
+              ]
+            }
+          ],
+          "orientation": "vertical"
+        },
+        "center": {
+          "visible": true,
+          "rotating": true,
+          "orientation": "vertical",
+          "pages": [
+            {
+              "slots": [
+                "slider_2",
+                "none",
+                "none"
+              ]
+            }
+          ]
+        },
+        "right": {
+          "visible": true,
+          "width": 20,
+          "rotating": true,
+          "pages": [
+            {
+              "slots": [
+                "ayethadis",
+                "prayer",
+                "none"
+              ]
+            },
+            {
+              "slots": [
+                "duty",
+                "none",
+                "none"
+              ]
+            },
+            {
+              "slots": [
+                "weather",
+                "news",
+                "none"
+              ]
+            }
+          ]
+        },
+        "footer": {
+          "visible": true,
+          "height": 10
+        }
+      },
+      "theme": "kurumsal-lacivert",
+      "headerTitleSize": 115,
+      "headerTitleFont": "theme",
+      "headerClockFont": "theme",
+      "headerDateFont": "theme"
+    },
     {
       "id": "rec-1797718318269",
       "savedAt": "20.12 01:11",
@@ -4050,93 +4137,6 @@
       "headerTitleFont": "theme",
       "headerClockFont": "theme",
       "headerDateFont": "theme"
-    },
-    {
-      "id": "rec-1797717638454",
-      "savedAt": "20.12 01:00",
-      "themeName": "Kurumsal Lacivert",
-      "layout": {
-        "left": {
-          "visible": true,
-          "width": 20,
-          "rotating": true,
-          "pages": [
-            {
-              "slots": [
-                "schedule",
-                "none",
-                "custom"
-              ]
-            },
-            {
-              "slots": [
-                "exam_2",
-                "exam_2",
-                "exam_3"
-              ]
-            },
-            {
-              "slots": [
-                "birthdays_week",
-                "none",
-                "none"
-              ]
-            }
-          ],
-          "orientation": "vertical"
-        },
-        "center": {
-          "visible": true,
-          "rotating": true,
-          "orientation": "vertical",
-          "pages": [
-            {
-              "slots": [
-                "slider_2",
-                "none",
-                "none"
-              ]
-            }
-          ]
-        },
-        "right": {
-          "visible": true,
-          "width": 24,
-          "rotating": true,
-          "pages": [
-            {
-              "slots": [
-                "ayethadis",
-                "prayer",
-                "none"
-              ]
-            },
-            {
-              "slots": [
-                "duty",
-                "birthdays_10days",
-                "none"
-              ]
-            },
-            {
-              "slots": [
-                "weather",
-                "news",
-                "none"
-              ]
-            }
-          ]
-        },
-        "footer": {
-          "visible": true,
-          "height": 10
-        }
-      },
-      "theme": "kurumsal-lacivert",
-      "headerTitleSize": 115,
-      "headerTitleFont": "theme",
-      "headerClockFont": "theme",
-      "headerDateFont": "theme"
     }
   ],
   "smartTheme": {
@@ -4173,6 +4173,6 @@
     "day": 1,
     "time": "10:25"
   },
-  "_updatedAt": 1797718318270,
+  "_updatedAt": 1797718416615,
   "_templatesExplicit": true
 }
