@@ -8,7 +8,7 @@
     "settingsMenuDir": "vertical",
     "logoMode": "emblem",
     "logoUrl": "",
-    "theme": "auto-smart",
+    "theme": "classic",
     "autoFit": true,
     "globalFontScale": 100,
     "dateFormat": "ddd, ll",
@@ -3417,6 +3417,85 @@
   ],
   "recentTemplates": [
     {
+      "id": "rec-1797663016173",
+      "savedAt": "19.12 09:50",
+      "themeName": "Klasik LCD Pano",
+      "layout": {
+        "left": {
+          "visible": true,
+          "width": 18,
+          "rotating": true,
+          "pages": [
+            {
+              "slots": [
+                "schedule",
+                "none",
+                "none"
+              ]
+            },
+            {
+              "slots": [
+                "exam_2",
+                "exam",
+                "exam_3"
+              ]
+            }
+          ]
+        },
+        "center": {
+          "visible": true,
+          "rotating": true,
+          "orientation": "vertical",
+          "pages": [
+            {
+              "slots": [
+                "custom",
+                "none",
+                "none"
+              ]
+            }
+          ]
+        },
+        "right": {
+          "visible": true,
+          "width": 24,
+          "rotating": true,
+          "pages": [
+            {
+              "slots": [
+                "ayethadis",
+                "prayer",
+                "none"
+              ]
+            },
+            {
+              "slots": [
+                "duty",
+                "birthdays",
+                "none"
+              ]
+            },
+            {
+              "slots": [
+                "weather",
+                "news",
+                "none"
+              ]
+            }
+          ]
+        },
+        "footer": {
+          "visible": true,
+          "height": 10
+        }
+      },
+      "theme": "classic",
+      "headerTitleSize": 115,
+      "headerTitleFont": "theme",
+      "headerClockFont": "theme",
+      "headerDateFont": "theme"
+    },
+    {
       "id": "rec-1797616355575",
       "savedAt": "18.12 20:52",
       "themeName": "✨ Akıllı İHL (Otomatik)",
@@ -3725,82 +3804,6 @@
       },
       "theme": "minimal-aydinlik",
       "headerTitleSize": 115
-    },
-    {
-      "id": "rec-1797610539163",
-      "savedAt": "18.12 19:15",
-      "themeName": "Bordo & Turkuaz",
-      "layout": {
-        "left": {
-          "visible": true,
-          "width": 15,
-          "rotating": true,
-          "pages": [
-            {
-              "slots": [
-                "schedule",
-                "none",
-                "none"
-              ]
-            },
-            {
-              "slots": [
-                "exam_2",
-                "exam",
-                "exam_3"
-              ]
-            }
-          ]
-        },
-        "center": {
-          "visible": true,
-          "rotating": true,
-          "orientation": "vertical",
-          "pages": [
-            {
-              "slots": [
-                "custom",
-                "none",
-                "none"
-              ]
-            }
-          ]
-        },
-        "right": {
-          "visible": true,
-          "width": 24,
-          "rotating": true,
-          "pages": [
-            {
-              "slots": [
-                "ayethadis",
-                "prayer",
-                "none"
-              ]
-            },
-            {
-              "slots": [
-                "duty",
-                "birthdays",
-                "none"
-              ]
-            },
-            {
-              "slots": [
-                "weather",
-                "news",
-                "none"
-              ]
-            }
-          ]
-        },
-        "footer": {
-          "visible": true,
-          "height": 10
-        }
-      },
-      "theme": "bordo-turkuaz",
-      "headerTitleSize": 115
     }
   ],
   "smartTheme": {
@@ -3837,6 +3840,6 @@
     "day": 1,
     "time": "10:25"
   },
-  "_updatedAt": 1797620634296,
+  "_updatedAt": 1797663016173,
   "_templatesExplicit": true
 }
