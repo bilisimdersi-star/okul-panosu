@@ -40,7 +40,7 @@
     "dutyFontSize": 2,
     "scheduleFontSize": 3,
     "ayetHadisFontSize": 2,
-    "customFontSize": 2,
+    "customFontSize": 1,
     "examFontSize": 2,
     "specialDaysFontSize": 2,
     "todayHistoryFontSize": 2,
@@ -3262,7 +3262,7 @@
       "pages": [
         {
           "slots": [
-            "slider",
+            "slider_2",
             "none",
             "none"
           ]
@@ -3436,6 +3436,92 @@
     }
   ],
   "recentTemplates": [
+    {
+      "id": "rec-1797663595381",
+      "savedAt": "19.12 09:59",
+      "themeName": "Kurumsal Lacivert",
+      "layout": {
+        "left": {
+          "visible": true,
+          "width": 20,
+          "rotating": true,
+          "pages": [
+            {
+              "slots": [
+                "schedule",
+                "none",
+                "none"
+              ]
+            },
+            {
+              "slots": [
+                "exam_2",
+                "exam",
+                "exam_3"
+              ]
+            },
+            {
+              "slots": [
+                "custom",
+                "birthdays",
+                "none"
+              ]
+            }
+          ]
+        },
+        "center": {
+          "visible": true,
+          "rotating": true,
+          "orientation": "vertical",
+          "pages": [
+            {
+              "slots": [
+                "slider_2",
+                "none",
+                "none"
+              ]
+            }
+          ]
+        },
+        "right": {
+          "visible": true,
+          "width": 24,
+          "rotating": true,
+          "pages": [
+            {
+              "slots": [
+                "ayethadis",
+                "prayer",
+                "none"
+              ]
+            },
+            {
+              "slots": [
+                "duty",
+                "birthdays",
+                "none"
+              ]
+            },
+            {
+              "slots": [
+                "weather",
+                "news",
+                "none"
+              ]
+            }
+          ]
+        },
+        "footer": {
+          "visible": true,
+          "height": 10
+        }
+      },
+      "theme": "kurumsal-lacivert",
+      "headerTitleSize": 115,
+      "headerTitleFont": "theme",
+      "headerClockFont": "theme",
+      "headerDateFont": "theme"
+    },
     {
       "id": "rec-1797663459442",
       "savedAt": "19.12 09:57",
@@ -3758,85 +3844,6 @@
       "headerTitleFont": "theme",
       "headerClockFont": "theme",
       "headerDateFont": "theme"
-    },
-    {
-      "id": "rec-1797663020734",
-      "savedAt": "19.12 09:50",
-      "themeName": "Modern Koyu",
-      "layout": {
-        "left": {
-          "visible": true,
-          "width": 18,
-          "rotating": true,
-          "pages": [
-            {
-              "slots": [
-                "schedule",
-                "none",
-                "none"
-              ]
-            },
-            {
-              "slots": [
-                "exam_2",
-                "exam",
-                "exam_3"
-              ]
-            }
-          ]
-        },
-        "center": {
-          "visible": true,
-          "rotating": true,
-          "orientation": "vertical",
-          "pages": [
-            {
-              "slots": [
-                "custom",
-                "none",
-                "none"
-              ]
-            }
-          ]
-        },
-        "right": {
-          "visible": true,
-          "width": 24,
-          "rotating": true,
-          "pages": [
-            {
-              "slots": [
-                "ayethadis",
-                "prayer",
-                "none"
-              ]
-            },
-            {
-              "slots": [
-                "duty",
-                "birthdays",
-                "none"
-              ]
-            },
-            {
-              "slots": [
-                "weather",
-                "news",
-                "none"
-              ]
-            }
-          ]
-        },
-        "footer": {
-          "visible": true,
-          "height": 10
-        }
-      },
-      "theme": "modern-dark",
-      "headerTitleSize": 115,
-      "headerTitleFont": "theme",
-      "headerClockFont": "theme",
-      "headerDateFont": "theme"
     }
   ],
   "smartTheme": {
@@ -3873,6 +3880,6 @@
     "day": 1,
     "time": "10:25"
   },
-  "_updatedAt": 1797663581664,
+  "_updatedAt": 1797674405876,
   "_templatesExplicit": true
 }
