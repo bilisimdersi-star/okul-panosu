@@ -1100,8 +1100,8 @@
       "ZEMİN",
       "1. KAT",
       "2. KAT",
-      "BAHÇE ÖN KAPI / PANSİYON ARKASI",
-      "BAHÇE ORTASI / TOP SAHASI-KANTİN",
+      "BAHÇE ÖN KAPI",
+      "BAHÇE ORTASI",
       "NÖBETÇİ MÜDÜR YARD."
     ],
     "rows": [
@@ -4573,6 +4573,6 @@
     "day": 1,
     "time": "10:25"
   },
-  "_updatedAt": 1797884373771,
+  "_updatedAt": 1797884449443,
   "_templatesExplicit": true
 }
