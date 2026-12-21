@@ -3766,7 +3766,7 @@
       "scrollMode": "always"
     }
   ],
-  "activeTemplateId": "tpl-1797718476482",
+  "activeTemplateId": "custom",
   "layout": {
     "left": {
       "visible": true,
@@ -3790,7 +3790,7 @@
         {
           "slots": [
             "birthdays_week",
-            "custom",
+            "none",
             "none"
           ]
         }
@@ -3826,7 +3826,7 @@
         {
           "slots": [
             "duty",
-            "none",
+            "birthdays_3days",
             "none"
           ]
         },
@@ -4065,6 +4065,93 @@
     }
   ],
   "recentTemplates": [
+    {
+      "id": "rec-1797883688773",
+      "savedAt": "21.12 23:08",
+      "themeName": "Kurumsal Lacivert",
+      "layout": {
+        "left": {
+          "visible": true,
+          "width": 18,
+          "rotating": true,
+          "pages": [
+            {
+              "slots": [
+                "schedule",
+                "none",
+                "none"
+              ]
+            },
+            {
+              "slots": [
+                "exam_2",
+                "exam_2",
+                "exam_3"
+              ]
+            },
+            {
+              "slots": [
+                "birthdays_week",
+                "none",
+                "none"
+              ]
+            }
+          ],
+          "orientation": "vertical"
+        },
+        "center": {
+          "visible": true,
+          "rotating": true,
+          "orientation": "vertical",
+          "pages": [
+            {
+              "slots": [
+                "slider_2",
+                "none",
+                "none"
+              ]
+            }
+          ]
+        },
+        "right": {
+          "visible": true,
+          "width": 20,
+          "rotating": true,
+          "pages": [
+            {
+              "slots": [
+                "ayethadis",
+                "prayer",
+                "none"
+              ]
+            },
+            {
+              "slots": [
+                "duty",
+                "birthdays_3days",
+                "none"
+              ]
+            },
+            {
+              "slots": [
+                "weather",
+                "news",
+                "none"
+              ]
+            }
+          ]
+        },
+        "footer": {
+          "visible": true,
+          "height": 10
+        }
+      },
+      "theme": "kurumsal-lacivert",
+      "headerTitleSize": 115,
+      "headerTitleFont": "theme",
+      "headerClockFont": "theme",
+      "headerDateFont": "theme"
+    },
     {
       "id": "rec-1797718416615",
       "savedAt": "20.12 01:13",
@@ -4412,93 +4499,6 @@
       "headerTitleFont": "theme",
       "headerClockFont": "theme",
       "headerDateFont": "theme"
-    },
-    {
-      "id": "rec-1797717651639",
-      "savedAt": "20.12 01:00",
-      "themeName": "Kurumsal Lacivert",
-      "layout": {
-        "left": {
-          "visible": true,
-          "width": 20,
-          "rotating": true,
-          "pages": [
-            {
-              "slots": [
-                "schedule",
-                "none",
-                "custom"
-              ]
-            },
-            {
-              "slots": [
-                "exam_2",
-                "exam_2",
-                "exam_3"
-              ]
-            },
-            {
-              "slots": [
-                "birthdays_week",
-                "none",
-                "none"
-              ]
-            }
-          ],
-          "orientation": "vertical"
-        },
-        "center": {
-          "visible": true,
-          "rotating": true,
-          "orientation": "vertical",
-          "pages": [
-            {
-              "slots": [
-                "slider_2",
-                "none",
-                "none"
-              ]
-            }
-          ]
-        },
-        "right": {
-          "visible": true,
-          "width": 24,
-          "rotating": true,
-          "pages": [
-            {
-              "slots": [
-                "ayethadis",
-                "prayer",
-                "none"
-              ]
-            },
-            {
-              "slots": [
-                "duty",
-                "none",
-                "none"
-              ]
-            },
-            {
-              "slots": [
-                "weather",
-                "news",
-                "none"
-              ]
-            }
-          ]
-        },
-        "footer": {
-          "visible": true,
-          "height": 10
-        }
-      },
-      "theme": "kurumsal-lacivert",
-      "headerTitleSize": 115,
-      "headerTitleFont": "theme",
-      "headerClockFont": "theme",
-      "headerDateFont": "theme"
     }
   ],
   "smartTheme": {
@@ -4535,6 +4535,6 @@
     "day": 1,
     "time": "10:25"
   },
-  "_updatedAt": 1797883329991,
+  "_updatedAt": 1797883688774,
   "_templatesExplicit": true
 }
