@@ -3744,6 +3744,12 @@
       "name": "2.Yazılı Sınavlar",
       "dateTime": "2027-01-04T10:00",
       "color": "emerald"
+    },
+    {
+      "id": "exam_4",
+      "name": "MİRAÇ KANDİLİ",
+      "dateTime": "2027-01-04T10:00",
+      "color": "red"
     }
   ],
   "customModule": {
@@ -3811,8 +3817,8 @@
       "pages": [
         {
           "slots": [
-            "ayethadis",
             "prayer",
+            "exam_4",
             "none"
           ]
         },
@@ -4139,6 +4145,86 @@
   ],
   "recentTemplates": [
     {
+      "id": "rec-1797884664810",
+      "savedAt": "21.12 23:24",
+      "themeName": "✨ Akıllı İHL (Otomatik)",
+      "layout": {
+        "left": {
+          "visible": true,
+          "width": 17,
+          "rotating": true,
+          "pages": [
+            {
+              "slots": [
+                "schedule",
+                "none",
+                "none"
+              ]
+            },
+            {
+              "slots": [
+                "exam_2",
+                "exam_2",
+                "exam_3"
+              ]
+            }
+          ],
+          "orientation": "vertical"
+        },
+        "center": {
+          "visible": true,
+          "rotating": true,
+          "orientation": "vertical",
+          "pages": [
+            {
+              "slots": [
+                "ayethadis",
+                "none",
+                "none"
+              ]
+            }
+          ]
+        },
+        "right": {
+          "visible": true,
+          "width": 22,
+          "rotating": true,
+          "pages": [
+            {
+              "slots": [
+                "prayer",
+                "exam_4",
+                "none"
+              ]
+            },
+            {
+              "slots": [
+                "duty",
+                "none",
+                "none"
+              ]
+            },
+            {
+              "slots": [
+                "weather",
+                "news",
+                "none"
+              ]
+            }
+          ]
+        },
+        "footer": {
+          "visible": true,
+          "height": 10
+        }
+      },
+      "theme": "auto-smart",
+      "headerTitleSize": 115,
+      "headerTitleFont": "theme",
+      "headerClockFont": "theme",
+      "headerDateFont": "theme"
+    },
+    {
       "id": "rec-1797884626482",
       "savedAt": "21.12 23:23",
       "themeName": "✨ Akıllı İHL (Otomatik)",
@@ -4457,86 +4543,6 @@
       "headerTitleFont": "theme",
       "headerClockFont": "theme",
       "headerDateFont": "theme"
-    },
-    {
-      "id": "rec-1797883938884",
-      "savedAt": "21.12 23:12",
-      "themeName": "Kurumsal Lacivert",
-      "layout": {
-        "left": {
-          "visible": true,
-          "width": 48,
-          "rotating": true,
-          "pages": [
-            {
-              "slots": [
-                "schedule",
-                "none",
-                "none"
-              ]
-            },
-            {
-              "slots": [
-                "exam_2",
-                "exam_2",
-                "exam_3"
-              ]
-            }
-          ],
-          "orientation": "vertical"
-        },
-        "center": {
-          "visible": false,
-          "rotating": true,
-          "orientation": "vertical",
-          "pages": [
-            {
-              "slots": [
-                "slider",
-                "none",
-                "none"
-              ]
-            }
-          ]
-        },
-        "right": {
-          "visible": true,
-          "width": 48,
-          "rotating": true,
-          "pages": [
-            {
-              "slots": [
-                "ayethadis",
-                "prayer",
-                "none"
-              ]
-            },
-            {
-              "slots": [
-                "duty",
-                "none",
-                "none"
-              ]
-            },
-            {
-              "slots": [
-                "weather",
-                "news",
-                "none"
-              ]
-            }
-          ]
-        },
-        "footer": {
-          "visible": true,
-          "height": 10
-        }
-      },
-      "theme": "kurumsal-lacivert",
-      "headerTitleSize": 115,
-      "headerTitleFont": "theme",
-      "headerClockFont": "theme",
-      "headerDateFont": "theme"
     }
   ],
   "smartTheme": {
@@ -4573,6 +4579,6 @@
     "day": 1,
     "time": "10:25"
   },
-  "_updatedAt": 1797884626482,
+  "_updatedAt": 1797884691274,
   "_templatesExplicit": true
 }
