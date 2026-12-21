@@ -255,9 +255,7 @@
         "COĞ/M.KÜÇÜKM",
         "KUR5/A.BULUT+N.GÜÇER",
         "TDB/N.GÜÇER"
-      ],
-      "CTS": [],
-      "PAZ": []
+      ]
     },
     "9-B": {
       "PTS": [
@@ -1374,11 +1372,11 @@
       "location": "NÖBETÇİ MÜDÜR YRD.",
       "locked": false,
       "days": {
-        "PTS": "GÜLİZAR YAĞMUR DÖNMEZ",
-        "SAL": "HİLMİ DÖNMEZ",
+        "PTS": "HİLMİ DÖNMEZ",
+        "SAL": "GÜLİZAR YAĞMUR DÖNMEZ",
         "ÇAR": "MUSTAFA KEMAL GÖZEL",
-        "PER": "GÜLİZAR YAĞMUR DÖNMEZ",
-        "CUM": "HİLMİ DÖNMEZ",
+        "PER": "HİLMİ DÖNMEZ",
+        "CUM": "GÜLİZAR YAĞMUR DÖNMEZ",
         "CTS": "",
         "PAZ": ""
       }
@@ -1387,11 +1385,11 @@
       "location": "BODRUM",
       "locked": false,
       "days": {
-        "PTS": "FERHAT ÇİFTÇİ",
-        "SAL": "MEHMET KÜÇÜKMUTLU",
-        "ÇAR": "HÜLYA TOKER",
-        "PER": "ZEKİYE ÖZKAN",
-        "CUM": "MÜNTEHA KURT",
+        "PTS": "EMRAH DOĞAN",
+        "SAL": "HÜLYA AYDOĞDU",
+        "ÇAR": "GÜLAY ÇİÇEK",
+        "PER": "NASUH GÜÇER",
+        "CUM": "AYŞE GÖNÜLSEVEN",
         "CTS": "",
         "PAZ": ""
       }
@@ -1400,11 +1398,11 @@
       "location": "ZEMİN",
       "locked": false,
       "days": {
-        "PTS": "MUSTAFA AVŞAR",
-        "SAL": "ÖZLEM ÇADIRCI",
-        "ÇAR": "ARZU ATEŞ",
-        "PER": "FATMA ÇINAR",
-        "CUM": "ALİYE KAYACAN",
+        "PTS": "FERHAT ÇİFTÇİ",
+        "SAL": "HÜLYA TOKER",
+        "ÇAR": "KEZİBAN CANKURT",
+        "PER": "EMİN KARAOSMAN",
+        "CUM": "MÜNTEHA KURT",
         "CTS": "",
         "PAZ": ""
       }
@@ -1413,11 +1411,11 @@
       "location": "1. KAT",
       "locked": false,
       "days": {
-        "PTS": "HALİL ÖZTÜRK",
-        "SAL": "HASAN METİN",
-        "ÇAR": "EMİN KARAOSMAN",
-        "PER": "BEKİR GÜLER",
-        "CUM": "MESUT İYİOL",
+        "PTS": "MUSTAFA AVŞAR",
+        "SAL": "ÖZLEM ÇADIRCI",
+        "ÇAR": "ARZU ATEŞ",
+        "PER": "FATMA ÇINAR",
+        "CUM": "",
         "CTS": "",
         "PAZ": ""
       }
@@ -1426,11 +1424,11 @@
       "location": "2. KAT",
       "locked": false,
       "days": {
-        "PTS": "AHMET KOÇAK",
-        "SAL": "MUHAMMED ALPER",
-        "ÇAR": "RAMAZAN YURT",
-        "PER": "KEZİBAN CANKURT",
-        "CUM": "FATMA ÇIKRIKÇIOĞLU",
+        "PTS": "HALİL ÖZTÜRK",
+        "SAL": "HASAN METİN",
+        "ÇAR": "MEHMET KÜÇÜKMUTLU",
+        "PER": "BEKİR GÜLER",
+        "CUM": "MESUT İYİOL",
         "CTS": "",
         "PAZ": ""
       }
@@ -1439,11 +1437,11 @@
       "location": "BAHÇE ÖN KAPI",
       "locked": false,
       "days": {
-        "PTS": "EMRAH DOĞAN",
-        "SAL": "AHMET BULUT",
-        "ÇAR": "TUBA OKTAR",
-        "PER": "GÖKHAN KÖSE",
-        "CUM": "",
+        "PTS": "AHMET KOÇAK",
+        "SAL": "MUHAMMED ALPER",
+        "ÇAR": "RAMAZAN YURT",
+        "PER": "KEZİBAN CANKURT",
+        "CUM": "ALİYE KAYACAN",
         "CTS": "",
         "PAZ": ""
       }
@@ -1453,10 +1451,10 @@
       "locked": false,
       "days": {
         "PTS": "YAVUZ BELKIS",
-        "SAL": "HÜLYA AYDOĞDU",
-        "ÇAR": "GÜLAY ÇİÇEK",
-        "PER": "NASUH GÜÇER",
-        "CUM": "AYŞE GÖNÜLSEVEN",
+        "SAL": "FATMA ÇIKRIKÇIOĞLU",
+        "ÇAR": "TUBA OKTAR",
+        "PER": "GÖKHAN KÖSE",
+        "CUM": "BAHAR KARABIYIK",
         "CTS": "",
         "PAZ": ""
       }
@@ -4537,6 +4535,6 @@
     "day": 1,
     "time": "10:25"
   },
-  "_updatedAt": 1797882943179,
+  "_updatedAt": 1797883329991,
   "_templatesExplicit": true
 }
