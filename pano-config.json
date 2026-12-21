@@ -1092,6 +1092,283 @@
       ]
     }
   },
+  "dutyMode": "calendar",
+  "dutyCalendar": {
+    "pinVicePrincipalFirst": false,
+    "showWeekBadge": false,
+    "noMatchMode": "next",
+    "locations": [
+      "BODRUM",
+      "ZEMİN",
+      "1. KAT",
+      "2. KAT",
+      "BAHÇE ÖN KAPI / PANSİYON ARKASI",
+      "BAHÇE ORTASI / TOP SAHASI-KANTİN",
+      "NÖBETÇİ MÜDÜR YARD."
+    ],
+    "rows": [
+      {
+        "date": "2026-12-21",
+        "weekNo": "52",
+        "duties": [
+          "EMRAH DOĞAN",
+          "FERHAT ÇİFTÇİ",
+          "MUSTAFA AVŞAR",
+          "HALİL ÖZTÜRK",
+          "AHMET KOÇAK",
+          "YAVUZ BELKIS",
+          "HİLMİ DÖNMEZ"
+        ]
+      },
+      {
+        "date": "2026-12-22",
+        "weekNo": "52",
+        "duties": [
+          "HÜLYA AYDOĞDU",
+          "HÜLYA TOKER",
+          "ÖZLEM ÇADIRCI",
+          "HASAN METİN",
+          "MUHAMMED ALPER",
+          "FATMA ÇIKRIKÇIOĞLU",
+          "GÜLİZAR YAĞMUR DÖNMEZ"
+        ]
+      },
+      {
+        "date": "2026-12-23",
+        "weekNo": "52",
+        "duties": [
+          "GÜLAY ÇİÇEK",
+          "KEZİBAN CANKURT",
+          "ARZU ATEŞ",
+          "MEHMET KÜÇÜKMUTLU",
+          "RAMAZAN YURT",
+          "TUBA OKTAR",
+          "MUSTAFA KEMAL GÖZEL"
+        ]
+      },
+      {
+        "date": "2026-12-24",
+        "weekNo": "52",
+        "duties": [
+          "NASUH GÜÇER",
+          "EMİN KARAOSMAN",
+          "FATMA ÇINAR",
+          "BEKİR GÜLER",
+          "KEZİBAN CANKURT",
+          "GÖKHAN KÖSE",
+          "HİLMİ DÖNMEZ"
+        ]
+      },
+      {
+        "date": "2026-12-25",
+        "weekNo": "52",
+        "duties": [
+          "AYŞE GÖNÜLSEVEN",
+          "MÜNTEHA KURT",
+          "",
+          "MESUT İYİOL",
+          "ALİYE KAYACAN",
+          "BAHAR KARABIYIK",
+          "GÜLİZAR YAĞMUR DÖNMEZ"
+        ]
+      },
+      {
+        "date": "2026-12-28",
+        "weekNo": "53",
+        "duties": [
+          "AHMET KOÇAK",
+          "EMRAH DOĞAN",
+          "FERHAT ÇİFTÇİ",
+          "MUSTAFA AVŞAR",
+          "HALİL ÖZTÜRK",
+          "YAVUZ BELKIS",
+          "HİLMİ DÖNMEZ"
+        ]
+      },
+      {
+        "date": "2026-12-29",
+        "weekNo": "53",
+        "duties": [
+          "FATMA ÇIKRIKÇIOĞLU",
+          "HÜLYA AYDOĞDU",
+          "HÜLYA TOKER",
+          "ÖZLEM ÇADIRCI",
+          "HASAN METİN",
+          "MUHAMMED ALPER",
+          "GÜLİZAR YAĞMUR DÖNMEZ"
+        ]
+      },
+      {
+        "date": "2026-12-30",
+        "weekNo": "53",
+        "duties": [
+          "TUBA OKTAR",
+          "GÜLAY ÇİÇEK",
+          "KEZİBAN CANKURT",
+          "ARZU ATEŞ",
+          "MEHMET KÜÇÜKMUTLU",
+          "RAMAZAN YURT",
+          "MUSTAFA KEMAL GÖZEL"
+        ]
+      },
+      {
+        "date": "2026-12-31",
+        "weekNo": "53",
+        "duties": [
+          "GÖKHAN KÖSE",
+          "NASUH GÜÇER",
+          "EMİN KARAOSMAN",
+          "FATMA ÇINAR",
+          "BEKİR GÜLER",
+          "AHMET BULUT",
+          "HİLMİ DÖNMEZ"
+        ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekNo": "53",
+        "duties": [
+          "BAHAR KARABIYIK",
+          "AYŞE GÖNÜLSEVEN",
+          "",
+          "MÜNTEHA KURT",
+          "MESUT İYİOL",
+          "ALİYE KAYACAN",
+          "GÜLİZAR YAĞMUR DÖNMEZ"
+        ]
+      },
+      {
+        "date": "2027-01-04",
+        "weekNo": "2",
+        "duties": [
+          "HALİL ÖZTÜRK",
+          "AHMET KOÇAK",
+          "EMRAH DOĞAN",
+          "FERHAT ÇİFTÇİ",
+          "MUSTAFA AVŞAR",
+          "YAVUZ BELKIS",
+          "HİLMİ DÖNMEZ"
+        ]
+      },
+      {
+        "date": "2027-01-05",
+        "weekNo": "2",
+        "duties": [
+          "MUHAMMED ALPER",
+          "FATMA ÇIKRIKÇIOĞLU",
+          "HÜLYA AYDOĞDU",
+          "HÜLYA TOKER",
+          "ÖZLEM ÇADIRCI",
+          "HASAN METİN",
+          "GÜLİZAR YAĞMUR DÖNMEZ"
+        ]
+      },
+      {
+        "date": "2027-01-06",
+        "weekNo": "2",
+        "duties": [
+          "RAMAZAN YURT",
+          "TUBA OKTAR",
+          "GÜLAY ÇİÇEK",
+          "KEZİBAN CANKURT",
+          "ARZU ATEŞ",
+          "MEHMET KÜÇÜKMUTLU",
+          "MUSTAFA KEMAL GÖZEL"
+        ]
+      },
+      {
+        "date": "2027-01-07",
+        "weekNo": "2",
+        "duties": [
+          "AHMET BULUT",
+          "GÖKHAN KÖSE",
+          "NASUH GÜÇER",
+          "EMİN KARAOSMAN",
+          "FATMA ÇINAR",
+          "BEKİR GÜLER",
+          "HİLMİ DÖNMEZ"
+        ]
+      },
+      {
+        "date": "2027-01-08",
+        "weekNo": "2",
+        "duties": [
+          "ALİYE KAYACAN",
+          "BAHAR KARABIYIK",
+          "",
+          "AYŞE GÖNÜLSEVEN",
+          "MÜNTEHA KURT",
+          "MESUT İYİOL",
+          "GÜLİZAR YAĞMUR DÖNMEZ"
+        ]
+      },
+      {
+        "date": "2027-01-11",
+        "weekNo": "3",
+        "duties": [
+          "MUSTAFA AVŞAR",
+          "HALİL ÖZTÜRK",
+          "AHMET KOÇAK",
+          "EMRAH DOĞAN",
+          "FERHAT ÇİFTÇİ",
+          "YAVUZ BELKIS",
+          "HİLMİ DÖNMEZ"
+        ]
+      },
+      {
+        "date": "2027-01-12",
+        "weekNo": "3",
+        "duties": [
+          "HASAN METİN",
+          "MUHAMMED ALPER",
+          "FATMA ÇIKRIKÇIOĞLU",
+          "HÜLYA AYDOĞDU",
+          "HÜLYA TOKER",
+          "ÖZLEM ÇADIRCI",
+          "GÜLİZAR YAĞMUR DÖNMEZ"
+        ]
+      },
+      {
+        "date": "2027-01-13",
+        "weekNo": "3",
+        "duties": [
+          "MEHMET KÜÇÜKMUTLU",
+          "RAMAZAN YURT",
+          "TUBA OKTAR",
+          "GÜLAY ÇİÇEK",
+          "KEZİBAN CANKURT",
+          "ARZU ATEŞ",
+          "MUSTAFA KEMAL GÖZEL"
+        ]
+      },
+      {
+        "date": "2027-01-14",
+        "weekNo": "3",
+        "duties": [
+          "BEKİR GÜLER",
+          "AHMET BULUT",
+          "GÖKHAN KÖSE",
+          "NASUH GÜÇER",
+          "EMİN KARAOSMAN",
+          "FATMA ÇINAR",
+          "HİLMİ DÖNMEZ"
+        ]
+      },
+      {
+        "date": "2027-01-15",
+        "weekNo": "3",
+        "duties": [
+          "MESUT İYİOL",
+          "ALİYE KAYACAN",
+          "",
+          "BAHAR KARABIYIK",
+          "AYŞE GÖNÜLSEVEN",
+          "MÜNTEHA KURT",
+          "GÜLİZAR YAĞMUR DÖNMEZ"
+        ]
+      }
+    ]
+  },
   "duty": [
     {
       "location": "NÖBETÇİ MÜDÜR YRD.",
@@ -4260,6 +4537,6 @@
     "day": 1,
     "time": "10:25"
   },
-  "_updatedAt": 1797756631698,
+  "_updatedAt": 1797882775152,
   "_templatesExplicit": true
 }
