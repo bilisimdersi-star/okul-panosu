@@ -40,7 +40,7 @@
     "dutyFontSize": 2,
     "scheduleFontSize": 4,
     "ayetHadisFontSize": 2,
-    "customFontSize": 1,
+    "customFontSize": 3,
     "examFontSize": 2,
     "specialDaysFontSize": 2,
     "todayHistoryFontSize": 2,
@@ -3749,7 +3749,7 @@
   "customModule": {
     "id": "custom",
     "title": "Özel Modül",
-    "html": "<p style=\"text-align: center; \"><b style=\"color: rgb(203, 11, 11);\"><span style=\"font-size: 14px;\"><span style=\"font-size: 20px;\"><span style=\"font-size: 46px;\"><span style=\"font-size: 30px;\"><span style=\"font-size: 38px;\"></span></span></span></span></span></b></p><span style=\"font-size: 16px;\"><span style=\"font-size: 20px;\"><span style=\"font-size: 12px;\"><p style=\"text-align: center; \"><b style=\"color: rgb(203, 11, 11);\"><span style=\"font-size: 14px;\"><span style=\"font-size: 20px;\"><span style=\"font-size: 46px;\"><span style=\"font-size: 30px;\"><span style=\"font-size: 38px;\">İSTİKLÂL MARŞI</span></span></span></span></span></b></p><p style=\"text-align: center; \"></p><span style=\"font-size: 12px;\"><b><p style=\"text-align: center; \">&nbsp;<span style=\"color: rgb(16, 15, 15); font-size: 24px;\">Korkma, sönmez bu şafaklarda yüzen al sancak;&nbsp;</span></p><span style=\"font-size: 24px;\"><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15);\">Sönmeden yurdumun üstünde tüten en son ocak.&nbsp;</span></p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15);\">O benim milletimin yıldızıdır, parlayacak;&nbsp;</span></p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15);\">O benimdir, o benim milletimindir ancak.&nbsp;</span></p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15);\"><br></span></p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15);\">Çatma, kurban olayım çehreni ey nazlı hilâl!&nbsp;</span></p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15);\">Kahraman ırkıma bir gül… ne bu şiddet bu celâl?&nbsp;</span></p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15);\">Sana olmaz dökülen kanlarımız sonra helâl,&nbsp;</span></p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15);\">Hakkıdır, Hakk’a tapan, milletimin istiklâl.&nbsp;</span></p></span></b></span><span style=\"font-size: 24px;\"><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\"></span></p></span></span></span></span><span style=\"font-size: 24px;\"><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\"></span></p></span><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\"></span></p>",
+    "html": "<p style=\"text-align: center; \"><b style=\"color: rgb(203, 11, 11);\"><span style=\"font-size: 14px;\"><span style=\"font-size: 20px;\"><span style=\"font-size: 46px;\"><span style=\"font-size: 30px;\"><span style=\"font-size: 38px;\"></span></span></span></span></span></b></p><pre style=\"font-size: 12px; color: rgb(0, 0, 0);\"><font color=\"#FF0000\" size=\"4\" face=\"Times\" new=\"\" roman=\"\"><b></b></font></pre><pre style=\"font-size: 24px; font-weight: bold; text-align: center; color: rgb(0, 0, 0);\"><font color=\"#FF0000\" size=\"4\" face=\"Times\" new=\"\" roman=\"\"></font></pre><span style=\"font-size: 20px;\"><span style=\"font-size: 20px;\"><pre style=\"font-size: 24px; font-weight: bold; text-align: center; color: rgb(0, 0, 0);\"><font color=\"#FF0000\" size=\"4\" face=\"Times\" new=\"\" roman=\"\"><span style=\"font-size: 46px;\">SAKARYA TÜRKÜSÜ</span>\n</font></pre><pre style=\"\"><div style=\"font-size: 24px; color: rgb(0, 0, 0); font-weight: bold; text-align: center;\"><span style=\"font-family: Times; font-size: large;\"><span style=\"font-size: 38px;\"><span style=\"font-size: 24px;\">İnsan bu, su misali, kıvrım kıvrım akar ya;</span></span></span></div></pre></span></span><pre style=\"\"><div style=\"font-size: 24px; color: rgb(0, 0, 0); font-weight: bold; text-align: center;\"><span style=\"font-family: Times; font-size: large;\"></span></div><font size=\"4\" face=\"Times\" new=\"\" roman=\"\" style=\"\"><div style=\"font-size: 24px; color: rgb(0, 0, 0); font-weight: bold; text-align: center;\">Bir yanda akan benim, öbür yanda Sakarya.</div><div style=\"font-size: 24px; color: rgb(0, 0, 0); font-weight: bold; text-align: center;\">Su iner yokuşlardan, hep basamak basamak;</div><div style=\"font-size: 24px; color: rgb(0, 0, 0); font-weight: bold; text-align: center;\">Benimse alın yazım, yokuşlarda susamak.</div><div style=\"font-size: 24px; color: rgb(0, 0, 0); font-weight: bold; text-align: center;\">Her şey akar, su, tarih, yıldız, insan ve fikir;</div><div style=\"font-size: 24px; color: rgb(0, 0, 0); font-weight: bold; text-align: center;\">Oluklar çift; birinden nur akar; birinden kir.</div><div style=\"font-size: 24px; color: rgb(0, 0, 0); font-weight: bold; text-align: center;\">Akışta demetlenmiş, büyük, küçük, kâinat;</div><div style=\"font-size: 24px; color: rgb(0, 0, 0); font-weight: bold; text-align: center;\">Şu çıkan buluta bak, bu inen suya inat!</div><div style=\"font-size: 24px; color: rgb(0, 0, 0); font-weight: bold; text-align: center;\">Fakat Sakarya başka, yokuş mu çıkıyor ne,</div><div style=\"font-size: 24px; color: rgb(0, 0, 0); font-weight: bold; text-align: center;\">Kurşundan bir yük binmiş, köpükten gövdesine;</div><div style=\"font-size: 24px; color: rgb(0, 0, 0); font-weight: bold; text-align: center;\">Çatlıyor, yırtınıyor yokuşu sökmek için.</div><div style=\"font-size: 24px; color: rgb(0, 0, 0); font-weight: bold; text-align: center;\">Hey Sakarya, kim demiş suya vurulmaz perçin?</div><div style=\"font-size: 24px; color: rgb(0, 0, 0); font-weight: bold; text-align: center;\">Rabbim isterse, sular büklüm büklüm burulur,</div><div style=\"font-size: 24px; color: rgb(0, 0, 0); font-weight: bold; text-align: center;\">Sırtına Sakaryanın, Türk tarihi vurulur.</div><div style=\"font-size: 24px; color: rgb(0, 0, 0); font-weight: bold; text-align: center;\">Eyvah, eyvah, Sakaryam, sana mı düştü bu yük?</div><div style=\"font-size: 24px; color: rgb(0, 0, 0); font-weight: bold; text-align: center;\">Bu dâva hor, bu dâva öksüz, bu dâva büyük!..</div><div style=\"text-align: center;\"><font color=\"#000000\"><b><br></b></font></div><font color=\"#000000\" style=\"font-size: 24px;\"><b>Ne ağır imtihandır, başındaki, Sakarya!\nBinbir başlı kartalı nasıl taşır kanarya?\n\nİnsandır sanıyordum mukaddes yüke hamal.\nHamallık ki, sonunda, ne rütbe var, ne de mal,\nYalnız acı bir lokma, zehirle pişmiş aştan;\nVe ayrılık, anneden, vatandan, arkadaştan.\nŞimdi dövün Sakarya, dövünmek vakti bu ân;\nKehkeşanlara kaçmış eski güneşleri an!\nHani Yunus Emre ki, kıyında geziyordu;\nHani ardına çil çil kubbeler serpen ordu?\nNerede kardeşlerin, cömert Nil, yeşil Tuna;\nGiden şanlı akıncı, ne gün döner yurduna?\nMermerlerin nabzında hâlâ çarpar mı tekbir?\nBulur mu deli rüzgâr o sedayı: Allah bir!\nBütün bunlar sendedir, bu girift bilmeceler;\nSakarya, kandillere katran döktü geceler.\n\nVicdan azabına eş, kayna kayna Sakarya,\nÖz yurdunda garipsin, öz vatanında parya!\n\nİnsan üç beş damla kan, ırmak üç beş damla su;\nBir hayata çattık ki, hayata kurmuş pusu.\nGeldi ölümlü yalan, gitti ölümsüz gerçek;\nSiz, hayat süren leşler, sizi kim diriltecek?\nKafdağını assalar, belki çeker de bir kıl!\nBu ifritten sualin, kılını çekmez akıl!\nSakarya; sâf çocuğu, mâsum Anadolu'nun,\nDivanesi ikimiz kaldık Allah yolunun!\nSen ve ben, gözyaşiyle ıslanmış hamurdanız;\nRengimize baksınlar, kandan ve çamurdanız!\nAkrebin kıskacında yoğurmuş bizi kader;\nAldırma, böyle gelmiş, bu dünya böyle gider!\nBana kefendir yatak, sana tabuttur havuz;\nSen kıvrıl, ben gideyim, Son Peygamber Kılavuz!\n\nYol onun, varlık onun, gerisi hep angarya;\n<div style=\"text-align: center;\"><b>Yüzüstü çok süründün, ayağa kalk, Sakarya!.</b></div></b></font></font></pre><pre style=\"font-size: 12px; color: rgb(0, 0, 0);\"><font size=\"4\" face=\"Times\" new=\"\" roman=\"\"></font></pre><span style=\"font-size: 24px;\"><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\"></span></p></span><span style=\"font-size: 24px;\"><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\"></span></p></span><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\"></span></p>",
     "color": "purple",
     "textColor": "",
     "fontSize": 60,
@@ -3759,7 +3759,7 @@
     {
       "id": "custom",
       "title": "Özel Modül",
-      "html": "<p style=\"text-align: center; \"><b style=\"color: rgb(203, 11, 11);\"><span style=\"font-size: 14px;\"><span style=\"font-size: 20px;\"><span style=\"font-size: 46px;\"><span style=\"font-size: 30px;\"><span style=\"font-size: 38px;\"></span></span></span></span></span></b></p><span style=\"font-size: 16px;\"><span style=\"font-size: 20px;\"><span style=\"font-size: 12px;\"><p style=\"text-align: center; \"><b style=\"color: rgb(203, 11, 11);\"><span style=\"font-size: 14px;\"><span style=\"font-size: 20px;\"><span style=\"font-size: 46px;\"><span style=\"font-size: 30px;\"><span style=\"font-size: 38px;\">İSTİKLÂL MARŞI</span></span></span></span></span></b></p><p style=\"text-align: center; \"></p><span style=\"font-size: 12px;\"><b><p style=\"text-align: center; \">&nbsp;<span style=\"color: rgb(16, 15, 15); font-size: 24px;\">Korkma, sönmez bu şafaklarda yüzen al sancak;&nbsp;</span></p><span style=\"font-size: 24px;\"><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15);\">Sönmeden yurdumun üstünde tüten en son ocak.&nbsp;</span></p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15);\">O benim milletimin yıldızıdır, parlayacak;&nbsp;</span></p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15);\">O benimdir, o benim milletimindir ancak.&nbsp;</span></p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15);\"><br></span></p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15);\">Çatma, kurban olayım çehreni ey nazlı hilâl!&nbsp;</span></p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15);\">Kahraman ırkıma bir gül… ne bu şiddet bu celâl?&nbsp;</span></p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15);\">Sana olmaz dökülen kanlarımız sonra helâl,&nbsp;</span></p><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15);\">Hakkıdır, Hakk’a tapan, milletimin istiklâl.&nbsp;</span></p></span></b></span><span style=\"font-size: 24px;\"><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\"></span></p></span></span></span></span><span style=\"font-size: 24px;\"><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\"></span></p></span><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\"></span></p>",
+      "html": "<p style=\"text-align: center; \"><b style=\"color: rgb(203, 11, 11);\"><span style=\"font-size: 14px;\"><span style=\"font-size: 20px;\"><span style=\"font-size: 46px;\"><span style=\"font-size: 30px;\"><span style=\"font-size: 38px;\"></span></span></span></span></span></b></p><pre style=\"font-size: 12px; color: rgb(0, 0, 0);\"><font color=\"#FF0000\" size=\"4\" face=\"Times\" new=\"\" roman=\"\"><b></b></font></pre><pre style=\"font-size: 24px; font-weight: bold; text-align: center; color: rgb(0, 0, 0);\"><font color=\"#FF0000\" size=\"4\" face=\"Times\" new=\"\" roman=\"\"></font></pre><span style=\"font-size: 20px;\"><span style=\"font-size: 20px;\"><pre style=\"font-size: 24px; font-weight: bold; text-align: center; color: rgb(0, 0, 0);\"><font color=\"#FF0000\" size=\"4\" face=\"Times\" new=\"\" roman=\"\"><span style=\"font-size: 46px;\">SAKARYA TÜRKÜSÜ</span>\n</font></pre><pre style=\"\"><div style=\"font-size: 24px; color: rgb(0, 0, 0); font-weight: bold; text-align: center;\"><span style=\"font-family: Times; font-size: large;\"><span style=\"font-size: 38px;\"><span style=\"font-size: 24px;\">İnsan bu, su misali, kıvrım kıvrım akar ya;</span></span></span></div></pre></span></span><pre style=\"\"><div style=\"font-size: 24px; color: rgb(0, 0, 0); font-weight: bold; text-align: center;\"><span style=\"font-family: Times; font-size: large;\"></span></div><font size=\"4\" face=\"Times\" new=\"\" roman=\"\" style=\"\"><div style=\"font-size: 24px; color: rgb(0, 0, 0); font-weight: bold; text-align: center;\">Bir yanda akan benim, öbür yanda Sakarya.</div><div style=\"font-size: 24px; color: rgb(0, 0, 0); font-weight: bold; text-align: center;\">Su iner yokuşlardan, hep basamak basamak;</div><div style=\"font-size: 24px; color: rgb(0, 0, 0); font-weight: bold; text-align: center;\">Benimse alın yazım, yokuşlarda susamak.</div><div style=\"font-size: 24px; color: rgb(0, 0, 0); font-weight: bold; text-align: center;\">Her şey akar, su, tarih, yıldız, insan ve fikir;</div><div style=\"font-size: 24px; color: rgb(0, 0, 0); font-weight: bold; text-align: center;\">Oluklar çift; birinden nur akar; birinden kir.</div><div style=\"font-size: 24px; color: rgb(0, 0, 0); font-weight: bold; text-align: center;\">Akışta demetlenmiş, büyük, küçük, kâinat;</div><div style=\"font-size: 24px; color: rgb(0, 0, 0); font-weight: bold; text-align: center;\">Şu çıkan buluta bak, bu inen suya inat!</div><div style=\"font-size: 24px; color: rgb(0, 0, 0); font-weight: bold; text-align: center;\">Fakat Sakarya başka, yokuş mu çıkıyor ne,</div><div style=\"font-size: 24px; color: rgb(0, 0, 0); font-weight: bold; text-align: center;\">Kurşundan bir yük binmiş, köpükten gövdesine;</div><div style=\"font-size: 24px; color: rgb(0, 0, 0); font-weight: bold; text-align: center;\">Çatlıyor, yırtınıyor yokuşu sökmek için.</div><div style=\"font-size: 24px; color: rgb(0, 0, 0); font-weight: bold; text-align: center;\">Hey Sakarya, kim demiş suya vurulmaz perçin?</div><div style=\"font-size: 24px; color: rgb(0, 0, 0); font-weight: bold; text-align: center;\">Rabbim isterse, sular büklüm büklüm burulur,</div><div style=\"font-size: 24px; color: rgb(0, 0, 0); font-weight: bold; text-align: center;\">Sırtına Sakaryanın, Türk tarihi vurulur.</div><div style=\"font-size: 24px; color: rgb(0, 0, 0); font-weight: bold; text-align: center;\">Eyvah, eyvah, Sakaryam, sana mı düştü bu yük?</div><div style=\"font-size: 24px; color: rgb(0, 0, 0); font-weight: bold; text-align: center;\">Bu dâva hor, bu dâva öksüz, bu dâva büyük!..</div><div style=\"text-align: center;\"><font color=\"#000000\"><b><br></b></font></div><font color=\"#000000\" style=\"font-size: 24px;\"><b>Ne ağır imtihandır, başındaki, Sakarya!\nBinbir başlı kartalı nasıl taşır kanarya?\n\nİnsandır sanıyordum mukaddes yüke hamal.\nHamallık ki, sonunda, ne rütbe var, ne de mal,\nYalnız acı bir lokma, zehirle pişmiş aştan;\nVe ayrılık, anneden, vatandan, arkadaştan.\nŞimdi dövün Sakarya, dövünmek vakti bu ân;\nKehkeşanlara kaçmış eski güneşleri an!\nHani Yunus Emre ki, kıyında geziyordu;\nHani ardına çil çil kubbeler serpen ordu?\nNerede kardeşlerin, cömert Nil, yeşil Tuna;\nGiden şanlı akıncı, ne gün döner yurduna?\nMermerlerin nabzında hâlâ çarpar mı tekbir?\nBulur mu deli rüzgâr o sedayı: Allah bir!\nBütün bunlar sendedir, bu girift bilmeceler;\nSakarya, kandillere katran döktü geceler.\n\nVicdan azabına eş, kayna kayna Sakarya,\nÖz yurdunda garipsin, öz vatanında parya!\n\nİnsan üç beş damla kan, ırmak üç beş damla su;\nBir hayata çattık ki, hayata kurmuş pusu.\nGeldi ölümlü yalan, gitti ölümsüz gerçek;\nSiz, hayat süren leşler, sizi kim diriltecek?\nKafdağını assalar, belki çeker de bir kıl!\nBu ifritten sualin, kılını çekmez akıl!\nSakarya; sâf çocuğu, mâsum Anadolu'nun,\nDivanesi ikimiz kaldık Allah yolunun!\nSen ve ben, gözyaşiyle ıslanmış hamurdanız;\nRengimize baksınlar, kandan ve çamurdanız!\nAkrebin kıskacında yoğurmuş bizi kader;\nAldırma, böyle gelmiş, bu dünya böyle gider!\nBana kefendir yatak, sana tabuttur havuz;\nSen kıvrıl, ben gideyim, Son Peygamber Kılavuz!\n\nYol onun, varlık onun, gerisi hep angarya;\n<div style=\"text-align: center;\"><b>Yüzüstü çok süründün, ayağa kalk, Sakarya!.</b></div></b></font></font></pre><pre style=\"font-size: 12px; color: rgb(0, 0, 0);\"><font size=\"4\" face=\"Times\" new=\"\" roman=\"\"></font></pre><span style=\"font-size: 24px;\"><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\"></span></p></span><span style=\"font-size: 24px;\"><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\"></span></p></span><p style=\"text-align: center; \"><span style=\"color: rgb(16, 15, 15); font-weight: bold;\"></span></p>",
       "color": "purple",
       "textColor": "",
       "fontSize": 60,
@@ -3770,7 +3770,7 @@
   "layout": {
     "left": {
       "visible": true,
-      "width": 48,
+      "width": 17,
       "rotating": true,
       "pages": [
         {
@@ -3791,7 +3791,7 @@
       "orientation": "vertical"
     },
     "center": {
-      "visible": false,
+      "visible": true,
       "rotating": true,
       "orientation": "vertical",
       "pages": [
@@ -3806,7 +3806,7 @@
     },
     "right": {
       "visible": true,
-      "width": 48,
+      "width": 22,
       "rotating": true,
       "pages": [
         {
@@ -4058,6 +4058,86 @@
     }
   ],
   "recentTemplates": [
+    {
+      "id": "rec-1797883983060",
+      "savedAt": "21.12 23:13",
+      "themeName": "Kurumsal Lacivert",
+      "layout": {
+        "left": {
+          "visible": true,
+          "width": 17,
+          "rotating": true,
+          "pages": [
+            {
+              "slots": [
+                "schedule",
+                "none",
+                "none"
+              ]
+            },
+            {
+              "slots": [
+                "exam_2",
+                "exam_2",
+                "exam_3"
+              ]
+            }
+          ],
+          "orientation": "vertical"
+        },
+        "center": {
+          "visible": true,
+          "rotating": true,
+          "orientation": "vertical",
+          "pages": [
+            {
+              "slots": [
+                "slider",
+                "none",
+                "none"
+              ]
+            }
+          ]
+        },
+        "right": {
+          "visible": true,
+          "width": 22,
+          "rotating": true,
+          "pages": [
+            {
+              "slots": [
+                "ayethadis",
+                "prayer",
+                "none"
+              ]
+            },
+            {
+              "slots": [
+                "duty",
+                "none",
+                "none"
+              ]
+            },
+            {
+              "slots": [
+                "weather",
+                "news",
+                "none"
+              ]
+            }
+          ]
+        },
+        "footer": {
+          "visible": true,
+          "height": 10
+        }
+      },
+      "theme": "kurumsal-lacivert",
+      "headerTitleSize": 115,
+      "headerTitleFont": "theme",
+      "headerClockFont": "theme",
+      "headerDateFont": "theme"
+    },
     {
       "id": "rec-1797883938884",
       "savedAt": "21.12 23:12",
@@ -4377,93 +4457,6 @@
       "headerTitleFont": "theme",
       "headerClockFont": "theme",
       "headerDateFont": "theme"
-    },
-    {
-      "id": "rec-1797883688773",
-      "savedAt": "21.12 23:08",
-      "themeName": "Kurumsal Lacivert",
-      "layout": {
-        "left": {
-          "visible": true,
-          "width": 18,
-          "rotating": true,
-          "pages": [
-            {
-              "slots": [
-                "schedule",
-                "none",
-                "none"
-              ]
-            },
-            {
-              "slots": [
-                "exam_2",
-                "exam_2",
-                "exam_3"
-              ]
-            },
-            {
-              "slots": [
-                "birthdays_week",
-                "none",
-                "none"
-              ]
-            }
-          ],
-          "orientation": "vertical"
-        },
-        "center": {
-          "visible": true,
-          "rotating": true,
-          "orientation": "vertical",
-          "pages": [
-            {
-              "slots": [
-                "slider_2",
-                "none",
-                "none"
-              ]
-            }
-          ]
-        },
-        "right": {
-          "visible": true,
-          "width": 20,
-          "rotating": true,
-          "pages": [
-            {
-              "slots": [
-                "ayethadis",
-                "prayer",
-                "none"
-              ]
-            },
-            {
-              "slots": [
-                "duty",
-                "birthdays_3days",
-                "none"
-              ]
-            },
-            {
-              "slots": [
-                "weather",
-                "news",
-                "none"
-              ]
-            }
-          ]
-        },
-        "footer": {
-          "visible": true,
-          "height": 10
-        }
-      },
-      "theme": "kurumsal-lacivert",
-      "headerTitleSize": 115,
-      "headerTitleFont": "theme",
-      "headerClockFont": "theme",
-      "headerDateFont": "theme"
     }
   ],
   "smartTheme": {
@@ -4500,6 +4493,6 @@
     "day": 1,
     "time": "10:25"
   },
-  "_updatedAt": 1797883938885,
+  "_updatedAt": 1797884092460,
   "_templatesExplicit": true
 }
