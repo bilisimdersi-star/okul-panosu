@@ -1463,13 +1463,13 @@
   "slider": {
     "id": "slider",
     "name": "Slayt Alanı 1",
-    "source": "media",
+    "source": "youtube",
     "speed": 6,
     "animation": "cube",
     "fit": "fill",
     "webUrls": [],
     "iframeUrl": "",
-    "youtubeUrl": "yhNR8lBuSJQ",
+    "youtubeUrl": "EyYY2CfNx4qRmwEo",
     "youtubeMuted": true,
     "youtubeNoCookie": false
   },
@@ -1477,13 +1477,13 @@
     {
       "id": "slider",
       "name": "Slayt Alanı 1",
-      "source": "media",
+      "source": "youtube",
       "speed": 6,
       "animation": "cube",
       "fit": "fill",
       "webUrls": [],
       "iframeUrl": "",
-      "youtubeUrl": "yhNR8lBuSJQ",
+      "youtubeUrl": "EyYY2CfNx4qRmwEo",
       "youtubeMuted": true,
       "youtubeNoCookie": false
     },
@@ -4579,6 +4579,6 @@
     "day": 1,
     "time": "10:25"
   },
-  "_updatedAt": 1797918571050,
+  "_updatedAt": 1797920403969,
   "_templatesExplicit": true
 }
