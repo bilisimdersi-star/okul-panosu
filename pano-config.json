@@ -19,6 +19,8 @@
     "marqueeText": "ISPARTA ANADOLU İMAM HATİP LİSESİ — Başarılı ve verimli bir eğitim günü dileriz.",
     "marqueeIncludeCustom": true,
     "marqueeIncludeAyetHadis": true,
+    "marqueeIncludeDua": false,
+    "marqueeIncludeEsma": false,
     "marqueeIncludeSpecialDays": true,
     "marqueeIncludeTodayHistory": false,
     "autoFullscreen": false,
@@ -40,6 +42,7 @@
     "dutyFontSize": 2,
     "scheduleFontSize": 4,
     "ayetHadisFontSize": 2,
+    "duaEsmaFontSize": 2,
     "customFontSize": 3,
     "examFontSize": 2,
     "specialDaysFontSize": 2,
@@ -48,6 +51,7 @@
     "dutyScrollMode": "auto",
     "scheduleScrollMode": "auto",
     "ayetHadisScrollMode": "auto",
+    "duaEsmaScrollMode": "auto",
     "specialDaysScrollMode": "auto",
     "todayHistoryScrollMode": "auto",
     "birthdaysScrollMode": "auto",
@@ -1585,6 +1589,657 @@
         "type": "Hadis",
         "text": "Kim ilim tahsil etmek için bir yola girerse, Allah ona cennete giden yolu kolaylaştırır.",
         "source": "Müslim, Zikir, 39"
+      }
+    ]
+  },
+  "duaEsma": {
+    "displayMode": "both",
+    "changePeriod": "daily",
+    "showArabic": true,
+    "duaList": [
+      {
+        "text": "Rabbimiz! Bize dünyada da iyilik ver, ahirette de iyilik ver ve bizi ateş azabından koru.",
+        "source": "Bakara Suresi, 201"
+      },
+      {
+        "text": "Rabbim! Göğsümü genişlet, işimi kolaylaştır. Dilimdeki düğümü çöz ki sözümü anlasınlar.",
+        "source": "Tâhâ Suresi, 25–28"
+      },
+      {
+        "text": "Rabbim! İlmimi artır.",
+        "source": "Tâhâ Suresi, 114"
+      },
+      {
+        "text": "Rabbimiz! Bizi hidayete erdirdikten sonra kalplerimizi eğriltme. Bize katından bir rahmet bağışla.",
+        "source": "Âl-i İmrân Suresi, 8"
+      },
+      {
+        "text": "Rabbim! Beni ve soyumdan gelecekleri namazı devamlı kılanlardan eyle. Rabbimiz! Duamı kabul buyur. Hesabın görüleceği gün beni, anne babamı ve bütün müminleri bağışla.",
+        "source": "İbrâhîm Suresi, 40–41"
+      },
+      {
+        "text": "Rabbimiz! Bize eşlerimizden ve çocuklarımızdan gözümüzün aydınlığı olacak nesiller bağışla ve bizi takva sahiplerine önder kıl.",
+        "source": "Furkân Suresi, 74"
+      },
+      {
+        "text": "Rabbimiz! Biz kendimize zulmettik. Eğer bizi bağışlamaz ve bize merhamet etmezsen şüphesiz ziyana uğrayanlardan oluruz.",
+        "source": "A'râf Suresi, 23"
+      },
+      {
+        "text": "Rabbimiz! Üzerimize sabır yağdır, ayaklarımızı sabit kıl ve inkârcı topluluğa karşı bize yardım et.",
+        "source": "Bakara Suresi, 250"
+      },
+      {
+        "text": "Rabbimiz! Bizden (bunu) kabul buyur; şüphesiz Sen her şeyi işitensin, her şeyi bilensin.",
+        "source": "Bakara Suresi, 127"
+      },
+      {
+        "text": "Senden başka hiçbir ilah yoktur. Seni her türlü eksiklikten tenzih ederim. Gerçekten ben zalimlerden oldum.",
+        "source": "Enbiyâ Suresi, 87"
+      },
+      {
+        "text": "Rabbim! Doğrusu bana indireceğin her hayra muhtacım.",
+        "source": "Kasas Suresi, 24"
+      },
+      {
+        "text": "Rabbim! Bağışla ve merhamet et; şüphesiz Sen merhamet edenlerin en hayırlısısın.",
+        "source": "Mü'minûn Suresi, 118"
+      }
+    ],
+    "esmaList": [
+      {
+        "no": 1,
+        "name": "Allah",
+        "arabic": "اللَّهُ",
+        "meaning": "Tek yaratıcının özel ismi, varlığı zorunlu olan, bütün kemâl sıfatları kendisinde toplayan hakiki ma'bûd."
+      },
+      {
+        "no": 2,
+        "name": "er-Rahmân",
+        "arabic": "الرَّحْمٰنُ",
+        "meaning": "Sonsuz merhametiyle lütuf ve ihsanda bulunan."
+      },
+      {
+        "no": 3,
+        "name": "er-Rahîm",
+        "arabic": "الرَّحِيمُ",
+        "meaning": "Rahmetiyle her şeyi kuşatan."
+      },
+      {
+        "no": 4,
+        "name": "el-Melik",
+        "arabic": "الْمَلِكُ",
+        "meaning": "Bütün varlıkların sahibi ve hükümdarı."
+      },
+      {
+        "no": 5,
+        "name": "el-Kuddûs",
+        "arabic": "الْقُدُّوسُ",
+        "meaning": "Eksiklik ve kusurlardan münezzeh olan, bütün kemâl sıfatları kendisinde toplayan."
+      },
+      {
+        "no": 6,
+        "name": "es-Selâm",
+        "arabic": "السَّلَامُ",
+        "meaning": "Esenlik veren, her türlü kusurdan uzak olan."
+      },
+      {
+        "no": 7,
+        "name": "el-Mü'min",
+        "arabic": "الْمُؤْمِنُ",
+        "meaning": "Bütün mahlûkâta emniyet ve güven veren, kendisine güvenilen."
+      },
+      {
+        "no": 8,
+        "name": "el-Müheymin",
+        "arabic": "الْمُهَيْمِنُ",
+        "meaning": "Gözetip koruyan ve yöneten."
+      },
+      {
+        "no": 9,
+        "name": "el-Azîz",
+        "arabic": "الْعَزِيزُ",
+        "meaning": "Ulu, galip, her şeye üstün gelen."
+      },
+      {
+        "no": 10,
+        "name": "el-Cebbâr",
+        "arabic": "الْجَبَّارُ",
+        "meaning": "İradesi karşı konulmaz, dilediğini yapan ve eksikleri gideren."
+      },
+      {
+        "no": 11,
+        "name": "el-Mütekebbir",
+        "arabic": "الْمُتَكَبِّرُ",
+        "meaning": "Büyüklüğünü izhar eden, son derece ulu ve yüce."
+      },
+      {
+        "no": 12,
+        "name": "el-Hâlik",
+        "arabic": "الْخَالِقُ",
+        "meaning": "Her şeyin yaratıcısı, hikmeti gereği her şeyi ölçülü yaratan."
+      },
+      {
+        "no": 13,
+        "name": "el-Bâri'",
+        "arabic": "الْبَارِئُ",
+        "meaning": "Yoktan yaratan, maddesi ve örneği olmadan îcat eden."
+      },
+      {
+        "no": 14,
+        "name": "el-Musavvir",
+        "arabic": "الْمُصَوِّرُ",
+        "meaning": "Varlığa şekil ve sûret veren."
+      },
+      {
+        "no": 15,
+        "name": "el-Gaffâr",
+        "arabic": "الْغَفَّارُ",
+        "meaning": "Tekrar tekrar bağışlayan, günahları örten."
+      },
+      {
+        "no": 16,
+        "name": "el-Kahhâr",
+        "arabic": "الْقَهَّارُ",
+        "meaning": "Her şeye galip gelen."
+      },
+      {
+        "no": 17,
+        "name": "el-Vehhâb",
+        "arabic": "الْوَهَّابُ",
+        "meaning": "Karşılıksız olarak çokça nimet veren ve ihsanda bulunan."
+      },
+      {
+        "no": 18,
+        "name": "er-Rezzâk",
+        "arabic": "الرَّزَّاقُ",
+        "meaning": "Maddî ve manevî bol rızık veren, her türlü rızık imkânlarını yaratan."
+      },
+      {
+        "no": 19,
+        "name": "el-Fettâh",
+        "arabic": "الْفَتَّاحُ",
+        "meaning": "Hayır kapılarını açan, hükmüyle adaleti sağlayan."
+      },
+      {
+        "no": 20,
+        "name": "el-Alîm",
+        "arabic": "الْعَلِيمُ",
+        "meaning": "İlmi her şeyi kuşatan."
+      },
+      {
+        "no": 21,
+        "name": "el-Kâbıd",
+        "arabic": "الْقَابِضُ",
+        "meaning": "Dilediğini daraltan, tutan."
+      },
+      {
+        "no": 22,
+        "name": "el-Bâsıt",
+        "arabic": "الْبَاسِطُ",
+        "meaning": "Dilediğini genişleten, açan ve ferahlatan."
+      },
+      {
+        "no": 23,
+        "name": "el-Hâfıd",
+        "arabic": "الْخَافِضُ",
+        "meaning": "Alçaltan, dereceleri düşüren."
+      },
+      {
+        "no": 24,
+        "name": "er-Râfi'",
+        "arabic": "الرَّافِعُ",
+        "meaning": "Yükselten, yücelten."
+      },
+      {
+        "no": 25,
+        "name": "el-Muizz",
+        "arabic": "الْمُعِزُّ",
+        "meaning": "İzzet, şeref ve değer veren."
+      },
+      {
+        "no": 26,
+        "name": "el-Müzill",
+        "arabic": "الْمُذِلُّ",
+        "meaning": "Zillete düşüren, hor ve hakir kılan."
+      },
+      {
+        "no": 27,
+        "name": "es-Semî'",
+        "arabic": "السَّمِيعُ",
+        "meaning": "Her şeyi işiten."
+      },
+      {
+        "no": 28,
+        "name": "el-Basîr",
+        "arabic": "الْبَصِيرُ",
+        "meaning": "Her şeyi gören."
+      },
+      {
+        "no": 29,
+        "name": "el-Hakem",
+        "arabic": "الْحَكَمُ",
+        "meaning": "Nihaî hükmü veren."
+      },
+      {
+        "no": 30,
+        "name": "el-Adl",
+        "arabic": "الْعَدْلُ",
+        "meaning": "Adaletli, her şeyi yerli yerinde yapan."
+      },
+      {
+        "no": 31,
+        "name": "el-Latîf",
+        "arabic": "اللَّطِيفُ",
+        "meaning": "En gizli ve ince hususları dahi bilen, lütufta bulunan."
+      },
+      {
+        "no": 32,
+        "name": "el-Habîr",
+        "arabic": "الْخَبِيرُ",
+        "meaning": "Her şeyin iç yüzünden haberdar olan."
+      },
+      {
+        "no": 33,
+        "name": "el-Halîm",
+        "arabic": "الْحَلِيمُ",
+        "meaning": "Acele cezalandırmayan, yumuşak davranan."
+      },
+      {
+        "no": 34,
+        "name": "el-Azîm",
+        "arabic": "الْعَظِيمُ",
+        "meaning": "Zât ve sıfatları bakımından pek yüce, azametli olan."
+      },
+      {
+        "no": 35,
+        "name": "el-Gafûr",
+        "arabic": "الْغَفُورُ",
+        "meaning": "Çok affedici ve bağışlayıcı olan."
+      },
+      {
+        "no": 36,
+        "name": "eş-Şekûr",
+        "arabic": "الشَّكُورُ",
+        "meaning": "Az amele çok karşılık veren."
+      },
+      {
+        "no": 37,
+        "name": "el-Aliyy",
+        "arabic": "الْعَلِيُّ",
+        "meaning": "Yücelerin yücesi, en üstün olan."
+      },
+      {
+        "no": 38,
+        "name": "el-Kebîr",
+        "arabic": "الْكَبِيرُ",
+        "meaning": "Büyüklüğü sınırsız olan."
+      },
+      {
+        "no": 39,
+        "name": "el-Hafîz",
+        "arabic": "الْحَفِيظُ",
+        "meaning": "Her şeyi koruyup gözeten."
+      },
+      {
+        "no": 40,
+        "name": "el-Mukît",
+        "arabic": "الْمُقِيتُ",
+        "meaning": "Rızık ve güç veren, gözeten."
+      },
+      {
+        "no": 41,
+        "name": "el-Hasîb",
+        "arabic": "الْحَسِيبُ",
+        "meaning": "Hesaba çeken, kuluna yeten."
+      },
+      {
+        "no": 42,
+        "name": "el-Celîl",
+        "arabic": "الْجَلِيلُ",
+        "meaning": "Ululuk ve azamet sahibi."
+      },
+      {
+        "no": 43,
+        "name": "el-Kerîm",
+        "arabic": "الْكَرِيمُ",
+        "meaning": "Çok cömert, nimet ve ihsanı bol olan."
+      },
+      {
+        "no": 44,
+        "name": "er-Rakîb",
+        "arabic": "الرَّقِيبُ",
+        "meaning": "Gözeten, koruyan ve bütün işler kontrolü altında olan."
+      },
+      {
+        "no": 45,
+        "name": "el-Mücîb",
+        "arabic": "الْمُجِيبُ",
+        "meaning": "Dua ve dilekleri kabul eden."
+      },
+      {
+        "no": 46,
+        "name": "el-Vâsi'",
+        "arabic": "الْوَاسِعُ",
+        "meaning": "İlmi, rahmeti ve kudreti her şeyi kuşatan."
+      },
+      {
+        "no": 47,
+        "name": "el-Hakîm",
+        "arabic": "الْحَكِيمُ",
+        "meaning": "Her işi, emri ve yasağı yerli yerinde olan."
+      },
+      {
+        "no": 48,
+        "name": "el-Vedûd",
+        "arabic": "الْوَدُودُ",
+        "meaning": "Müminleri seven ve onlar tarafından da sevilen."
+      },
+      {
+        "no": 49,
+        "name": "el-Mecîd",
+        "arabic": "الْمَجِيدُ",
+        "meaning": "Her türlü eksiklikten münezzeh, lütuf ve ikramı bol olan."
+      },
+      {
+        "no": 50,
+        "name": "el-Bâis",
+        "arabic": "الْبَاعِثُ",
+        "meaning": "Ölüleri dirilten, peygamberler gönderen."
+      },
+      {
+        "no": 51,
+        "name": "eş-Şehîd",
+        "arabic": "الشَّهِيدُ",
+        "meaning": "Her şeye şahit olan."
+      },
+      {
+        "no": 52,
+        "name": "el-Hakk",
+        "arabic": "الْحَقُّ",
+        "meaning": "Varlığı ve hükmü gerçek olan."
+      },
+      {
+        "no": 53,
+        "name": "el-Vekîl",
+        "arabic": "الْوَكِيلُ",
+        "meaning": "Kendisine dayanılıp güvenilen."
+      },
+      {
+        "no": 54,
+        "name": "el-Kaviyy",
+        "arabic": "الْقَوِيُّ",
+        "meaning": "Gücü mutlak olan."
+      },
+      {
+        "no": 55,
+        "name": "el-Metîn",
+        "arabic": "الْمَتِينُ",
+        "meaning": "Âcizliği, zafiyeti ve güçsüzlüğü olmayan, güçlü olan."
+      },
+      {
+        "no": 56,
+        "name": "el-Veliyy",
+        "arabic": "الْوَلِيُّ",
+        "meaning": "Müminlere dost ve yardımcı olan."
+      },
+      {
+        "no": 57,
+        "name": "el-Hamîd",
+        "arabic": "الْحَمِيدُ",
+        "meaning": "Çok övülen, bütün övgülere ve övgülerin en yücesine layık olan."
+      },
+      {
+        "no": 58,
+        "name": "el-Muhsî",
+        "arabic": "الْمُحْصِي",
+        "meaning": "Gizli ve âşikâr her şeyin ölçü ve sayısını bütün ayrıntılarıyla bilen."
+      },
+      {
+        "no": 59,
+        "name": "el-Mübdi'",
+        "arabic": "الْمُبْدِئُ",
+        "meaning": "Her şeyi yoktan var eden, yaratmayı başlatan."
+      },
+      {
+        "no": 60,
+        "name": "el-Muîd",
+        "arabic": "الْمُعِيدُ",
+        "meaning": "Varlıkları ölümlerinden sonra tekrar yaratan."
+      },
+      {
+        "no": 61,
+        "name": "el-Muhyî",
+        "arabic": "الْمُحْيِي",
+        "meaning": "Hayat veren, yaşatan ve dirilten."
+      },
+      {
+        "no": 62,
+        "name": "el-Mümît",
+        "arabic": "الْمُمِيتُ",
+        "meaning": "Öldüren, canları kabzeden."
+      },
+      {
+        "no": 63,
+        "name": "el-Hayy",
+        "arabic": "الْحَيُّ",
+        "meaning": "Ezelî ve ebedî olarak diri ve ölümsüz olan."
+      },
+      {
+        "no": 64,
+        "name": "el-Kayyûm",
+        "arabic": "الْقَيُّومُ",
+        "meaning": "Varlığı kendinden olan, her şeyin varlığı kendisine bağlı olan, kâinatı idare eden."
+      },
+      {
+        "no": 65,
+        "name": "el-Vâcid",
+        "arabic": "الْوَاجِدُ",
+        "meaning": "Hiçbir şeye muhtaç olmayan, istediğini dilediği anda bulan."
+      },
+      {
+        "no": 66,
+        "name": "el-Mâcid",
+        "arabic": "الْمَاجِدُ",
+        "meaning": "Şanı ve cömertliği büyük olan."
+      },
+      {
+        "no": 67,
+        "name": "el-Vâhid",
+        "arabic": "الْوَاحِدُ",
+        "meaning": "Zâtında, sıfatlarında ve işlerinde tek olan."
+      },
+      {
+        "no": 68,
+        "name": "es-Samed",
+        "arabic": "الصَّمَدُ",
+        "meaning": "Herkesin kendisine muhtaç olduğu, kendisi ise kimseye muhtaç olmayan, ezelî ve ebedî olan."
+      },
+      {
+        "no": 69,
+        "name": "el-Kâdir",
+        "arabic": "الْقَادِرُ",
+        "meaning": "Her şeye gücü yeten."
+      },
+      {
+        "no": 70,
+        "name": "el-Muktedir",
+        "arabic": "الْمُقْتَدِرُ",
+        "meaning": "Güç ve kuvvetinde hiçbir sınır olmayan."
+      },
+      {
+        "no": 71,
+        "name": "el-Mukaddim",
+        "arabic": "الْمُقَدِّمُ",
+        "meaning": "Hikmeti gereği istediğini öne alan, ileri geçiren."
+      },
+      {
+        "no": 72,
+        "name": "el-Muahhir",
+        "arabic": "الْمُؤَخِّرُ",
+        "meaning": "Hikmeti gereği istediğini geri bırakan."
+      },
+      {
+        "no": 73,
+        "name": "el-Evvel",
+        "arabic": "الأَوَّلُ",
+        "meaning": "Varlığının başlangıcı olmayan, ezelî olan."
+      },
+      {
+        "no": 74,
+        "name": "el-Âhir",
+        "arabic": "الآخِرُ",
+        "meaning": "Varlığının sonu olmayan, ebedî olan."
+      },
+      {
+        "no": 75,
+        "name": "ez-Zâhir",
+        "arabic": "الظَّاهِرُ",
+        "meaning": "Varlığını ve birliğini belgeleyen birçok delilin bulunması açısından varlığı açık olan."
+      },
+      {
+        "no": 76,
+        "name": "el-Bâtın",
+        "arabic": "الْبَاطِنُ",
+        "meaning": "Zâtı itibarıyla gizli olan, bütün gizlilikleri bilen."
+      },
+      {
+        "no": 77,
+        "name": "el-Vâlî",
+        "arabic": "الْوَالِي",
+        "meaning": "Kâinatı idare edip yöneten."
+      },
+      {
+        "no": 78,
+        "name": "el-Müteâlî",
+        "arabic": "الْمُتَعَالِي",
+        "meaning": "Her türlü eksiklik ve sınırdan yüce olan."
+      },
+      {
+        "no": 79,
+        "name": "el-Berr",
+        "arabic": "الْبَرُّ",
+        "meaning": "İyiliği ve lütfu bol olan."
+      },
+      {
+        "no": 80,
+        "name": "et-Tevvâb",
+        "arabic": "التَّوَّابُ",
+        "meaning": "Tövbeleri kabul eden."
+      },
+      {
+        "no": 81,
+        "name": "el-Müntakim",
+        "arabic": "الْمُنْتَقِمُ",
+        "meaning": "Suçlulara adaletle karşılık veren."
+      },
+      {
+        "no": 82,
+        "name": "el-Afüvv",
+        "arabic": "الْعَفُوُّ",
+        "meaning": "Günahları silip affeden."
+      },
+      {
+        "no": 83,
+        "name": "er-Raûf",
+        "arabic": "الرَّؤُوفُ",
+        "meaning": "Şefkati ve merhameti çok olan."
+      },
+      {
+        "no": 84,
+        "name": "Mâlikü'l-Mülk",
+        "arabic": "مَالِكُ الْمُلْكِ",
+        "meaning": "Mülkün mutlak ve gerçek sahibi."
+      },
+      {
+        "no": 85,
+        "name": "Zü'l-Celâli ve'l-İkrâm",
+        "arabic": "ذُو الْجَلَالِ وَالْإِكْرَامِ",
+        "meaning": "Ululuk, büyüklük ve ikram sahibi."
+      },
+      {
+        "no": 86,
+        "name": "el-Muksit",
+        "arabic": "الْمُقْسِطُ",
+        "meaning": "Adaleti gerçekleştiren, hakkaniyetle hükmeden."
+      },
+      {
+        "no": 87,
+        "name": "el-Câmi'",
+        "arabic": "الْجَامِعُ",
+        "meaning": "Dünya ve ahirette bütün mahlûkâtı bir araya getirme kudretine sahip olan."
+      },
+      {
+        "no": 88,
+        "name": "el-Ganî",
+        "arabic": "الْغَنِيُّ",
+        "meaning": "Hiçbir şeye ihtiyacı olmayan."
+      },
+      {
+        "no": 89,
+        "name": "el-Muğnî",
+        "arabic": "الْمُغْنِي",
+        "meaning": "İhtiyaçtan kurtaran, zengin kılan."
+      },
+      {
+        "no": 90,
+        "name": "el-Mâni'",
+        "arabic": "الْمَانِعُ",
+        "meaning": "Hikmeti gereği engel koyan, mâni olan."
+      },
+      {
+        "no": 91,
+        "name": "ed-Dârr",
+        "arabic": "الضَّارُّ",
+        "meaning": "Hikmeti gereği elem ve zarar verici şeyleri yaratan."
+      },
+      {
+        "no": 92,
+        "name": "en-Nâfi'",
+        "arabic": "النَّافِعُ",
+        "meaning": "Hayrı ve faydayı yaratan ve veren."
+      },
+      {
+        "no": 93,
+        "name": "en-Nûr",
+        "arabic": "النُّورُ",
+        "meaning": "Nurlandıran, her şeyi aydınlatan, kalplere nur ve iman veren."
+      },
+      {
+        "no": 94,
+        "name": "el-Hâdî",
+        "arabic": "الْهَادِي",
+        "meaning": "Doğru yolu gösteren, hidâyete erdiren."
+      },
+      {
+        "no": 95,
+        "name": "el-Bedî'",
+        "arabic": "الْبَدِيعُ",
+        "meaning": "Örneksiz ve benzersiz olarak yoktan yaratan."
+      },
+      {
+        "no": 96,
+        "name": "el-Bâkî",
+        "arabic": "الْبَاقِي",
+        "meaning": "Varlığı sürekli olan, ebedî, sonsuz olan."
+      },
+      {
+        "no": 97,
+        "name": "el-Vâris",
+        "arabic": "الْوَارِثُ",
+        "meaning": "Varlığının sonunun bulunmaması vasfıyla kâinatın gerçek sahibi."
+      },
+      {
+        "no": 98,
+        "name": "er-Reşîd",
+        "arabic": "الرَّشِيدُ",
+        "meaning": "Yol gösteren, her işi isabetli olan."
+      },
+      {
+        "no": 99,
+        "name": "es-Sabûr",
+        "arabic": "الصَّبُورُ",
+        "meaning": "Cezayı aceleye getirmeyen, çok sabırlı olan."
       }
     ]
   },
@@ -3807,6 +4462,13 @@
             "none",
             "none"
           ]
+        },
+        {
+          "slots": [
+            "duaEsma",
+            "none",
+            "none"
+          ]
         }
       ]
     },
@@ -4225,6 +4887,93 @@
   ],
   "recentTemplates": [
     {
+      "id": "rec-1798053492773",
+      "savedAt": "23.12 22:18",
+      "themeName": "✨ Akıllı İHL (Otomatik)",
+      "layout": {
+        "left": {
+          "visible": true,
+          "width": 20,
+          "rotating": true,
+          "pages": [
+            {
+              "slots": [
+                "schedule",
+                "none",
+                "none"
+              ]
+            },
+            {
+              "slots": [
+                "exam_2",
+                "exam",
+                "exam_3"
+              ]
+            }
+          ],
+          "orientation": "vertical"
+        },
+        "center": {
+          "visible": true,
+          "rotating": true,
+          "orientation": "vertical",
+          "pages": [
+            {
+              "slots": [
+                "ayethadis",
+                "none",
+                "none"
+              ]
+            },
+            {
+              "slots": [
+                "duaEsma",
+                "none",
+                "none"
+              ]
+            }
+          ]
+        },
+        "right": {
+          "visible": true,
+          "width": 22,
+          "rotating": true,
+          "pages": [
+            {
+              "slots": [
+                "prayer",
+                "exam_4",
+                "none"
+              ]
+            },
+            {
+              "slots": [
+                "duty",
+                "birthdays_3days",
+                "none"
+              ]
+            },
+            {
+              "slots": [
+                "weather",
+                "news",
+                "none"
+              ]
+            }
+          ]
+        },
+        "footer": {
+          "visible": true,
+          "height": 10
+        }
+      },
+      "theme": "auto-smart",
+      "headerTitleSize": 115,
+      "headerTitleFont": "theme",
+      "headerClockFont": "theme",
+      "headerDateFont": "theme"
+    },
+    {
       "id": "rec-1798051815393",
       "savedAt": "23.12 21:50",
       "themeName": "✨ Akıllı İHL (Otomatik)",
@@ -4550,86 +5299,6 @@
       "headerTitleFont": "theme",
       "headerClockFont": "theme",
       "headerDateFont": "theme"
-    },
-    {
-      "id": "rec-1798007133318",
-      "savedAt": "23.12 09:25",
-      "themeName": "✨ Akıllı İHL (Otomatik)",
-      "layout": {
-        "left": {
-          "visible": true,
-          "width": 17,
-          "rotating": true,
-          "pages": [
-            {
-              "slots": [
-                "schedule",
-                "none",
-                "none"
-              ]
-            },
-            {
-              "slots": [
-                "exam_2",
-                "exam",
-                "exam_3"
-              ]
-            }
-          ],
-          "orientation": "vertical"
-        },
-        "center": {
-          "visible": true,
-          "rotating": true,
-          "orientation": "vertical",
-          "pages": [
-            {
-              "slots": [
-                "ayethadis",
-                "slider",
-                "none"
-              ]
-            }
-          ]
-        },
-        "right": {
-          "visible": true,
-          "width": 22,
-          "rotating": true,
-          "pages": [
-            {
-              "slots": [
-                "prayer",
-                "exam_4",
-                "none"
-              ]
-            },
-            {
-              "slots": [
-                "duty",
-                "none",
-                "none"
-              ]
-            },
-            {
-              "slots": [
-                "weather",
-                "news",
-                "none"
-              ]
-            }
-          ]
-        },
-        "footer": {
-          "visible": true,
-          "height": 10
-        }
-      },
-      "theme": "auto-smart",
-      "headerTitleSize": 115,
-      "headerTitleFont": "theme",
-      "headerClockFont": "theme",
-      "headerDateFont": "theme"
     }
   ],
   "smartTheme": {
@@ -4666,6 +5335,6 @@
     "day": 1,
     "time": "10:25"
   },
-  "_updatedAt": 1798052043139,
+  "_updatedAt": 1798053492774,
   "_templatesExplicit": true
 }
