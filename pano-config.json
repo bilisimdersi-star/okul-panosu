@@ -2253,6 +2253,11 @@
     "fetchTime": "17:00",
     "useCorsProxy": true,
     "proxyUrl": "https://api.allorigins.win/raw?url=",
+    "triggerMode": "manual",
+    "fridayAutoCenter": true,
+    "fridayDurationMin": 90,
+    "customFontPx": 36,
+    "scrollSpeed": 5,
     "displayMode": "auto",
     "showQr": true,
     "lastFetchedWeekKey": "",
@@ -5341,10 +5346,10 @@
     "ghFile": "pano-config.json"
   },
   "sim": {
-    "enabled": false,
-    "day": 1,
-    "time": "10:25"
+    "enabled": true,
+    "day": 5,
+    "time": "12:56"
   },
-  "_updatedAt": 1798055979772,
+  "_updatedAt": 1798056730950,
   "_templatesExplicit": true
 }
