@@ -24,7 +24,7 @@
     "marqueeIncludeHutbe": true,
     "marqueeIncludeSpecialDays": false,
     "marqueeIncludeTodayHistory": false,
-    "autoFullscreen": false,
+    "autoFullscreen": true,
     "autoFullscreenDelay": 5,
     "autoUpdateReload": true,
     "autoUpdateMinutes": 3,
@@ -32,7 +32,8 @@
     "marqueeSize": 7,
     "marqueeColorMode": "theme",
     "marqueeColor": "#d8000c",
-    "rotationSeconds": 24,
+    "rotationSeconds": 10,
+    "centerRotationSeconds": 90,
     "leftDuty": true,
     "leftCustom": true,
     "leftAyetHadis": true,
@@ -5430,6 +5431,6 @@
     "day": 5,
     "time": "12:56"
   },
-  "_updatedAt": 1798058691500,
+  "_updatedAt": 1798058879111,
   "_templatesExplicit": true
 }
