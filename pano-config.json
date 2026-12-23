@@ -1463,7 +1463,7 @@
   "slider": {
     "id": "slider",
     "name": "Slayt Alanı 1",
-    "source": "youtube",
+    "source": "media",
     "speed": 6,
     "animation": "cube",
     "fit": "fill",
@@ -1477,7 +1477,7 @@
     {
       "id": "slider",
       "name": "Slayt Alanı 1",
-      "source": "youtube",
+      "source": "media",
       "speed": 6,
       "animation": "cube",
       "fit": "fill",
@@ -4586,6 +4586,6 @@
     "day": 1,
     "time": "10:25"
   },
-  "_updatedAt": 1798000278473,
+  "_updatedAt": 1798007102618,
   "_templatesExplicit": true
 }
