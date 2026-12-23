@@ -17,11 +17,11 @@
     "hijriOffset": 0,
     "autoInternetTime": true,
     "marqueeText": "ISPARTA ANADOLU İMAM HATİP LİSESİ — Başarılı ve verimli bir eğitim günü dileriz.",
-    "marqueeIncludeCustom": false,
-    "marqueeIncludeAyetHadis": false,
-    "marqueeIncludeDua": false,
-    "marqueeIncludeEsma": false,
-    "marqueeIncludeHutbe": true,
+    "marqueeIncludeCustom": true,
+    "marqueeIncludeAyetHadis": true,
+    "marqueeIncludeDua": true,
+    "marqueeIncludeEsma": true,
+    "marqueeIncludeHutbe": false,
     "marqueeIncludeSpecialDays": false,
     "marqueeIncludeTodayHistory": false,
     "autoFullscreen": true,
@@ -4488,7 +4488,14 @@
       "pages": [
         {
           "slots": [
-            "hutbe",
+            "ayethadis",
+            "none",
+            "none"
+          ]
+        },
+        {
+          "slots": [
+            "duaEsma",
             "none",
             "none"
           ]
@@ -4990,6 +4997,93 @@
   ],
   "recentTemplates": [
     {
+      "id": "rec-1798059057159",
+      "savedAt": "23.12 23:50",
+      "themeName": "✨ Akıllı İHL (Otomatik)",
+      "layout": {
+        "left": {
+          "visible": true,
+          "width": 20,
+          "rotating": true,
+          "pages": [
+            {
+              "slots": [
+                "schedule",
+                "none",
+                "none"
+              ]
+            },
+            {
+              "slots": [
+                "exam_2",
+                "exam",
+                "exam_3"
+              ]
+            }
+          ],
+          "orientation": "vertical"
+        },
+        "center": {
+          "visible": true,
+          "rotating": true,
+          "orientation": "vertical",
+          "pages": [
+            {
+              "slots": [
+                "ayethadis",
+                "none",
+                "none"
+              ]
+            },
+            {
+              "slots": [
+                "duaEsma",
+                "none",
+                "none"
+              ]
+            }
+          ]
+        },
+        "right": {
+          "visible": true,
+          "width": 22,
+          "rotating": true,
+          "pages": [
+            {
+              "slots": [
+                "prayer",
+                "exam_4",
+                "none"
+              ]
+            },
+            {
+              "slots": [
+                "duty",
+                "birthdays_3days",
+                "none"
+              ]
+            },
+            {
+              "slots": [
+                "weather",
+                "news",
+                "none"
+              ]
+            }
+          ]
+        },
+        "footer": {
+          "visible": true,
+          "height": 10
+        }
+      },
+      "theme": "auto-smart",
+      "headerTitleSize": 115,
+      "headerTitleFont": "theme",
+      "headerClockFont": "theme",
+      "headerDateFont": "theme"
+    },
+    {
       "id": "rec-1798055898419",
       "savedAt": "23.12 22:58",
       "themeName": "✨ Akıllı İHL (Otomatik)",
@@ -5315,86 +5409,6 @@
       "headerTitleFont": "theme",
       "headerClockFont": "theme",
       "headerDateFont": "theme"
-    },
-    {
-      "id": "rec-1798007517017",
-      "savedAt": "23.12 09:31",
-      "themeName": "✨ Akıllı İHL (Otomatik)",
-      "layout": {
-        "left": {
-          "visible": true,
-          "width": 17,
-          "rotating": true,
-          "pages": [
-            {
-              "slots": [
-                "schedule",
-                "none",
-                "none"
-              ]
-            },
-            {
-              "slots": [
-                "exam_2",
-                "exam",
-                "exam_3"
-              ]
-            }
-          ],
-          "orientation": "vertical"
-        },
-        "center": {
-          "visible": true,
-          "rotating": true,
-          "orientation": "vertical",
-          "pages": [
-            {
-              "slots": [
-                "ayethadis",
-                "none",
-                "none"
-              ]
-            }
-          ]
-        },
-        "right": {
-          "visible": true,
-          "width": 22,
-          "rotating": true,
-          "pages": [
-            {
-              "slots": [
-                "prayer",
-                "exam_4",
-                "none"
-              ]
-            },
-            {
-              "slots": [
-                "duty",
-                "none",
-                "none"
-              ]
-            },
-            {
-              "slots": [
-                "weather",
-                "news",
-                "none"
-              ]
-            }
-          ]
-        },
-        "footer": {
-          "visible": true,
-          "height": 10
-        }
-      },
-      "theme": "auto-smart",
-      "headerTitleSize": 115,
-      "headerTitleFont": "theme",
-      "headerClockFont": "theme",
-      "headerDateFont": "theme"
     }
   ],
   "smartTheme": {
@@ -5431,6 +5445,6 @@
     "day": 5,
     "time": "12:56"
   },
-  "_updatedAt": 1798058967154,
+  "_updatedAt": 1798059057160,
   "_templatesExplicit": true
 }
