@@ -20,7 +20,7 @@
     "marqueeIncludeCustom": true,
     "marqueeIncludeAyetHadis": true,
     "marqueeIncludeSpecialDays": true,
-    "marqueeIncludeTodayHistory": true,
+    "marqueeIncludeTodayHistory": false,
     "autoFullscreen": false,
     "autoFullscreenDelay": 5,
     "autoUpdateReload": true,
@@ -4666,6 +4666,6 @@
     "day": 1,
     "time": "10:25"
   },
-  "_updatedAt": 1798051819231,
+  "_updatedAt": 1798052043139,
   "_templatesExplicit": true
 }
