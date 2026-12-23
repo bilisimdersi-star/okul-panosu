@@ -5442,10 +5442,10 @@
     "ghFile": "pano-config.json"
   },
   "sim": {
-    "enabled": true,
+    "enabled": false,
     "day": 5,
     "time": "12:56"
   },
-  "_updatedAt": 1798059922155,
+  "_updatedAt": 1798060074159,
   "_templatesExplicit": true
 }
