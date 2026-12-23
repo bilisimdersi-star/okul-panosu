@@ -44,7 +44,7 @@
     "scheduleFontSize": 4,
     "ayetHadisFontSize": 2,
     "duaEsmaFontSize": 2,
-    "hutbeFontSize": 4,
+    "hutbeFontSize": 5,
     "customFontSize": 3,
     "examFontSize": 2,
     "specialDaysFontSize": 2,
@@ -2257,7 +2257,7 @@
     "fridayAutoCenter": true,
     "fridayDurationMin": 90,
     "customFontPx": 36,
-    "scrollSpeed": 2,
+    "scrollSpeed": 1,
     "displayMode": "textOnly",
     "showQr": false,
     "lastFetchedWeekKey": "",
@@ -5350,6 +5350,6 @@
     "day": 5,
     "time": "12:56"
   },
-  "_updatedAt": 1798057758170,
+  "_updatedAt": 1798057846140,
   "_templatesExplicit": true
 }
