@@ -19,10 +19,10 @@
     "marqueeText": "ISPARTA ANADOLU İMAM HATİP LİSESİ — Başarılı ve verimli bir eğitim günü dileriz.",
     "marqueeIncludeCustom": true,
     "marqueeIncludeAyetHadis": true,
-    "marqueeIncludeDua": false,
-    "marqueeIncludeEsma": false,
-    "marqueeIncludeHutbe": false,
-    "marqueeIncludeSpecialDays": true,
+    "marqueeIncludeDua": true,
+    "marqueeIncludeEsma": true,
+    "marqueeIncludeHutbe": true,
+    "marqueeIncludeSpecialDays": false,
     "marqueeIncludeTodayHistory": false,
     "autoFullscreen": false,
     "autoFullscreenDelay": 5,
@@ -2258,15 +2258,15 @@
     "fridayDurationMin": 90,
     "customFontPx": 36,
     "scrollSpeed": 2,
-    "displayMode": "auto",
-    "showQr": true,
+    "displayMode": "marquee",
+    "showQr": false,
     "lastFetchedWeekKey": "",
     "lastFetchedAt": "",
     "lastStatus": "Henüz otomatik çekim yapılmadı.",
     "current": {
       "date": "24.12.2026",
       "title": "SÖZ SORUMLULUĞU",
-      "text": "Tarih: 18.12.2026  \nSÖZ SORUMLULUĞU\nMuhterem Müslümanlar!\nBilginin hızla yayıldığı, haberin anında dünyanın öteki ucuna ulaştığı bir dönemde yaşıyoruz. Teknolojik gelişmeler, iletişim alanında bizlere büyük kolaylıklar sunarken maalesef birçok tehlikeyi de beraberinde getirmektedir. Bu tehlikelerin başında ise dezenformasyon yani yanlış bilgilerin ve uydurma haberlerin kasıtlı bir şekilde dolaşıma sokulması gelmektedir.\nAziz Müminler!\nŞu hususu üzülerek müşahede ediyoruz ki, sosyal medyada, çoğu zaman gerçek ile kurgu, doğru ile yalan birbirine karıştırılarak verilmekte; insanın saygınlığı, ailenin mahremiyeti ve toplumun huzuru hedef alınmaktadır. \nAziz Kardeşlerim Dikkat Edelim! Asılsız bir söylentinin yayılması kolay, bıraktığı izi silmek zordur. Gerçek ortaya çıksa dahi uzun süre zihinlerde şüphe kalmakta, gönüllerde açılan yaralar kapanmamaktadır. Üstelik bu durum; ailelerin dağılmasına, kurumlarımızın yıpratılmasına ve insanların birbirlerine düşman olmasına yol açmaktadır. Dolayısıyla kişinin, “Ben başkalarının gönderilerini paylaşıyorum” diyerek aslını bilmediği ya da araştırmadığı söylemlerin ve görsellerin yayılmasına ortak olması, elindeki imkânı kötüye kullanmasıdır, daha kötüsü yalanın taşıyıcılığını üstlenmesidir. Allah Resûlü (s.a.s) bir hadis-i şeriflerinde, “Her duyduğunu söylemesi kişiye günah olarak yeter!”  buyurmaktadır.\nDeğerli Müslümanlar!\nÜlkemizin coğrafi ve tarihsel konumu, aziz milletimizin dünyanın neresinde olursa olsun mazlumların yanında yer alması, her alanda olduğu gibi dijital mecralarda da uyanık olmamızı gerekli kılmaktadır. \nKıymetli Kardeşlerim! Peki, nasıl uyanık kalacağız ve ne yapacağız diye sorarsak? \n “Ey iman edenler! Eğer bir fâsık size bir haber getirirse onun doğruluğunu araştırın. Yoksa bilmeden bir topluluğa kötülük edersiniz de sonra yaptığınıza pişman olursunuz”  ayet-i kerimesini kendimize rehber edineceğiz. Belli mihraklar tarafından üretilen; birlik, beraberlik ve muhabbetimizi hedef alan sistematik bilgi çarpıtmalarına geçit vermeyeceğiz. Yüce Rabbimizin, “Hakkında kesin bilgi sahibi olmadığın şeyin peşine düşme. Çünkü kulak, göz ve kalp, bunların hepsi ondan sorumludur”  uyarısını dikkate alacağız. Söylediğimiz her sözün, paylaştığımız her bilginin ve yaptığımız her yorumun ilahi mizanda bir karşılığı olduğunu bileceğiz. \nKıymetli Müminler!\nSanal dünyadan tamamen uzak duralım demiyoruz. Bu gerçekçi bir yaklaşım değildir. Zira hak ve hakikatin daha fazla insana ulaştırılması için bu mecraları kullanmak, çağımızın bize sunduğu hem büyük bir imkân hem de bir gerekliliktir. Bununla birlikte sanal dünyanın sağladığı görünmezlik ve mesafe hissi, oradaki eylemlerin gerçek hayatta bir sonuç doğurmayacağı vehmiyle kişiyi sorumsuzca davranmaya sürüklememelidir. Kaldı ki Müslüman, sosyal medyada yer alan bir sözün ya da görselin önce kaynağını sorgulamalı, doğruluğunu araştırmalı ve resmi açıklamaları takip etmeli, sonra beğenip paylaşmalıdır. Zira Müslüman bilir ki, başkalarının görmediği ve bilmediği durumlarda dahi Cenâb-ı Hak kendisini murakabe etmektedir. \nHutbemizi, Hadîd sûresinde yer alan şu ayet-i kerimenin mealiyle bitiriyoruz: “…Nerede olursanız olun, Allah sizinle beraberdir. Ve Allah, yaptıklarınızı hakkıyla görendir. ”  \n",
+      "text": "SÖZ SORUMLULUĞU\nMuhterem Müslümanlar!\nBilginin hızla yayıldığı, haberin anında dünyanın öteki ucuna ulaştığı bir dönemde yaşıyoruz. Teknolojik gelişmeler, iletişim alanında bizlere büyük kolaylıklar sunarken maalesef birçok tehlikeyi de beraberinde getirmektedir. Bu tehlikelerin başında ise dezenformasyon yani yanlış bilgilerin ve uydurma haberlerin kasıtlı bir şekilde dolaşıma sokulması gelmektedir.\nAziz Müminler!\nŞu hususu üzülerek müşahede ediyoruz ki, sosyal medyada, çoğu zaman gerçek ile kurgu, doğru ile yalan birbirine karıştırılarak verilmekte; insanın saygınlığı, ailenin mahremiyeti ve toplumun huzuru hedef alınmaktadır. \nAziz Kardeşlerim Dikkat Edelim! Asılsız bir söylentinin yayılması kolay, bıraktığı izi silmek zordur. Gerçek ortaya çıksa dahi uzun süre zihinlerde şüphe kalmakta, gönüllerde açılan yaralar kapanmamaktadır. Üstelik bu durum; ailelerin dağılmasına, kurumlarımızın yıpratılmasına ve insanların birbirlerine düşman olmasına yol açmaktadır. Dolayısıyla kişinin, “Ben başkalarının gönderilerini paylaşıyorum” diyerek aslını bilmediği ya da araştırmadığı söylemlerin ve görsellerin yayılmasına ortak olması, elindeki imkânı kötüye kullanmasıdır, daha kötüsü yalanın taşıyıcılığını üstlenmesidir. Allah Resûlü (s.a.s) bir hadis-i şeriflerinde, “Her duyduğunu söylemesi kişiye günah olarak yeter!”  buyurmaktadır.\nDeğerli Müslümanlar!\nÜlkemizin coğrafi ve tarihsel konumu, aziz milletimizin dünyanın neresinde olursa olsun mazlumların yanında yer alması, her alanda olduğu gibi dijital mecralarda da uyanık olmamızı gerekli kılmaktadır. \nKıymetli Kardeşlerim! Peki, nasıl uyanık kalacağız ve ne yapacağız diye sorarsak? \n “Ey iman edenler! Eğer bir fâsık size bir haber getirirse onun doğruluğunu araştırın. Yoksa bilmeden bir topluluğa kötülük edersiniz de sonra yaptığınıza pişman olursunuz”  ayet-i kerimesini kendimize rehber edineceğiz. Belli mihraklar tarafından üretilen; birlik, beraberlik ve muhabbetimizi hedef alan sistematik bilgi çarpıtmalarına geçit vermeyeceğiz. Yüce Rabbimizin, “Hakkında kesin bilgi sahibi olmadığın şeyin peşine düşme. Çünkü kulak, göz ve kalp, bunların hepsi ondan sorumludur”  uyarısını dikkate alacağız. Söylediğimiz her sözün, paylaştığımız her bilginin ve yaptığımız her yorumun ilahi mizanda bir karşılığı olduğunu bileceğiz. \nKıymetli Müminler!\nSanal dünyadan tamamen uzak duralım demiyoruz. Bu gerçekçi bir yaklaşım değildir. Zira hak ve hakikatin daha fazla insana ulaştırılması için bu mecraları kullanmak, çağımızın bize sunduğu hem büyük bir imkân hem de bir gerekliliktir. Bununla birlikte sanal dünyanın sağladığı görünmezlik ve mesafe hissi, oradaki eylemlerin gerçek hayatta bir sonuç doğurmayacağı vehmiyle kişiyi sorumsuzca davranmaya sürüklememelidir. Kaldı ki Müslüman, sosyal medyada yer alan bir sözün ya da görselin önce kaynağını sorgulamalı, doğruluğunu araştırmalı ve resmi açıklamaları takip etmeli, sonra beğenip paylaşmalıdır. Zira Müslüman bilir ki, başkalarının görmediği ve bilmediği durumlarda dahi Cenâb-ı Hak kendisini murakabe etmektedir. \nHutbemizi, Hadîd sûresinde yer alan şu ayet-i kerimenin mealiyle bitiriyoruz: “…Nerede olursanız olun, Allah sizinle beraberdir. Ve Allah, yaptıklarınızı hakkıyla görendir. ”  \n",
       "pdfUrl": "",
       "pageUrl": ""
     },
@@ -5350,6 +5350,6 @@
     "day": 5,
     "time": "12:56"
   },
-  "_updatedAt": 1798056811692,
+  "_updatedAt": 1798056906127,
   "_templatesExplicit": true
 }
