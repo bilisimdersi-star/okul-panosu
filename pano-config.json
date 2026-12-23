@@ -15,8 +15,8 @@
     "timeFormat": "LT",
     "showHeaderHijri": true,
     "hijriOffset": 0,
-    "autoInternetTime": false,
-    "timeSource": "pc",
+    "autoInternetTime": true,
+    "timeSource": "internet",
     "marqueeText": "ISPARTA ANADOLU İMAM HATİP LİSESİ — Başarılı ve verimli bir eğitim günü dileriz.",
     "marqueeIncludeCustom": true,
     "marqueeIncludeAyetHadis": true,
@@ -5446,6 +5446,6 @@
     "day": 5,
     "time": "12:56"
   },
-  "_updatedAt": 1798059854264,
+  "_updatedAt": 1798059922155,
   "_templatesExplicit": true
 }
