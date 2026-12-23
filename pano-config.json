@@ -54,7 +54,7 @@
     "scheduleScrollMode": "auto",
     "ayetHadisScrollMode": "auto",
     "duaEsmaScrollMode": "auto",
-    "hutbeScrollMode": "auto",
+    "hutbeScrollMode": "always",
     "specialDaysScrollMode": "auto",
     "todayHistoryScrollMode": "auto",
     "birthdaysScrollMode": "auto",
@@ -5350,6 +5350,6 @@
     "day": 5,
     "time": "12:56"
   },
-  "_updatedAt": 1798057357168,
+  "_updatedAt": 1798057426877,
   "_templatesExplicit": true
 }
