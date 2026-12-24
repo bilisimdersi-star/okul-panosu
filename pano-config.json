@@ -2260,7 +2260,7 @@
     "fridayDurationMin": 90,
     "customFontPx": 50,
     "scrollSpeed": 1,
-    "displayMode": "marquee",
+    "displayMode": "qrFocus",
     "showQr": true,
     "lastFetchedWeekKey": "",
     "lastFetchedAt": "",
@@ -4504,7 +4504,14 @@
       "pages": [
         {
           "slots": [
-            "hutbe",
+            "ayethadis",
+            "none",
+            "none"
+          ]
+        },
+        {
+          "slots": [
+            "duaEsma",
             "none",
             "none"
           ]
@@ -5013,6 +5020,93 @@
   ],
   "recentTemplates": [
     {
+      "id": "rec-1798142749913",
+      "savedAt": "24.12 23:05",
+      "themeName": "✨ Akıllı İHL (Otomatik)",
+      "layout": {
+        "left": {
+          "visible": true,
+          "width": 20,
+          "rotating": true,
+          "pages": [
+            {
+              "slots": [
+                "schedule",
+                "none",
+                "none"
+              ]
+            },
+            {
+              "slots": [
+                "exam_2",
+                "exam",
+                "exam_3"
+              ]
+            }
+          ],
+          "orientation": "vertical"
+        },
+        "center": {
+          "visible": true,
+          "rotating": true,
+          "orientation": "vertical",
+          "pages": [
+            {
+              "slots": [
+                "ayethadis",
+                "none",
+                "none"
+              ]
+            },
+            {
+              "slots": [
+                "duaEsma",
+                "none",
+                "none"
+              ]
+            }
+          ]
+        },
+        "right": {
+          "visible": true,
+          "width": 22,
+          "rotating": true,
+          "pages": [
+            {
+              "slots": [
+                "prayer",
+                "exam_4",
+                "none"
+              ]
+            },
+            {
+              "slots": [
+                "duty",
+                "birthdays_3days",
+                "none"
+              ]
+            },
+            {
+              "slots": [
+                "weather",
+                "news",
+                "none"
+              ]
+            }
+          ]
+        },
+        "footer": {
+          "visible": true,
+          "height": 10
+        }
+      },
+      "theme": "auto-smart",
+      "headerTitleSize": 115,
+      "headerTitleFont": "theme",
+      "headerClockFont": "theme",
+      "headerDateFont": "theme"
+    },
+    {
       "id": "rec-1798123945952",
       "savedAt": "24.12 17:52",
       "themeName": "✨ Akıllı İHL (Otomatik)",
@@ -5345,86 +5439,6 @@
       "headerTitleFont": "theme",
       "headerClockFont": "theme",
       "headerDateFont": "theme"
-    },
-    {
-      "id": "rec-1798051815393",
-      "savedAt": "23.12 21:50",
-      "themeName": "✨ Akıllı İHL (Otomatik)",
-      "layout": {
-        "left": {
-          "visible": true,
-          "width": 20,
-          "rotating": true,
-          "pages": [
-            {
-              "slots": [
-                "schedule",
-                "none",
-                "none"
-              ]
-            },
-            {
-              "slots": [
-                "exam_2",
-                "exam",
-                "exam_3"
-              ]
-            }
-          ],
-          "orientation": "vertical"
-        },
-        "center": {
-          "visible": true,
-          "rotating": true,
-          "orientation": "vertical",
-          "pages": [
-            {
-              "slots": [
-                "ayethadis",
-                "none",
-                "none"
-              ]
-            }
-          ]
-        },
-        "right": {
-          "visible": true,
-          "width": 22,
-          "rotating": true,
-          "pages": [
-            {
-              "slots": [
-                "prayer",
-                "exam_4",
-                "none"
-              ]
-            },
-            {
-              "slots": [
-                "duty",
-                "birthdays_3days",
-                "none"
-              ]
-            },
-            {
-              "slots": [
-                "weather",
-                "news",
-                "none"
-              ]
-            }
-          ]
-        },
-        "footer": {
-          "visible": true,
-          "height": 10
-        }
-      },
-      "theme": "auto-smart",
-      "headerTitleSize": 115,
-      "headerTitleFont": "theme",
-      "headerClockFont": "theme",
-      "headerDateFont": "theme"
     }
   ],
   "smartTheme": {
@@ -5461,6 +5475,6 @@
     "day": 5,
     "time": "12:56"
   },
-  "_updatedAt": 1798142663286,
+  "_updatedAt": 1798142749914,
   "_templatesExplicit": true
 }
