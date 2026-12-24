@@ -2264,7 +2264,7 @@
     "showQr": true,
     "lastFetchedWeekKey": "",
     "lastFetchedAt": "",
-    "lastStatus": "✅ Word yüklendi (Muhasebe1.docx • 19:58)",
+    "lastStatus": "❌ Otomatik erişim sağlanamadı (CORS / ağ engeli olabilir). \"Metin / HTML Yapıştır\" ile ekleyebilirsiniz.",
     "current": {
       "date": "25.12.2026",
       "title": "MUHASEBE",
@@ -4929,6 +4929,86 @@
       "headerTitleFont": "theme",
       "headerClockFont": "theme",
       "headerDateFont": "theme"
+    },
+    {
+      "id": "tpl-1798131530156",
+      "name": "v34",
+      "builtIn": false,
+      "layout": {
+        "left": {
+          "visible": true,
+          "width": 20,
+          "rotating": true,
+          "pages": [
+            {
+              "slots": [
+                "schedule",
+                "none",
+                "none"
+              ]
+            },
+            {
+              "slots": [
+                "exam_2",
+                "exam",
+                "exam_3"
+              ]
+            }
+          ],
+          "orientation": "vertical"
+        },
+        "center": {
+          "visible": true,
+          "rotating": true,
+          "orientation": "vertical",
+          "pages": [
+            {
+              "slots": [
+                "hutbe",
+                "none",
+                "none"
+              ]
+            }
+          ]
+        },
+        "right": {
+          "visible": true,
+          "width": 22,
+          "rotating": true,
+          "pages": [
+            {
+              "slots": [
+                "prayer",
+                "exam_4",
+                "none"
+              ]
+            },
+            {
+              "slots": [
+                "duty",
+                "birthdays_3days",
+                "none"
+              ]
+            },
+            {
+              "slots": [
+                "weather",
+                "news",
+                "none"
+              ]
+            }
+          ]
+        },
+        "footer": {
+          "visible": true,
+          "height": 10
+        }
+      },
+      "theme": "auto-smart",
+      "headerTitleSize": 115,
+      "headerTitleFont": "theme",
+      "headerClockFont": "theme",
+      "headerDateFont": "theme"
     }
   ],
   "recentTemplates": [
@@ -5381,6 +5461,6 @@
     "day": 5,
     "time": "12:56"
   },
-  "_updatedAt": 1798131509930,
+  "_updatedAt": 1798142103379,
   "_templatesExplicit": true
 }
