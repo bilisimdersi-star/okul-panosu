@@ -2261,7 +2261,7 @@
     "customFontPx": 36,
     "scrollSpeed": 1,
     "displayMode": "textOnly",
-    "showQr": false,
+    "showQr": true,
     "lastFetchedWeekKey": "",
     "lastFetchedAt": "",
     "lastStatus": "❌ Otomatik erişim sağlanamadı (CORS / ağ engeli olabilir). \"Metin / HTML Yapıştır\" ile ekleyebilirsiniz.",
@@ -4458,7 +4458,7 @@
       "scrollMode": "always"
     }
   ],
-  "activeTemplateId": "custom",
+  "activeTemplateId": "tpl-1798087074842",
   "layout": {
     "left": {
       "visible": true,
@@ -4756,13 +4756,13 @@
       "headerDateFont": "theme"
     },
     {
-      "id": "tpl-1797884812392",
-      "name": "V31",
+      "id": "tpl-1798007681417",
+      "name": "V32",
       "builtIn": false,
       "layout": {
         "left": {
           "visible": true,
-          "width": 17,
+          "width": 20,
           "rotating": true,
           "pages": [
             {
@@ -4836,8 +4836,8 @@
       "headerDateFont": "theme"
     },
     {
-      "id": "tpl-1798007681417",
-      "name": "V32",
+      "id": "tpl-1798087074842",
+      "name": "v33",
       "builtIn": false,
       "layout": {
         "left": {
@@ -4873,6 +4873,13 @@
                 "none",
                 "none"
               ]
+            },
+            {
+              "slots": [
+                "duaEsma",
+                "none",
+                "none"
+              ]
             }
           ]
         },
@@ -4891,7 +4898,7 @@
             {
               "slots": [
                 "duty",
-                "none",
+                "birthdays_3days",
                 "none"
               ]
             },
@@ -5366,6 +5373,6 @@
     "day": 5,
     "time": "12:56"
   },
-  "_updatedAt": 1798087063582,
+  "_updatedAt": 1798123774657,
   "_templatesExplicit": true
 }
