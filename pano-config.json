@@ -2258,7 +2258,7 @@
     "triggerMode": "manual",
     "fridayAutoCenter": true,
     "fridayDurationMin": 90,
-    "customFontPx": 36,
+    "customFontPx": 50,
     "scrollSpeed": 1,
     "displayMode": "marquee",
     "showQr": true,
@@ -5461,6 +5461,6 @@
     "day": 5,
     "time": "12:56"
   },
-  "_updatedAt": 1798142567202,
+  "_updatedAt": 1798142663286,
   "_templatesExplicit": true
 }
