@@ -2260,7 +2260,7 @@
     "fridayDurationMin": 90,
     "customFontPx": 36,
     "scrollSpeed": 1,
-    "displayMode": "auto",
+    "displayMode": "marquee",
     "showQr": true,
     "lastFetchedWeekKey": "",
     "lastFetchedAt": "",
@@ -5461,6 +5461,6 @@
     "day": 5,
     "time": "12:56"
   },
-  "_updatedAt": 1798142480787,
+  "_updatedAt": 1798142567202,
   "_templatesExplicit": true
 }
