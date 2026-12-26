@@ -29,7 +29,7 @@
     "autoFullscreenDelay": 5,
     "autoUpdateReload": true,
     "autoUpdateMinutes": 3,
-    "marqueeSpeed": 10,
+    "marqueeSpeed": 2,
     "marqueeSize": 7,
     "marqueeColorMode": "theme",
     "marqueeColor": "#d8000c",
@@ -2259,7 +2259,7 @@
     "fridayAutoCenter": true,
     "fridayDurationMin": 90,
     "customFontPx": 96,
-    "scrollSpeed": 1,
+    "scrollSpeed": 10,
     "displayMode": "auto",
     "showQr": true,
     "lastFetchedWeekKey": "",
@@ -5461,6 +5461,6 @@
     "day": 5,
     "time": "12:56"
   },
-  "_updatedAt": 1798282468134,
+  "_updatedAt": 1798282551914,
   "_templatesExplicit": true
 }
