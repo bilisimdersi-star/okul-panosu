@@ -4558,7 +4558,7 @@
       "scrollMode": "always"
     }
   ],
-  "activeTemplateId": "custom",
+  "activeTemplateId": "tpl-1798286369170",
   "layout": {
     "left": {
       "visible": true,
@@ -4718,8 +4718,8 @@
       "headerDateFont": "theme"
     },
     {
-      "id": "tpl-1798285469877",
-      "name": "v48",
+      "id": "tpl-1798286369170",
+      "name": "v49",
       "builtIn": false,
       "layout": {
         "left": {
@@ -4752,7 +4752,14 @@
             {
               "slots": [
                 "ayethadis",
-                "hutbe",
+                "none",
+                "none"
+              ]
+            },
+            {
+              "slots": [
+                "duaEsma",
+                "none",
                 "none"
               ]
             }
@@ -5255,6 +5262,6 @@
     "day": 5,
     "time": "12:56"
   },
-  "_updatedAt": 1798286358211,
+  "_updatedAt": 1798286502172,
   "_templatesExplicit": true
 }
