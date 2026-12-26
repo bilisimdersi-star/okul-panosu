@@ -46,7 +46,7 @@
     "scheduleFontSize": 4,
     "ayetHadisFontSize": 2,
     "duaEsmaFontSize": 2,
-    "hutbeFontSize": 5,
+    "hutbeFontSize": 4,
     "customFontSize": 3,
     "examFontSize": 2,
     "specialDaysFontSize": 2,
@@ -5468,6 +5468,6 @@
     "day": 5,
     "time": "12:56"
   },
-  "_updatedAt": 1798282754854,
+  "_updatedAt": 1798283066627,
   "_templatesExplicit": true
 }
