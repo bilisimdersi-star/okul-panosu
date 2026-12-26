@@ -2589,9 +2589,284 @@
     "useLiveWiki": false,
     "list": [
       {
-        "date": "05.12",
-        "year": "1934",
-        "text": "Türkiye'de kadınlara milletvekili seçme ve seçilme hakkı tanındı."
+        "date": "27.12",
+        "year": "1919",
+        "text": "Heyet-i Temsiliye Ankara'ya geldi; Millî Mücadele'nin yönetim merkezi Ankara oldu."
+      },
+      {
+        "date": "20.12",
+        "year": "2013",
+        "text": "Avrasya Tüneli ve Marmaray'ın da içinde yer aldığı büyük İstanbul ulaşım hamlesi ivme kazandı."
+      },
+      {
+        "date": "17.12",
+        "year": "2020",
+        "text": "Türksat 5A uydusu uzaya fırlatıldı; Türkiye'nin haberleşme kapasitesi güçlendi."
+      },
+      {
+        "date": "29.10",
+        "year": "2023",
+        "text": "Cumhuriyetin 100. yılı kutlandı; TCG Anadolu ve yerli teknoloji vizyonu öne çıktı."
+      },
+      {
+        "date": "29.10",
+        "year": "1998",
+        "text": "Boğaz geçişi ve raylı sistem vizyonunun öncü adımlarıyla Marmaray süreci ivme kazandı."
+      },
+      {
+        "date": "29.10",
+        "year": "1923",
+        "text": "TBMM'de Cumhuriyet ilan edildi; yeni Türk Devleti'nin yönetim biçimi kesinleşti."
+      },
+      {
+        "date": "02.10",
+        "year": "1187",
+        "text": "Selahaddin Eyyubi komutasındaki İslam ordusu Kudüs'ü fethederek şehirde İslam hakimiyetini yeniden tesis etti."
+      },
+      {
+        "date": "30.09",
+        "year": "1520",
+        "text": "Kanuni Sultan Süleyman tahta çıktı; hukuk, mimari ve denizlerde güçlü bir dönem başladı."
+      },
+      {
+        "date": "28.09",
+        "year": "1538",
+        "text": "Preveze Deniz Zaferi ile Akdeniz bir Türk gölü hâline geldi; deniz hakimiyeti pekişti."
+      },
+      {
+        "date": "17.09",
+        "year": "1076",
+        "text": "Miryokefalon Zaferi ile Anadolu'nun \"Türkiye\" olduğu kesinleşti; Bizans'ın üstünlüğü sona erdi."
+      },
+      {
+        "date": "13.09",
+        "year": "1951",
+        "text": "Millî eğitim tarihinde iz bırakan kurumların gelişimiyle Anadolu imam hatip geleneği kökleşti."
+      },
+      {
+        "date": "30.08",
+        "year": "1922",
+        "text": "Büyük Taarruz ve Başkomutanlık Meydan Muharebesi zaferle sonuçlandı."
+      },
+      {
+        "date": "26.08",
+        "year": "1071",
+        "text": "Malazgirt Zaferi ile Anadolu'nun kapıları Türklere açıldı; İslam medeniyetinin temeli atıldı."
+      },
+      {
+        "date": "24.08",
+        "year": "1516",
+        "text": "Mercidabık Zaferi ile Suriye ve Filistin toprakları Osmanlı hakimiyetine girdi."
+      },
+      {
+        "date": "23.08",
+        "year": "1921",
+        "text": "Sakarya Meydan Muharebesi kazanıldı; Türk ordusunun geri çekilişi sona erdi."
+      },
+      {
+        "date": "15.08",
+        "year": "1277",
+        "text": "Karamanoğlu Mehmed Bey Türkçe'yi resmî dil ilan etti; millî kültür ve dil bilinci güçlendi."
+      },
+      {
+        "date": "07.08",
+        "year": "1037",
+        "text": "İslam dünyasının büyük hekimi ve filozofu İbn-i Sînâ'nın mirası tıp tarihinde derin iz bıraktı."
+      },
+      {
+        "date": "24.07",
+        "year": "1923",
+        "text": "Lozan Barış Antlaşması imzalandı; Türkiye'nin bağımsızlığı uluslararası alanda tescillendi."
+      },
+      {
+        "date": "20.07",
+        "year": "1974",
+        "text": "Kıbrıs Barış Harekâtı ile adadaki Türk varlığının güvenliği sağlandı."
+      },
+      {
+        "date": "20.07",
+        "year": "1402",
+        "text": "Ankara Savaşı yaşandı; Fetret Devri'ne rağmen Anadolu'da birlik arayışı sürdü."
+      },
+      {
+        "date": "17.07",
+        "year": "622",
+        "text": "Hicret gerçekleşti; İslam takviminin başlangıcı ve Medine'de İslam toplumunun temeli atıldı."
+      },
+      {
+        "date": "15.07",
+        "year": "2016",
+        "text": "Millî iradeye ve demokrasiye yönelik darbe girişimi milletin kararlılığıyla bertaraf edildi."
+      },
+      {
+        "date": "10.07",
+        "year": "751",
+        "text": "Talas Savaşı ile Türkler ve Müslümanlar ilk büyük iş birliğini yaptı; kâğıt ve ilim aktarımı hızlandı."
+      },
+      {
+        "date": "04.07",
+        "year": "1187",
+        "text": "Hıttin Zaferi kazanıldı; Selahaddin Eyyubi liderliğinde Kudüs'ün fethine giden yol açıldı."
+      },
+      {
+        "date": "24.06",
+        "year": "1923",
+        "text": "Lozan Barış Antlaşması'nın imzalanmasına giden son diplomatik mutabakat sağlandı."
+      },
+      {
+        "date": "11.06",
+        "year": "1826",
+        "text": "Askerî modernleşme adımları kapsamında yeni düzenlemeler gündeme geldi."
+      },
+      {
+        "date": "03.06",
+        "year": "1926",
+        "text": "Takrir-i Sükûn ve imar hamleleriyle başkent Ankara'nın altyapısı hızla gelişti."
+      },
+      {
+        "date": "29.05",
+        "year": "1453",
+        "text": "Fatih Sultan Mehmet komutasındaki Osmanlı ordusu İstanbul'u fethetti; Yeni Çağ başladı."
+      },
+      {
+        "date": "23.05",
+        "year": "1040",
+        "text": "Dandanakan Savaşı kazanıldı ve Büyük Selçuklu Devleti resmen kuruldu."
+      },
+      {
+        "date": "19.05",
+        "year": "1919",
+        "text": "Gazi Mustafa Kemal Atatürk Samsun'a çıktı; Kurtuluş Savaşı ve gençlik bayramının başlangıcı oldu."
+      },
+      {
+        "date": "12.05",
+        "year": "921",
+        "text": "İbn Fadlan'ın İdil Bulgar elçiliğiyle Türkler arasında İslam kültürünün yayılışı belgelendi."
+      },
+      {
+        "date": "01.05",
+        "year": "1925",
+        "text": "Ankara Hukuk Mektebi'nin temelleri atıldı; Cumhuriyet hukuk eğitimi kurumsallaştı."
+      },
+      {
+        "date": "27.04",
+        "year": "1509",
+        "text": "İstanbul'da yaşanan büyük depremin ardından vakıf ve imar seferberliği başlatıldı."
+      },
+      {
+        "date": "23.04",
+        "year": "1920",
+        "text": "Türkiye Büyük Millet Meclisi Ankara'da açıldı; millî irade kurumsallaştı."
+      },
+      {
+        "date": "11.04",
+        "year": "1920",
+        "text": "Birinci Meclis'in açılış hazırlıkları tamamlandı; millî egemenlik zemini güçlendi."
+      },
+      {
+        "date": "05.04",
+        "year": "1920",
+        "text": "Anadolu Ajansı kuruldu; Millî Mücadele'nin sesi dünyaya duyurulmaya başlandı."
+      },
+      {
+        "date": "31.03",
+        "year": "627",
+        "text": "Hendek Gazvesi ile savunma stratejisi başarıya ulaştı; Medine'nin güvenliği pekişti."
+      },
+      {
+        "date": "23.03",
+        "year": "625",
+        "text": "Uhud Gazvesi yaşandı; stratejik disiplin ve istişarenin önemi tarihe not düşüldü."
+      },
+      {
+        "date": "18.03",
+        "year": "1915",
+        "text": "Çanakkale Deniz Zaferi kazanıldı; milletin inanç ve fedakârlığıyla \"Çanakkale Geçilmez\" dendi."
+      },
+      {
+        "date": "17.03",
+        "year": "624",
+        "text": "Bedir Gazvesi kazanıldı; İslam'ın ilk büyük zaferi ve devletleşme adımı atıldı."
+      },
+      {
+        "date": "12.03",
+        "year": "1921",
+        "text": "İstiklâl Marşı TBMM tarafından millî marş olarak kabul edildi; Mehmet Akif ölümsüzleşti."
+      },
+      {
+        "date": "06.03",
+        "year": "1922",
+        "text": "Sakarya sonrası diplomatik temaslar güçlendi; Millî Mücadele'nin meşruiyeti pekişti."
+      },
+      {
+        "date": "03.03",
+        "year": "1924",
+        "text": "Tevhid-i Tedrisat Kanunu kabul edildi; eğitimde birlik ve çağdaşlaşma adımı atıldı."
+      },
+      {
+        "date": "26.02",
+        "year": "1326",
+        "text": "Orhan Gazi döneminde Bursa'nın fethi tamamlandı; Osmanlı'nın ilk başkentlerinden biri oldu."
+      },
+      {
+        "date": "20.02",
+        "year": "1451",
+        "text": "II. Murad vefat etti; Fatih Sultan Mehmet ikinci kez Osmanlı tahtına çıktı."
+      },
+      {
+        "date": "17.02",
+        "year": "1923",
+        "text": "İzmir İktisat Kongresi toplandı; millî ekonomi ve yerli üretimin esasları belirlendi."
+      },
+      {
+        "date": "09.02",
+        "year": "1920",
+        "text": "Türk Ocakları ve millî kültür kurumlarının Anadolu'daki teşkilatlanması güçlendi."
+      },
+      {
+        "date": "30.01",
+        "year": "1923",
+        "text": "Lozan Barış Konferansı'nda mübadele ve temel başlıklar netleşmeye başladı."
+      },
+      {
+        "date": "27.01",
+        "year": "1299",
+        "text": "Osmanlı Devleti'nin Söğüt'te kuruluş süreci tamamlanarak cihan devletine giden yol başladı."
+      },
+      {
+        "date": "22.01",
+        "year": "1517",
+        "text": "Ridaniye Zaferi sonrası Mısır ve Hicaz Osmanlı yönetimine geçti; hilafet İstanbul'a intikal etti."
+      },
+      {
+        "date": "17.01",
+        "year": "1925",
+        "text": "Aşar vergisi kaldırıldı; kırsal üretim ve çiftçi üzerindeki mali yük hafifletildi."
+      },
+      {
+        "date": "11.01",
+        "year": "630",
+        "text": "Mekke'nin Fethi gerçekleşti; Kâbe putlardan arındırıldı ve geniş kapsamlı af ilan edildi."
+      },
+      {
+        "date": "09.01",
+        "year": "2021",
+        "text": "Türksat 5B uydusu yörüngeye gönderildi; yüksek hızlı uydu interneti altyapısı genişledi."
+      },
+      {
+        "date": "04.01",
+        "year": "1809",
+        "text": "Louis Braille doğdu; görme engelliler için okuma-yazma devriminin kapısı açıldı."
+      },
+      {
+        "date": "01.01",
+        "year": "1926",
+        "text": "Miladi takvim ve uluslararası saat uygulamasıyla Türkiye'de zaman birliği sağlandı."
+      },
+      {
+        "date": "01.01",
+        "year": "1502",
+        "text": "Şah İsmail'in yükselişiyle Doğu ve İran coğrafyasında yeni siyasi dengeler şekillendi."
       },
       {
         "date": "05.12",
@@ -5262,6 +5537,6 @@
     "day": 5,
     "time": "12:56"
   },
-  "_updatedAt": 1798286837508,
+  "_updatedAt": 1798313271007,
   "_templatesExplicit": true
 }
