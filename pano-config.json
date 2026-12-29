@@ -2381,7 +2381,7 @@
     "city": "ISPARTA",
     "showHijri": true,
     "showCountdown": true,
-    "fontSize": 2,
+    "fontSize": 1,
     "customTable": {}
   },
   "specialDays": {
@@ -6333,6 +6333,6 @@
     "day": 5,
     "time": "12:56"
   },
-  "_updatedAt": 1798564903155,
+  "_updatedAt": 1798565078076,
   "_templatesExplicit": true
 }
