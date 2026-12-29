@@ -33,7 +33,7 @@
     "marqueeSize": 7,
     "marqueeColorMode": "theme",
     "marqueeColor": "#d8000c",
-    "rotationSeconds": 10,
+    "rotationSeconds": 15,
     "centerRotationSeconds": 90,
     "leftDuty": true,
     "leftCustom": true,
@@ -51,7 +51,7 @@
     "examFontSize": 2,
     "specialDaysFontSize": 2,
     "todayHistoryFontSize": 2,
-    "birthdaysFontSize": 2,
+    "birthdaysFontSize": 1,
     "dutyScrollMode": "auto",
     "scheduleScrollMode": "auto",
     "ayetHadisScrollMode": "auto",
@@ -6354,6 +6354,6 @@
     "day": 5,
     "time": "12:56"
   },
-  "_updatedAt": 1798565453217,
+  "_updatedAt": 1798565559295,
   "_templatesExplicit": true
 }
