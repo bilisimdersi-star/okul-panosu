@@ -5445,10 +5445,10 @@
   ],
   "examDates": {
     "title": "Sınav Tarihleri",
-    "displayMode": "todayAndNext",
+    "displayMode": "all",
     "fontSize": 2,
     "scrollMode": "auto",
-    "note": "Fotoğraflı kimlik kartı zorunludur; cep telefonu ve elektronik alet yasaktır.",
+    "note": "Öğrencilerimize Sınavlarında Başarılar Dileriz.",
     "list": [
       {
         "date": "2027-01-04",
@@ -6331,6 +6331,6 @@
     "day": 5,
     "time": "12:56"
   },
-  "_updatedAt": 1798562994793,
+  "_updatedAt": 1798563102789,
   "_templatesExplicit": true
 }
