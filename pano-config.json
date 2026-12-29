@@ -5446,84 +5446,86 @@
   "examDates": {
     "title": "Sınav Tarihleri",
     "displayMode": "all",
-    "fontSize": 5,
+    "colorMode": "day",
+    "fontSize": 2,
+    "customFontPx": 0,
     "scrollMode": "auto",
     "note": "Öğrencilerimize Sınavlarında Başarılar Dileriz.",
     "list": [
       {
         "date": "2027-01-04",
         "slot": "2. Ders",
-        "text": "9A-9E Fizik • 10A-10D Fizik • 11A Fizik • 11B-11D Psikoloji • 12A Fizik • 12B-12D Sosyoloji"
+        "text": "9A/B/C/D/E Fizik • 10A/B/C/D Fizik • 11A Fizik • 11B/C/D Psikoloji • 12A Fizik • 12B/C/D Sosyoloji"
       },
       {
         "date": "2027-01-04",
         "slot": "4. Ders",
-        "text": "10A-10D Felsefe • 11A-11D Felsefe • 12A-12D Dinler Tarihi"
+        "text": "10A/B/C/D Felsefe • 11A/B/C/D Felsefe • 12A/B/C/D Dinler Tarihi"
       },
       {
         "date": "2027-01-05",
         "slot": "2. Ders",
-        "text": "9A-9E Biyoloji • 10A-10D Biyoloji • 11A Biyoloji • 11B-11D Fıkıh Okumaları • 12A Biyoloji • 12B-12D Tefsir Okumaları"
+        "text": "9A/B/C/D/E Biyoloji • 10A/B/C/D Biyoloji • 11A Biyoloji • 11B/C/D Fıkıh Okumaları • 12A Biyoloji • 12B/C/D Tefsir Okumaları"
       },
       {
         "date": "2027-01-05",
         "slot": "4. Ders",
-        "text": "9A-9E Tarih • 10A-10D Tarih • 11A-11D Tarih • 12A-12D T.C. İnkılap Tarihi ve Atatürkçülük"
+        "text": "9A/B/C/D/E Tarih • 10A/B/C/D Tarih • 11A/B/C/D Tarih • 12A/B/C/D T.C. İnkılap Tarihi ve Atatürkçülük"
       },
       {
         "date": "2027-01-06",
         "slot": "2. Ders",
-        "text": "9A-9E Matematik"
+        "text": "9A/B/C/D/E Matematik"
       },
       {
         "date": "2027-01-06",
         "slot": "4. Ders",
-        "text": "10A-10D Arapça • 11A-11D Mesleki Arapça • 12A-12D Mesleki Arapça"
+        "text": "10A/B/C/D Arapça • 11A/B/C/D Mesleki Arapça • 12A/B/C/D Mesleki Arapça"
       },
       {
         "date": "2027-01-07",
         "slot": "2. Ders",
-        "text": "9A-9E Kimya • 10A-10D Kimya • 11A Kimya • 12A Kimya • 12B-12D Çağdaş Türk ve Dünya Tarihi"
+        "text": "9A/B/C/D/E Kimya • 10A/B/C/D Kimya • 11A Kimya • 12A Kimya • 12B/C/D Çağdaş Türk ve Dünya Tarihi"
       },
       {
         "date": "2027-01-07",
         "slot": "4. Ders",
-        "text": "9A-9E Coğrafya • 10A-10D Coğrafya • 11B-11D Coğrafya • 12B-12D Coğrafya"
+        "text": "9A/B/C/D/E Coğrafya • 10A/B/C/D Coğrafya • 11B/C/D Coğrafya • 12B/C/D Coğrafya"
       },
       {
         "date": "2027-01-08",
         "slot": "4. Ders",
-        "text": "9A-9E Türk Dili ve Edebiyatı • 10A-10D Türk Dili ve Edebiyatı • 11A-11D Türk Dili ve Edebiyatı • 12A-12D Türk Dili ve Edebiyatı"
+        "text": "9A/B/C/D/E Türk Dili ve Edebiyatı • 10A/B/C/D Türk Dili ve Edebiyatı • 11A/B/C/D Türk Dili ve Edebiyatı • 12A/B/C/D Türk Dili ve Edebiyatı"
       },
       {
         "date": "2027-01-11",
         "slot": "2. Ders",
-        "text": "9A-9E Yabancı Dil • 10A-10D Yabancı Dil • 11A-11D Yabancı Dil • 12A-12D Yabancı Dil"
+        "text": "9A/B/C/D/E Yabancı Dil • 10A/B/C/D Yabancı Dil • 11A/B/C/D Yabancı Dil • 12A/B/C/D Yabancı Dil"
       },
       {
         "date": "2027-01-11",
         "slot": "4. Ders",
-        "text": "9A-9E Arapça • 10D Osmanlı Türkçesi • 11B-11D Türk Kültür ve Medeniyeti • 12A-12D Kelam"
+        "text": "9A/B/C/D/E Arapça • 10D Osmanlı Türkçesi • 11B/C/D Türk Kültür ve Medeniyeti • 12A/B/C/D Kelam"
       },
       {
         "date": "2027-01-12",
         "slot": "2. Ders",
-        "text": "9A-9E Temel Dini Bilgiler • 10A-10D Matematik • 11A-11B Matematik / 11C-11D S. Temel Matematik • 12A-12B Matematik"
+        "text": "9A/B/C/D/E Temel Dini Bilgiler • 10A/B/C/D Matematik • 11A/B Matematik • 11C/D S. Temel Matematik • 12A/B Matematik"
       },
       {
         "date": "2027-01-12",
         "slot": "4. Ders",
-        "text": "10A-10D Fıkıh • 11A-11D Tefsir • 12A-12D İslam Kültür ve Medeniyeti"
+        "text": "10A/B/C/D Fıkıh • 11A/B/C/D Tefsir • 12A/B/C/D İslam Kültür ve Medeniyeti"
       },
       {
         "date": "2027-01-13",
         "slot": "2. Ders",
-        "text": "9A-9E Sağlık Bilgisi ve Trafik • 10A-10D Siyer • 11A-11D Hitabet • 12B-12D Temel Matematik"
+        "text": "9A/B/C/D/E Sağlık Bilgisi ve Trafik • 10A/B/C/D Siyer • 11A/B/C/D Hitabet • 12B/C/D Temel Matematik"
       },
       {
         "date": "2027-01-13",
         "slot": "4. Ders",
-        "text": "10A-10D Hadis • 11A-11D Akaid • 12C-12D Mantık"
+        "text": "10A/B/C/D Hadis • 11A/B/C/D Akaid • 12C/D Mantık"
       }
     ]
   },
@@ -6338,6 +6340,6 @@
     "day": 5,
     "time": "12:56"
   },
-  "_updatedAt": 1798564020156,
+  "_updatedAt": 1798564165845,
   "_templatesExplicit": true
 }
