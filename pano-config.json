@@ -33,7 +33,7 @@
     "marqueeSize": 7,
     "marqueeColorMode": "theme",
     "marqueeColor": "#d8000c",
-    "rotationSeconds": 15,
+    "rotationSeconds": 18,
     "centerRotationSeconds": 90,
     "leftDuty": true,
     "leftCustom": true,
@@ -6354,6 +6354,6 @@
     "day": 5,
     "time": "12:56"
   },
-  "_updatedAt": 1798565708116,
+  "_updatedAt": 1798565781938,
   "_templatesExplicit": true
 }
