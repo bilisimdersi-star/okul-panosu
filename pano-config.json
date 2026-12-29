@@ -33,7 +33,7 @@
     "marqueeSize": 7,
     "marqueeColorMode": "theme",
     "marqueeColor": "#d8000c",
-    "rotationSeconds": 18,
+    "rotationSeconds": 20,
     "centerRotationSeconds": 90,
     "leftDuty": true,
     "leftCustom": true,
@@ -5881,6 +5881,93 @@
       "headerTitleFont": "theme",
       "headerClockFont": "theme",
       "headerDateFont": "theme"
+    },
+    {
+      "id": "tpl-1798566169624",
+      "name": "v54",
+      "builtIn": false,
+      "layout": {
+        "left": {
+          "visible": true,
+          "width": 20,
+          "rotating": true,
+          "pages": [
+            {
+              "slots": [
+                "schedule",
+                "none",
+                "none"
+              ]
+            },
+            {
+              "slots": [
+                "exam_2",
+                "exam",
+                "exam_4"
+              ]
+            }
+          ],
+          "orientation": "vertical"
+        },
+        "center": {
+          "visible": true,
+          "rotating": true,
+          "orientation": "horizontal",
+          "pages": [
+            {
+              "slots": [
+                "duty",
+                "ayethadis",
+                "none"
+              ]
+            },
+            {
+              "slots": [
+                "birthdays_week",
+                "duaEsma",
+                "none"
+              ]
+            },
+            {
+              "slots": [
+                "duty",
+                "prayer",
+                "none"
+              ]
+            }
+          ]
+        },
+        "right": {
+          "visible": true,
+          "width": 25,
+          "rotating": false,
+          "pages": [
+            {
+              "slots": [
+                "examDates",
+                "none",
+                "none"
+              ]
+            },
+            {
+              "slots": [
+                "duty",
+                "birthdays_3days",
+                "none"
+              ]
+            }
+          ]
+        },
+        "footer": {
+          "visible": true,
+          "height": 10
+        }
+      },
+      "theme": "auto-smart",
+      "headerTitleSize": 115,
+      "headerTitleFont": "theme",
+      "headerClockFont": "theme",
+      "headerDateFont": "theme"
     }
   ],
   "recentTemplates": [
@@ -6354,6 +6441,6 @@
     "day": 5,
     "time": "12:56"
   },
-  "_updatedAt": 1798566064689,
+  "_updatedAt": 1798566169624,
   "_templatesExplicit": true
 }
