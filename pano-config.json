@@ -5450,7 +5450,7 @@
     "fontSize": 3,
     "customFontPx": 0,
     "scrollMode": "auto",
-    "note": "Öğrencilerimize Sınavlarında Başarılar Dileriz.",
+    "note": "*** Öğrencilerimize Sınavlarında Başarılar Dileriz ***",
     "list": [
       {
         "date": "2027-01-04",
@@ -5549,7 +5549,7 @@
       "scrollMode": "always"
     }
   ],
-  "activeTemplateId": "custom",
+  "activeTemplateId": "tpl-1798566169624",
   "layout": {
     "left": {
       "visible": true,
@@ -6441,6 +6441,6 @@
     "day": 5,
     "time": "12:56"
   },
-  "_updatedAt": 1798566169624,
+  "_updatedAt": 1798604016626,
   "_templatesExplicit": true
 }
