@@ -5446,7 +5446,7 @@
   ],
   "examDates": {
     "title": "Sınav Tarihleri",
-    "displayMode": "all",
+    "displayMode": "todayAndNext",
     "colorMode": "day",
     "fontSize": 3,
     "customFontPx": 0,
@@ -6460,6 +6460,6 @@
     "day": 5,
     "time": "12:56"
   },
-  "_updatedAt": 1798828998659,
+  "_updatedAt": 1798829063773,
   "_templatesExplicit": true
 }
