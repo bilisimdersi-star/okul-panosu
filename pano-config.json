@@ -5683,29 +5683,8 @@
         },
         {
           "slots": [
-            "slider_2",
+            "slider",
             "duaEsma",
-            "none"
-          ],
-          "slotDurations": [
-            {
-              "mode": "auto",
-              "seconds": 10
-            },
-            {
-              "mode": "auto",
-              "seconds": 10
-            },
-            {
-              "mode": "auto",
-              "seconds": 10
-            }
-          ]
-        },
-        {
-          "slots": [
-            "duty",
-            "prayer",
             "none"
           ],
           "slotDurations": [
@@ -6089,6 +6068,397 @@
     }
   ],
   "recentTemplates": [
+    {
+      "id": "rec-1798834464600",
+      "savedAt": "01.01 23:14",
+      "themeName": "✨ Akıllı İHL (Otomatik)",
+      "layout": {
+        "left": {
+          "visible": true,
+          "width": 20,
+          "rotating": true,
+          "pages": [
+            {
+              "slots": [
+                "schedule",
+                "none",
+                "none"
+              ],
+              "slotDurations": [
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                },
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                },
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                }
+              ]
+            },
+            {
+              "slots": [
+                "exam_2",
+                "exam",
+                "birthdays_today"
+              ],
+              "slotDurations": [
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                },
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                },
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                }
+              ]
+            }
+          ],
+          "orientation": "vertical"
+        },
+        "center": {
+          "visible": true,
+          "rotating": true,
+          "orientation": "horizontal",
+          "pages": [
+            {
+              "slots": [
+                "examDates",
+                "none",
+                "none"
+              ],
+              "slotDurations": [
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                },
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                },
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                }
+              ]
+            },
+            {
+              "slots": [
+                "slider",
+                "duaEsma",
+                "none"
+              ],
+              "slotDurations": [
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                },
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                },
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                }
+              ]
+            }
+          ]
+        },
+        "right": {
+          "visible": true,
+          "width": 22,
+          "rotating": true,
+          "pages": [
+            {
+              "slots": [
+                "duty",
+                "none",
+                "none"
+              ],
+              "slotDurations": [
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                },
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                },
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                }
+              ]
+            },
+            {
+              "slots": [
+                "ayethadis",
+                "duaEsma",
+                "none"
+              ],
+              "slotDurations": [
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                },
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                },
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                }
+              ]
+            },
+            {
+              "slots": [
+                "prayer",
+                "weather",
+                "none"
+              ],
+              "slotDurations": [
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                },
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                },
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                }
+              ]
+            }
+          ]
+        },
+        "footer": {
+          "visible": true,
+          "height": 10
+        }
+      },
+      "theme": "auto-smart",
+      "headerTitleSize": 105,
+      "headerTitleFont": "theme",
+      "headerClockFont": "theme",
+      "headerDateFont": "theme"
+    },
+    {
+      "id": "rec-1798834448370",
+      "savedAt": "01.01 23:14",
+      "themeName": "✨ Akıllı İHL (Otomatik)",
+      "layout": {
+        "left": {
+          "visible": true,
+          "width": 20,
+          "rotating": true,
+          "pages": [
+            {
+              "slots": [
+                "schedule",
+                "none",
+                "none"
+              ],
+              "slotDurations": [
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                },
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                },
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                }
+              ]
+            },
+            {
+              "slots": [
+                "exam_2",
+                "exam",
+                "birthdays_today"
+              ],
+              "slotDurations": [
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                },
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                },
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                }
+              ]
+            }
+          ],
+          "orientation": "vertical"
+        },
+        "center": {
+          "visible": true,
+          "rotating": true,
+          "orientation": "horizontal",
+          "pages": [
+            {
+              "slots": [
+                "examDates",
+                "none",
+                "none"
+              ],
+              "slotDurations": [
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                },
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                },
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                }
+              ]
+            },
+            {
+              "slots": [
+                "slider",
+                "duaEsma",
+                "none"
+              ],
+              "slotDurations": [
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                },
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                },
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                }
+              ]
+            },
+            {
+              "slots": [
+                "duty",
+                "prayer",
+                "none"
+              ],
+              "slotDurations": [
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                },
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                },
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                }
+              ]
+            }
+          ]
+        },
+        "right": {
+          "visible": true,
+          "width": 22,
+          "rotating": true,
+          "pages": [
+            {
+              "slots": [
+                "duty",
+                "none",
+                "none"
+              ],
+              "slotDurations": [
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                },
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                },
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                }
+              ]
+            },
+            {
+              "slots": [
+                "ayethadis",
+                "duaEsma",
+                "none"
+              ],
+              "slotDurations": [
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                },
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                },
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                }
+              ]
+            },
+            {
+              "slots": [
+                "prayer",
+                "weather",
+                "none"
+              ],
+              "slotDurations": [
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                },
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                },
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                }
+              ]
+            }
+          ]
+        },
+        "footer": {
+          "visible": true,
+          "height": 10
+        }
+      },
+      "theme": "auto-smart",
+      "headerTitleSize": 105,
+      "headerTitleFont": "theme",
+      "headerClockFont": "theme",
+      "headerDateFont": "theme"
+    },
     {
       "id": "rec-1798834405621",
       "savedAt": "01.01 23:13",
@@ -6706,306 +7076,6 @@
       "headerTitleFont": "theme",
       "headerClockFont": "theme",
       "headerDateFont": "theme"
-    },
-    {
-      "id": "rec-1798830653027",
-      "savedAt": "01.01 22:10",
-      "themeName": "✨ Akıllı İHL (Otomatik)",
-      "layout": {
-        "left": {
-          "visible": true,
-          "width": 20,
-          "rotating": true,
-          "pages": [
-            {
-              "slots": [
-                "schedule",
-                "none",
-                "none"
-              ],
-              "slotDurations": [
-                {
-                  "mode": "auto",
-                  "seconds": 10
-                },
-                {
-                  "mode": "auto",
-                  "seconds": 10
-                },
-                {
-                  "mode": "auto",
-                  "seconds": 10
-                }
-              ]
-            },
-            {
-              "slots": [
-                "exam_2",
-                "exam",
-                "birthdays_today"
-              ],
-              "slotDurations": [
-                {
-                  "mode": "auto",
-                  "seconds": 10
-                },
-                {
-                  "mode": "auto",
-                  "seconds": 10
-                },
-                {
-                  "mode": "auto",
-                  "seconds": 10
-                }
-              ]
-            }
-          ],
-          "orientation": "vertical"
-        },
-        "center": {
-          "visible": true,
-          "rotating": false,
-          "orientation": "horizontal",
-          "pages": [
-            {
-              "slots": [
-                "examDates",
-                "none",
-                "none"
-              ],
-              "slotDurations": [
-                {
-                  "mode": "auto",
-                  "seconds": 10
-                },
-                {
-                  "mode": "auto",
-                  "seconds": 10
-                },
-                {
-                  "mode": "auto",
-                  "seconds": 10
-                }
-              ]
-            },
-            {
-              "slots": [
-                "birthdays_week",
-                "duaEsma",
-                "none"
-              ],
-              "slotDurations": [
-                {
-                  "mode": "auto",
-                  "seconds": 10
-                },
-                {
-                  "mode": "auto",
-                  "seconds": 10
-                },
-                {
-                  "mode": "auto",
-                  "seconds": 10
-                }
-              ]
-            },
-            {
-              "slots": [
-                "duty",
-                "prayer",
-                "none"
-              ],
-              "slotDurations": [
-                {
-                  "mode": "auto",
-                  "seconds": 10
-                },
-                {
-                  "mode": "auto",
-                  "seconds": 10
-                },
-                {
-                  "mode": "auto",
-                  "seconds": 10
-                }
-              ]
-            }
-          ]
-        },
-        "right": {
-          "visible": true,
-          "width": 25,
-          "rotating": true,
-          "pages": [
-            {
-              "slots": [
-                "duty",
-                "none",
-                "none"
-              ],
-              "slotDurations": [
-                {
-                  "mode": "auto",
-                  "seconds": 10
-                },
-                {
-                  "mode": "auto",
-                  "seconds": 10
-                },
-                {
-                  "mode": "auto",
-                  "seconds": 10
-                }
-              ]
-            },
-            {
-              "slots": [
-                "ayethadis",
-                "duaEsma",
-                "none"
-              ],
-              "slotDurations": [
-                {
-                  "mode": "auto",
-                  "seconds": 10
-                },
-                {
-                  "mode": "auto",
-                  "seconds": 10
-                },
-                {
-                  "mode": "auto",
-                  "seconds": 10
-                }
-              ]
-            },
-            {
-              "slots": [
-                "prayer",
-                "weather",
-                "none"
-              ],
-              "slotDurations": [
-                {
-                  "mode": "auto",
-                  "seconds": 10
-                },
-                {
-                  "mode": "auto",
-                  "seconds": 10
-                },
-                {
-                  "mode": "auto",
-                  "seconds": 10
-                }
-              ]
-            }
-          ]
-        },
-        "footer": {
-          "visible": true,
-          "height": 10
-        }
-      },
-      "theme": "auto-smart",
-      "headerTitleSize": 115,
-      "headerTitleFont": "theme",
-      "headerClockFont": "theme",
-      "headerDateFont": "theme"
-    },
-    {
-      "id": "rec-1798829206899",
-      "savedAt": "01.01 21:46",
-      "themeName": "✨ Akıllı İHL (Otomatik)",
-      "layout": {
-        "left": {
-          "visible": true,
-          "width": 20,
-          "rotating": true,
-          "pages": [
-            {
-              "slots": [
-                "schedule",
-                "none",
-                "none"
-              ]
-            },
-            {
-              "slots": [
-                "exam_2",
-                "exam",
-                "birthdays_today"
-              ]
-            }
-          ],
-          "orientation": "vertical"
-        },
-        "center": {
-          "visible": true,
-          "rotating": false,
-          "orientation": "horizontal",
-          "pages": [
-            {
-              "slots": [
-                "examDates",
-                "none",
-                "none"
-              ]
-            },
-            {
-              "slots": [
-                "birthdays_week",
-                "duaEsma",
-                "none"
-              ]
-            },
-            {
-              "slots": [
-                "duty",
-                "prayer",
-                "none"
-              ]
-            }
-          ]
-        },
-        "right": {
-          "visible": true,
-          "width": 25,
-          "rotating": true,
-          "pages": [
-            {
-              "slots": [
-                "duty",
-                "none",
-                "none"
-              ]
-            },
-            {
-              "slots": [
-                "ayethadis",
-                "duaEsma",
-                "none"
-              ]
-            },
-            {
-              "slots": [
-                "prayer",
-                "weather",
-                "none"
-              ]
-            }
-          ]
-        },
-        "footer": {
-          "visible": true,
-          "height": 10
-        }
-      },
-      "theme": "auto-smart",
-      "headerTitleSize": 115,
-      "headerTitleFont": "theme",
-      "headerClockFont": "theme",
-      "headerDateFont": "theme"
     }
   ],
   "smartTheme": {
@@ -7042,6 +7112,6 @@
     "day": 5,
     "time": "12:56"
   },
-  "_updatedAt": 1798834405622,
+  "_updatedAt": 1798834473375,
   "_templatesExplicit": true
 }
