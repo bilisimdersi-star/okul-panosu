@@ -1515,7 +1515,7 @@
   ],
   "ayetHadis": {
     "enabled": true,
-    "displayMode": "alternate",
+    "displayMode": "both",
     "changePeriod": "daily",
     "list": [
       {
@@ -5583,7 +5583,7 @@
       "scrollMode": "always"
     }
   ],
-  "activeTemplateId": "custom",
+  "activeTemplateId": "tpl-1798831944852",
   "layout": {
     "left": {
       "visible": true,
@@ -6107,6 +6107,212 @@
                 "duty",
                 "birthdays_3days",
                 "none"
+              ]
+            }
+          ]
+        },
+        "footer": {
+          "visible": true,
+          "height": 10
+        }
+      },
+      "theme": "auto-smart",
+      "headerTitleSize": 115,
+      "headerTitleFont": "theme",
+      "headerClockFont": "theme",
+      "headerDateFont": "theme"
+    },
+    {
+      "id": "tpl-1798831944852",
+      "name": "v57",
+      "builtIn": false,
+      "layout": {
+        "left": {
+          "visible": true,
+          "width": 20,
+          "rotating": true,
+          "pages": [
+            {
+              "slots": [
+                "schedule",
+                "none",
+                "none"
+              ],
+              "slotDurations": [
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                },
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                },
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                }
+              ]
+            },
+            {
+              "slots": [
+                "exam_2",
+                "exam",
+                "birthdays_today"
+              ],
+              "slotDurations": [
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                },
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                },
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                }
+              ]
+            }
+          ],
+          "orientation": "vertical"
+        },
+        "center": {
+          "visible": true,
+          "rotating": false,
+          "orientation": "horizontal",
+          "pages": [
+            {
+              "slots": [
+                "examDates",
+                "none",
+                "none"
+              ],
+              "slotDurations": [
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                },
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                },
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                }
+              ]
+            },
+            {
+              "slots": [
+                "birthdays_week",
+                "duaEsma",
+                "none"
+              ],
+              "slotDurations": [
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                },
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                },
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                }
+              ]
+            },
+            {
+              "slots": [
+                "duty",
+                "prayer",
+                "none"
+              ],
+              "slotDurations": [
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                },
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                },
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                }
+              ]
+            }
+          ]
+        },
+        "right": {
+          "visible": true,
+          "width": 25,
+          "rotating": true,
+          "pages": [
+            {
+              "slots": [
+                "duty",
+                "none",
+                "none"
+              ],
+              "slotDurations": [
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                },
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                },
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                }
+              ]
+            },
+            {
+              "slots": [
+                "ayethadis",
+                "duaEsma",
+                "none"
+              ],
+              "slotDurations": [
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                },
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                },
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                }
+              ]
+            },
+            {
+              "slots": [
+                "prayer",
+                "weather",
+                "none"
+              ],
+              "slotDurations": [
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                },
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                },
+                {
+                  "mode": "auto",
+                  "seconds": 10
+                }
               ]
             }
           ]
@@ -6727,6 +6933,6 @@
     "day": 5,
     "time": "12:56"
   },
-  "_updatedAt": 1798831912809,
+  "_updatedAt": 1798832065113,
   "_templatesExplicit": true
 }
