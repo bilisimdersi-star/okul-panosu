@@ -5453,7 +5453,7 @@
     "scrollMode": "auto",
     "note": "*** Öğrencilerimize Sınavlarında Başarılar Dileriz ***",
     "showDua": true,
-    "duaArabic": "رَبِّ زِدْنِي عِلْمًا\nوَفَهْمًا وَأَلْحِقْنِي بِالصَّالِحِينَ",
+    "duaArabic": "رَبِّ زِدْنِي عِلْمًا وَفَهْمًا وَأَلْحِقْنِي بِالصَّالِحِينَ",
     "duaText": "Rabbim! İlmimi ve anlayışımı artır ve beni salih kullar arasına kat.",
     "duaSource": "Tâhâ, 114; Şuarâ, 83'ten ilim duası",
     "list": [
@@ -6460,6 +6460,6 @@
     "day": 5,
     "time": "12:56"
   },
-  "_updatedAt": 1798828310675,
+  "_updatedAt": 1798828919835,
   "_templatesExplicit": true
 }
