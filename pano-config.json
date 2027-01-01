@@ -5452,10 +5452,14 @@
     "customFontPx": 0,
     "scrollMode": "auto",
     "note": "*** Öğrencilerimize Sınavlarında Başarılar Dileriz ***",
+    "noteFontSize": 4,
+    "noteFontPx": 0,
     "showDua": true,
     "duaArabic": "رَبِّ زِدْنِي عِلْمًا وَفَهْمًا وَأَلْحِقْنِي بِالصَّالِحِينَ",
     "duaText": "Rabbim! İlmimi ve anlayışımı artır ve beni salih kullar arasına kat.",
     "duaSource": "Tâhâ, 114; Şuarâ, 83'ten ilim duası",
+    "duaFontSize": 4,
+    "duaFontPx": 0,
     "list": [
       {
         "date": "2027-01-04",
@@ -6467,6 +6471,6 @@
     "day": 5,
     "time": "12:56"
   },
-  "_updatedAt": 1798829206900,
+  "_updatedAt": 1798829422988,
   "_templatesExplicit": true
 }
