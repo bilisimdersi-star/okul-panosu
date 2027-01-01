@@ -5451,7 +5451,7 @@
     "displayMode": "todayUntilCutoffThenNext3",
     "cutoffTime": "12:00",
     "colorMode": "day",
-    "fontSize": 7,
+    "fontSize": 5,
     "customFontPx": 0,
     "scrollMode": "auto",
     "note": "*** Öğrencilerimize Sınavlarında Başarılar Dileriz ***",
@@ -5549,7 +5549,7 @@
       "displayMode": "todayUntilCutoffThenNext3",
       "cutoffTime": "12:00",
       "colorMode": "day",
-      "fontSize": 7,
+      "fontSize": 5,
       "customFontPx": 0,
       "scrollMode": "auto",
       "note": "*** Öğrencilerimize Sınavlarında Başarılar Dileriz ***",
@@ -7070,6 +7070,6 @@
     "day": 5,
     "time": "12:56"
   },
-  "_updatedAt": 1798834603531,
+  "_updatedAt": 1798834698426,
   "_templatesExplicit": true
 }
