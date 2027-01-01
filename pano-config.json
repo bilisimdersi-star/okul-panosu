@@ -19,10 +19,10 @@
     "timeSource": "internet",
     "marqueeText": "ISPARTA ANADOLU İMAM HATİP LİSESİ — Başarılı ve verimli bir eğitim günü dileriz.",
     "marqueeIncludeCustom": true,
-    "marqueeIncludeAyetHadis": true,
-    "marqueeIncludeDua": true,
-    "marqueeIncludeEsma": true,
-    "marqueeIncludeHutbe": true,
+    "marqueeIncludeAyetHadis": false,
+    "marqueeIncludeDua": false,
+    "marqueeIncludeEsma": false,
+    "marqueeIncludeHutbe": false,
     "marqueeIncludeSpecialDays": false,
     "marqueeIncludeTodayHistory": false,
     "marqueeIncludeExamDua": true,
@@ -5445,7 +5445,9 @@
     }
   ],
   "examDates": {
+    "id": "examDates",
     "title": "Sınav Tarihleri",
+    "headerColor": "red",
     "displayMode": "todayUntilCutoffThenNext3",
     "cutoffTime": "12:00",
     "colorMode": "day",
@@ -5539,6 +5541,28 @@
       }
     ]
   },
+  "examDatesViews": [
+    {
+      "id": "examDates",
+      "title": "Sınav Tarihleri",
+      "headerColor": "red",
+      "displayMode": "todayUntilCutoffThenNext3",
+      "cutoffTime": "12:00",
+      "colorMode": "day",
+      "fontSize": 7,
+      "customFontPx": 0,
+      "scrollMode": "auto",
+      "note": "*** Öğrencilerimize Sınavlarında Başarılar Dileriz ***",
+      "noteFontSize": 7,
+      "noteFontPx": 0,
+      "showDua": true,
+      "duaArabic": "رَبِّ زِدْنِي عِلْمًا وَفَهْمًا وَأَلْحِقْنِي بِالصَّالِحِينَ",
+      "duaText": "Rabbim! İlmimi ve anlayışımı artır ve beni salih kullar arasına kat.",
+      "duaSource": "Tâhâ, 114; Şuarâ, 83'ten ilim duası",
+      "duaFontSize": 7,
+      "duaFontPx": 0
+    }
+  ],
   "customModule": {
     "id": "custom",
     "title": "Özel Modül",
@@ -6703,6 +6727,6 @@
     "day": 5,
     "time": "12:56"
   },
-  "_updatedAt": 1798830808939,
+  "_updatedAt": 1798831670737,
   "_templatesExplicit": true
 }
