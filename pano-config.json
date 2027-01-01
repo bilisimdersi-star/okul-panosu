@@ -5446,10 +5446,10 @@
   ],
   "examDates": {
     "title": "Sınav Tarihleri",
-    "displayMode": "todayAndNext",
-    "cutoffTime": "12:30",
+    "displayMode": "todayUntilCutoffThenNext3",
+    "cutoffTime": "12:00",
     "colorMode": "day",
-    "fontSize": 3,
+    "fontSize": 7,
     "customFontPx": 0,
     "scrollMode": "auto",
     "note": "*** Öğrencilerimize Sınavlarında Başarılar Dileriz ***",
@@ -6703,6 +6703,6 @@
     "day": 5,
     "time": "12:56"
   },
-  "_updatedAt": 1798830653028,
+  "_updatedAt": 1798830808939,
   "_templatesExplicit": true
 }
