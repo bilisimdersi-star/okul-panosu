@@ -1515,7 +1515,7 @@
   ],
   "ayetHadis": {
     "enabled": true,
-    "displayMode": "both",
+    "displayMode": "alternate",
     "changePeriod": "daily",
     "list": [
       {
@@ -6727,6 +6727,6 @@
     "day": 5,
     "time": "12:56"
   },
-  "_updatedAt": 1798831670737,
+  "_updatedAt": 1798831824544,
   "_templatesExplicit": true
 }
