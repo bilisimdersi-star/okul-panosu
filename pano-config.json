@@ -1479,9 +1479,7 @@
     "speed": 6,
     "animation": "cube",
     "fit": "fill",
-    "webUrls": [
-      "https://drive.google.com/file/d/1KALzvcPLA39ymKMYbhfNm29_MOk6KYlE/view?usp=drivesdk"
-    ],
+    "webUrls": [],
     "iframeUrl": "",
     "youtubeUrl": "EyYY2CfNx4qRmwEo",
     "youtubeMuted": true,
@@ -1495,9 +1493,7 @@
       "speed": 6,
       "animation": "cube",
       "fit": "fill",
-      "webUrls": [
-        "https://drive.google.com/file/d/1KALzvcPLA39ymKMYbhfNm29_MOk6KYlE/view?usp=drivesdk"
-      ],
+      "webUrls": [],
       "iframeUrl": "",
       "youtubeUrl": "EyYY2CfNx4qRmwEo",
       "youtubeMuted": true,
@@ -7032,6 +7028,6 @@
     "day": 5,
     "time": "12:56"
   },
-  "_updatedAt": 1798868083800,
+  "_updatedAt": 1798868178607,
   "_templatesExplicit": true
 }
